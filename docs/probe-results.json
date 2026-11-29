@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-28",
-  "dataset": "9872ce1a55fefb15",
+  "generated": "2026-11-29",
+  "dataset": "9dd0937ccfe8b59c",
   "instrument": {
     "yarn": "4.18.0",
     "mode": "pnp, pnpFallbackMode: none"
@@ -8,8 +8,8 @@
   "tally": {
     "confirmed": 2,
     "confirmedViaPath": 6,
-    "notOnImport": 42,
-    "installFailed": 1,
+    "notOnImport": 43,
+    "installFailed": 0,
     "inconclusive": 2
   },
   "results": [
@@ -51,8 +51,14 @@
       "expected": [
         "ws"
       ],
-      "verdict": "installFailed",
-      "detail": "\u001b[94m➤\u001b[39m YN0000: · Yarn 4.18.0\n\u001b[94m➤\u001b[39m \u001b[90mYN0000\u001b[39m: ┌ Resolution step\n::group::Resolution step\n\u001b[91m➤\u001b[39m YN0016: │ \u001b[38;5;166m@electric-sql/\u001b[39m\u001b[38;5;173mpglite\u001b[39m\u001b[38;5;37m@\u001b[39m\u001b[38;5;37mnpm:0.6.1\u001b[39m: All versions satisfying \"0.6.1\" are quarantined\n::endgroup::\n\u001b[91m➤\u001b[39m YN00"
+      "verdict": "notOnImport",
+      "confirmed": [],
+      "confirmedViaPath": [],
+      "citedPathsTried": 3,
+      "accessedButNotPredicted": [],
+      "unprovidedPeers": [],
+      "byOtherIssuers": [],
+      "specifiersTried": 4
     },
     {
       "package": "@expo/dom-webview",
@@ -907,7 +913,7 @@
         "yamlparser"
       ],
       "verdict": "inconclusive",
-      "detail": "(node:8188) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.\n(Use `node --trace-deprecation ...` to show where the warning was created)\n/tmp/probe-M6d2BM/.pnp.cjs:5750\n      throw EROFS(`open '${p}'`);\n      ^\n\nError: EROFS: read-only file"
+      "detail": "(node:6188) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.\n(Use `node --trace-deprecation ...` to show where the warning was created)\n/tmp/probe-wrukRQ/.pnp.cjs:5750\n      throw EROFS(`open '${p}'`);\n      ^\n\nError: EROFS: read-only file"
     }
   ]
 }

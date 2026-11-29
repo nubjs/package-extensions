@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "corpus": {
   "ranking": "npm-high-impact topDownload",
   "size": 10000,
@@ -8,7 +8,7 @@
  },
  "sources": {
   "scan": {
-   "entries": 1067,
+   "entries": 1066,
    "packages": 615
   },
   "yarn": {
@@ -30,17 +30,17 @@
  "totals": {
   "packages": 747,
   "selectors": 767,
-  "entries": 1067,
+  "entries": 1066,
   "byClass": {
    "runtime": 157,
-   "adapter": 125,
+   "adapter": 124,
    "types": 478,
    "deep-path": 0,
    "guarded": 307
   },
   "byField": {
    "dependency": 21,
-   "peer": 1046
+   "peer": 1045
   },
   "candidatesForReview": 60,
   "droppedUnpublishedTargets": 202,
@@ -8270,17 +8270,13 @@
   "goober@*": {
    "peerDependencies": {
     "@babel/helper-module-imports": "*",
-    "babel-plugin-macros": "*",
-    "style-vendorizer": "*"
+    "babel-plugin-macros": "*"
    },
    "peerDependenciesMeta": {
     "@babel/helper-module-imports": {
      "optional": true
     },
     "babel-plugin-macros": {
-     "optional": true
-    },
-    "style-vendorizer": {
      "optional": true
     }
    }
@@ -15253,7 +15249,7 @@
   },
   {
    "package": "@loaders.gl/images",
-   "measuredVersion": "5.0.2",
+   "measuredVersion": "5.0.3",
    "targets": [
     {
      "target": "probe.gl",
@@ -15295,7 +15291,7 @@
   },
   {
    "package": "@mantine/hooks",
-   "measuredVersion": "9.8.2",
+   "measuredVersion": "9.8.3",
    "targets": [
     {
      "target": "react-dom",
@@ -20968,7 +20964,7 @@
   },
   {
    "package": "@tanstack/react-start-rsc",
-   "measuredVersion": "0.1.68",
+   "measuredVersion": "0.1.69",
    "targets": [
     {
      "target": "vite",
@@ -21009,7 +21005,7 @@
   },
   {
    "package": "@tanstack/router-plugin",
-   "measuredVersion": "1.169.0",
+   "measuredVersion": "1.170.0",
    "targets": [
     {
      "target": "@tanstack/virtual-file-routes",
@@ -24893,7 +24889,7 @@
   },
   {
    "package": "eslint-plugin-jsdoc",
-   "measuredVersion": "65.5.7",
+   "measuredVersion": "65.6.0",
    "targets": [
     {
      "target": "@eslint/core",
@@ -25921,7 +25917,7 @@
   },
   {
    "package": "goober",
-   "measuredVersion": "2.1.19",
+   "measuredVersion": "2.2.0",
    "targets": [
     {
      "target": "@babel/helper-module-imports",
@@ -25950,22 +25946,6 @@
       "macro/index.js"
      ],
      "fileCount": 1
-    },
-    {
-     "target": "style-vendorizer",
-     "class": "adapter",
-     "field": "peer",
-     "candidate": false,
-     "reason": "adapter class — the consumer picked and installed the backend",
-     "specifiers": [
-      "style-vendorizer"
-     ],
-     "files": [
-      "prefixer/dist/goober-autoprefixer.cjs",
-      "prefixer/dist/goober-autoprefixer.modern.js",
-      "prefixer/dist/goober-autoprefixer.umd.js"
-     ],
-     "fileCount": 3
     }
    ]
   },
@@ -26873,7 +26853,7 @@
   },
   {
    "package": "jsonc-eslint-parser",
-   "measuredVersion": "3.3.1",
+   "measuredVersion": "3.3.2",
    "targets": [
     {
      "target": "eslint",
@@ -30050,7 +30030,7 @@
   },
   {
    "package": "sharp",
-   "measuredVersion": "0.35.5",
+   "measuredVersion": "0.35.6",
    "targets": [
     {
      "target": "@img/sharp-libvips-dev",
@@ -30324,7 +30304,7 @@
   },
   {
    "package": "svelte-eslint-parser",
-   "measuredVersion": "1.12.0",
+   "measuredVersion": "1.13.0",
    "targets": [
     {
      "target": "@typescript-eslint/parser",
@@ -30510,7 +30490,7 @@
   },
   {
    "package": "systeminformation",
-   "measuredVersion": "5.33.26",
+   "measuredVersion": "5.33.28",
    "targets": [
     {
      "target": "macos-temperature-sensor",
@@ -31573,7 +31553,7 @@
   },
   {
    "package": "workerd",
-   "measuredVersion": "1.20261128.1",
+   "measuredVersion": "1.20261129.1",
    "targets": [
     {
      "target": "pnpapi",

@@ -5415,17 +5415,13 @@
       "goober@*": {
         "peerDependencies": {
           "@babel/helper-module-imports": "*",
-          "babel-plugin-macros": "*",
-          "style-vendorizer": "*"
+          "babel-plugin-macros": "*"
         },
         "peerDependenciesMeta": {
           "@babel/helper-module-imports": {
             "optional": true
           },
           "babel-plugin-macros": {
-            "optional": true
-          },
-          "style-vendorizer": {
             "optional": true
           }
         }
