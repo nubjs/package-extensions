@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29",
+  "generated": "2026-11-30",
   "corpus": {
     "ranking": "npm-high-impact topDownload",
     "size": 10000,
@@ -14946,7 +14946,7 @@
     },
     {
       "package": "@jimp/plugin-blur",
-      "measuredVersion": "2.2.1",
+      "measuredVersion": "2.2.2",
       "targets": [
         {
           "target": "@jimp/types",
@@ -16699,7 +16699,7 @@
     },
     {
       "package": "@nuxt/telemetry",
-      "measuredVersion": "2.9.1",
+      "measuredVersion": "2.9.2",
       "targets": [
         {
           "target": "@nuxt/schema",
@@ -18421,7 +18421,7 @@
     },
     {
       "package": "@prisma/studio-core",
-      "measuredVersion": "0.36.0",
+      "measuredVersion": "0.37.0",
       "targets": [
         {
           "target": "@electric-sql/pglite",
@@ -19498,7 +19498,7 @@
     },
     {
       "package": "@rsbuild/core",
-      "measuredVersion": "2.3.5",
+      "measuredVersion": "2.3.6",
       "targets": [
         {
           "target": "tsx",
@@ -21699,7 +21699,7 @@
     },
     {
       "package": "@verdaccio/config",
-      "measuredVersion": "8.4.0",
+      "measuredVersion": "8.4.1",
       "targets": [
         {
           "target": "@verdaccio/types",
@@ -21726,7 +21726,7 @@
     },
     {
       "package": "@verdaccio/core",
-      "measuredVersion": "8.4.0",
+      "measuredVersion": "8.4.1",
       "targets": [
         {
           "target": "@verdaccio/types",
@@ -21764,7 +21764,7 @@
     },
     {
       "package": "@verdaccio/file-locking",
-      "measuredVersion": "13.1.0",
+      "measuredVersion": "13.1.1",
       "targets": [
         {
           "target": "@verdaccio/types",
@@ -23375,7 +23375,7 @@
     },
     {
       "package": "appium-adb",
-      "measuredVersion": "17.0.5",
+      "measuredVersion": "17.0.6",
       "targets": [
         {
           "target": "@appium/types",
@@ -24889,7 +24889,7 @@
     },
     {
       "package": "eslint-plugin-jsdoc",
-      "measuredVersion": "65.6.0",
+      "measuredVersion": "65.6.1",
       "targets": [
         {
           "target": "@eslint/core",
@@ -28568,7 +28568,7 @@
     },
     {
       "package": "posthog-node",
-      "measuredVersion": "6.2.0",
+      "measuredVersion": "6.2.1",
       "targets": [
         {
           "target": "express",
@@ -30490,7 +30490,7 @@
     },
     {
       "package": "systeminformation",
-      "measuredVersion": "5.33.28",
+      "measuredVersion": "5.33.30",
       "targets": [
         {
           "target": "macos-temperature-sensor",
@@ -31050,7 +31050,7 @@
     },
     {
       "package": "verdaccio-htpasswd",
-      "measuredVersion": "13.1.7",
+      "measuredVersion": "13.1.8",
       "targets": [
         {
           "target": "@verdaccio/types",
@@ -31573,7 +31573,7 @@
     },
     {
       "package": "wrangler",
-      "measuredVersion": "4.169.0",
+      "measuredVersion": "4.169.1",
       "targets": [
         {
           "target": "babylon",

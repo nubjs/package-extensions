@@ -1,4 +1,4 @@
-// @nubjs/extensions 1.0.64 — generated 2026-11-29, do not edit.
+// @nubjs/extensions 1.0.65 — generated 2026-11-30, do not edit.
 // 747 packages, 1066 undeclared dependencies found by scanning
 // the 10000 most-downloaded npm packages, plus every rule from
 // @yarnpkg/extensions@2.0.7.
