@@ -455,6 +455,7 @@
   "@typescript-eslint/types": true,
   "@typescript-eslint/utils": true,
   "@typescript-eslint/visitor-keys": true,
+  "@typescript/native": false,
   "@typescript/old": false,
   "@unhead/vue": true,
   "@unrs/resolver-binding-darwin-universal": false,

@@ -6796,6 +6796,16 @@
           }
         }
       },
+      "react-native-svg@*": {
+        "peerDependencies": {
+          "@react-native/assets-registry": "*"
+        },
+        "peerDependenciesMeta": {
+          "@react-native/assets-registry": {
+            "optional": true
+          }
+        }
+      },
       "react-native-svg-transformer@*": {
         "peerDependencies": {
           "@expo/metro-config": "*",

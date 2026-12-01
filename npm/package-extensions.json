@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30",
+ "generated": "2026-12-01",
  "corpus": {
   "ranking": "npm-high-impact topDownload",
   "size": 10000,
@@ -8,8 +8,8 @@
  },
  "sources": {
   "scan": {
-   "entries": 1066,
-   "packages": 615
+   "entries": 1067,
+   "packages": 616
   },
   "yarn": {
    "package": "@yarnpkg/extensions",
@@ -28,25 +28,25 @@
   }
  },
  "totals": {
-  "packages": 747,
-  "selectors": 767,
-  "entries": 1066,
+  "packages": 748,
+  "selectors": 768,
+  "entries": 1067,
   "byClass": {
    "runtime": 157,
    "adapter": 124,
    "types": 478,
    "deep-path": 0,
-   "guarded": 307
+   "guarded": 308
   },
   "byField": {
    "dependency": 21,
-   "peer": 1045
+   "peer": 1046
   },
   "candidatesForReview": 60,
-  "droppedUnpublishedTargets": 202,
+  "droppedUnpublishedTargets": 203,
   "droppedBundlerLiterals": 0,
   "droppedUnresolvedTargets": 0,
-  "withheldDeepPath": 234
+  "withheldDeepPath": 233
  },
  "withheldDeepPath": [
   {
@@ -2105,18 +2105,6 @@
    "files": [
     "plugin/src/withBackgroundSessions.js",
     "plugin/src/withCustomCACerts.js"
-   ]
-  },
-  {
-   "package": "react-native-svg",
-   "target": "@react-native/assets-registry",
-   "specifiers": [
-    "@react-native/assets-registry/registry"
-   ],
-   "files": [
-    "lib/commonjs/lib/resolveAssetUri.web.js",
-    "lib/module/lib/resolveAssetUri.web.js",
-    "src/lib/resolveAssetUri.web.ts"
    ]
   },
   {
@@ -9651,6 +9639,16 @@
     }
    }
   },
+  "react-native-svg@*": {
+   "peerDependencies": {
+    "@react-native/assets-registry": "*"
+   },
+   "peerDependenciesMeta": {
+    "@react-native/assets-registry": {
+     "optional": true
+    }
+   }
+  },
   "react-native-svg-transformer@*": {
    "peerDependencies": {
     "@expo/metro-config": "*",
@@ -12288,7 +12286,7 @@
   },
   {
    "package": "@anthropic-ai/sdk",
-   "measuredVersion": "1.14.0",
+   "measuredVersion": "1.15.0",
    "targets": [
     {
      "target": "node-fetch",
@@ -12784,7 +12782,7 @@
   },
   {
    "package": "@base44/vite-plugin",
-   "measuredVersion": "1.0.55",
+   "measuredVersion": "1.0.56",
    "targets": [
     {
      "target": "vite",
@@ -13153,7 +13151,7 @@
   },
   {
    "package": "@dataform/core",
-   "measuredVersion": "3.1.8",
+   "measuredVersion": "3.1.9",
    "targets": [
     {
      "target": "long",
@@ -13412,7 +13410,7 @@
   },
   {
    "package": "@es-joy/jsdoccomment",
-   "measuredVersion": "1.2.3",
+   "measuredVersion": "1.2.4",
    "targets": [
     {
      "target": "eslint",
@@ -15550,7 +15548,7 @@
   },
   {
    "package": "@module-federation/managers",
-   "measuredVersion": "2.9.4",
+   "measuredVersion": "2.9.5",
    "targets": [
     {
      "target": "webpack",
@@ -15571,7 +15569,7 @@
   },
   {
    "package": "@module-federation/manifest",
-   "measuredVersion": "2.9.4",
+   "measuredVersion": "2.9.5",
    "targets": [
     {
      "target": "webpack",
@@ -15593,7 +15591,7 @@
   },
   {
    "package": "@module-federation/sdk",
-   "measuredVersion": "2.9.4",
+   "measuredVersion": "2.9.5",
    "targets": [
     {
      "target": "webpack",
@@ -16238,7 +16236,7 @@
   },
   {
    "package": "@nuxt/nitro-server",
-   "measuredVersion": "4.7.0",
+   "measuredVersion": "4.7.1",
    "targets": [
     {
      "target": "@nuxt/schema",
@@ -16258,7 +16256,7 @@
   },
   {
    "package": "@nuxt/schema",
-   "measuredVersion": "4.7.0",
+   "measuredVersion": "4.7.1",
    "targets": [
     {
      "target": "@rsbuild/core",
@@ -16270,7 +16268,7 @@
       "@rsbuild/core"
      ],
      "files": [
-      "dist/compatibility-ButyFdey.d.mts"
+      "dist/compatibility-fHYfFIYW.d.mts"
      ],
      "fileCount": 1
     },
@@ -16284,7 +16282,7 @@
       "@rsbuild/plugin-vue"
      ],
      "files": [
-      "dist/compatibility-ButyFdey.d.mts"
+      "dist/compatibility-fHYfFIYW.d.mts"
      ],
      "fileCount": 1
     },
@@ -16299,7 +16297,7 @@
       "@unhead/vue/vite"
      ],
      "files": [
-      "dist/compatibility-ButyFdey.d.mts"
+      "dist/compatibility-fHYfFIYW.d.mts"
      ],
      "fileCount": 1
     },
@@ -16313,7 +16311,7 @@
       "@vitejs/plugin-vue"
      ],
      "files": [
-      "dist/compatibility-ButyFdey.d.mts"
+      "dist/compatibility-fHYfFIYW.d.mts"
      ],
      "fileCount": 1
     },
@@ -16327,7 +16325,7 @@
       "@vitejs/plugin-vue-jsx"
      ],
      "files": [
-      "dist/compatibility-ButyFdey.d.mts"
+      "dist/compatibility-fHYfFIYW.d.mts"
      ],
      "fileCount": 1
     },
@@ -16341,7 +16339,7 @@
       "@vue/compiler-core"
      ],
      "files": [
-      "dist/compatibility-ButyFdey.d.mts"
+      "dist/compatibility-fHYfFIYW.d.mts"
      ],
      "fileCount": 1
     },
@@ -16355,7 +16353,7 @@
       "@vue/compiler-sfc"
      ],
      "files": [
-      "dist/compatibility-ButyFdey.d.mts"
+      "dist/compatibility-fHYfFIYW.d.mts"
      ],
      "fileCount": 1
     },
@@ -16369,7 +16367,7 @@
       "@vue/language-core"
      ],
      "files": [
-      "dist/compatibility-ButyFdey.d.mts"
+      "dist/compatibility-fHYfFIYW.d.mts"
      ],
      "fileCount": 1
     },
@@ -16383,7 +16381,7 @@
       "autoprefixer"
      ],
      "files": [
-      "dist/compatibility-ButyFdey.d.mts"
+      "dist/compatibility-fHYfFIYW.d.mts"
      ],
      "fileCount": 1
     },
@@ -16397,7 +16395,7 @@
       "chokidar"
      ],
      "files": [
-      "dist/compatibility-ButyFdey.d.mts"
+      "dist/compatibility-fHYfFIYW.d.mts"
      ],
      "fileCount": 1
     },
@@ -16411,7 +16409,7 @@
       "compatx"
      ],
      "files": [
-      "dist/compatibility-ButyFdey.d.mts"
+      "dist/compatibility-fHYfFIYW.d.mts"
      ],
      "fileCount": 1
     },
@@ -16425,7 +16423,7 @@
       "css-minimizer-webpack-plugin"
      ],
      "files": [
-      "dist/compatibility-ButyFdey.d.mts"
+      "dist/compatibility-fHYfFIYW.d.mts"
      ],
      "fileCount": 1
     },
@@ -16439,7 +16437,7 @@
       "cssnano"
      ],
      "files": [
-      "dist/compatibility-ButyFdey.d.mts"
+      "dist/compatibility-fHYfFIYW.d.mts"
      ],
      "fileCount": 1
     },
@@ -16453,7 +16451,7 @@
       "esbuild"
      ],
      "files": [
-      "dist/compatibility-ButyFdey.d.mts"
+      "dist/compatibility-fHYfFIYW.d.mts"
      ],
      "fileCount": 1
     },
@@ -16467,7 +16465,7 @@
       "esbuild-loader"
      ],
      "files": [
-      "dist/compatibility-ButyFdey.d.mts"
+      "dist/compatibility-fHYfFIYW.d.mts"
      ],
      "fileCount": 1
     },
@@ -16481,7 +16479,7 @@
       "h3"
      ],
      "files": [
-      "dist/compatibility-ButyFdey.d.mts"
+      "dist/compatibility-fHYfFIYW.d.mts"
      ],
      "fileCount": 1
     },
@@ -16495,7 +16493,7 @@
       "mini-css-extract-plugin"
      ],
      "files": [
-      "dist/compatibility-ButyFdey.d.mts"
+      "dist/compatibility-fHYfFIYW.d.mts"
      ],
      "fileCount": 1
     },
@@ -16509,7 +16507,7 @@
       "oxc-transform"
      ],
      "files": [
-      "dist/compatibility-ButyFdey.d.mts"
+      "dist/compatibility-fHYfFIYW.d.mts"
      ],
      "fileCount": 1
     },
@@ -16523,7 +16521,7 @@
       "postcss"
      ],
      "files": [
-      "dist/compatibility-ButyFdey.d.mts"
+      "dist/compatibility-fHYfFIYW.d.mts"
      ],
      "fileCount": 1
     },
@@ -16537,7 +16535,7 @@
       "pug"
      ],
      "files": [
-      "dist/compatibility-ButyFdey.d.mts"
+      "dist/compatibility-fHYfFIYW.d.mts"
      ],
      "fileCount": 1
     },
@@ -16551,7 +16549,7 @@
       "rollup-plugin-visualizer"
      ],
      "files": [
-      "dist/compatibility-ButyFdey.d.mts"
+      "dist/compatibility-fHYfFIYW.d.mts"
      ],
      "fileCount": 1
     },
@@ -16565,7 +16563,7 @@
       "unctx/transform"
      ],
      "files": [
-      "dist/compatibility-ButyFdey.d.mts"
+      "dist/compatibility-fHYfFIYW.d.mts"
      ],
      "fileCount": 1
     },
@@ -16579,7 +16577,7 @@
       "unimport"
      ],
      "files": [
-      "dist/compatibility-ButyFdey.d.mts"
+      "dist/compatibility-fHYfFIYW.d.mts"
      ],
      "fileCount": 1
     },
@@ -16593,7 +16591,7 @@
       "vite"
      ],
      "files": [
-      "dist/compatibility-ButyFdey.d.mts"
+      "dist/compatibility-fHYfFIYW.d.mts"
      ],
      "fileCount": 1
     },
@@ -16607,7 +16605,7 @@
       "vue"
      ],
      "files": [
-      "dist/compatibility-ButyFdey.d.mts"
+      "dist/compatibility-fHYfFIYW.d.mts"
      ],
      "fileCount": 1
     },
@@ -16621,7 +16619,7 @@
       "vue-loader"
      ],
      "files": [
-      "dist/compatibility-ButyFdey.d.mts"
+      "dist/compatibility-fHYfFIYW.d.mts"
      ],
      "fileCount": 1
     },
@@ -16635,7 +16633,7 @@
       "vue-router"
      ],
      "files": [
-      "dist/compatibility-ButyFdey.d.mts"
+      "dist/compatibility-fHYfFIYW.d.mts"
      ],
      "fileCount": 1
     },
@@ -16649,7 +16647,7 @@
       "webpack"
      ],
      "files": [
-      "dist/compatibility-ButyFdey.d.mts"
+      "dist/compatibility-fHYfFIYW.d.mts"
      ],
      "fileCount": 1
     },
@@ -16663,7 +16661,7 @@
       "webpack-bundle-analyzer"
      ],
      "files": [
-      "dist/compatibility-ButyFdey.d.mts"
+      "dist/compatibility-fHYfFIYW.d.mts"
      ],
      "fileCount": 1
     },
@@ -16677,7 +16675,7 @@
       "webpack-dev-middleware"
      ],
      "files": [
-      "dist/compatibility-ButyFdey.d.mts"
+      "dist/compatibility-fHYfFIYW.d.mts"
      ],
      "fileCount": 1
     },
@@ -16691,7 +16689,7 @@
       "webpack-hot-middleware"
      ],
      "files": [
-      "dist/compatibility-ButyFdey.d.mts"
+      "dist/compatibility-fHYfFIYW.d.mts"
      ],
      "fileCount": 1
     }
@@ -16733,7 +16731,7 @@
   },
   {
    "package": "@nuxt/vite-builder",
-   "measuredVersion": "4.7.0",
+   "measuredVersion": "4.7.1",
    "targets": [
     {
      "target": "@babel/core",
@@ -19283,7 +19281,7 @@
   },
   {
    "package": "@redocly/respect-core",
-   "measuredVersion": "2.84.0",
+   "measuredVersion": "2.86.0",
    "targets": [
     {
      "target": "json-schema-to-ts",
@@ -19622,7 +19620,7 @@
   },
   {
    "package": "@scalar/openapi-upgrader",
-   "measuredVersion": "0.5.3",
+   "measuredVersion": "0.5.4",
    "targets": [
     {
      "target": "@scalar/types",
@@ -19645,7 +19643,7 @@
   },
   {
    "package": "@scalar/types",
-   "measuredVersion": "0.33.0",
+   "measuredVersion": "0.34.0",
    "targets": [
     {
      "target": "har-format",
@@ -19754,7 +19752,7 @@
   },
   {
    "package": "@sentry/vercel-edge",
-   "measuredVersion": "11.20.0",
+   "measuredVersion": "11.21.0",
    "targets": [
     {
      "target": "@sentry/opentelemetry",
@@ -20643,7 +20641,7 @@
   },
   {
    "package": "@swagger-api/apidom-ast",
-   "measuredVersion": "1.15.0",
+   "measuredVersion": "1.16.0",
    "targets": [
     {
      "target": "ts-toolbelt",
@@ -20663,7 +20661,7 @@
   },
   {
    "package": "@swagger-api/apidom-ns-arazzo-1",
-   "measuredVersion": "1.15.0",
+   "measuredVersion": "1.16.0",
    "targets": [
     {
      "target": "@swagger-api/apidom-ns-json-schema-draft-4",
@@ -20697,7 +20695,7 @@
   },
   {
    "package": "@swagger-api/apidom-ns-asyncapi-2",
-   "measuredVersion": "1.15.0",
+   "measuredVersion": "1.16.0",
    "targets": [
     {
      "target": "@swagger-api/apidom-ns-json-schema-draft-4",
@@ -20731,7 +20729,7 @@
   },
   {
    "package": "@swagger-api/apidom-ns-json-schema-draft-6",
-   "measuredVersion": "1.15.0",
+   "measuredVersion": "1.16.0",
    "targets": [
     {
      "target": "minim",
@@ -20751,7 +20749,7 @@
   },
   {
    "package": "@swagger-api/apidom-ns-json-schema-draft-7",
-   "measuredVersion": "1.15.0",
+   "measuredVersion": "1.16.0",
    "targets": [
     {
      "target": "@swagger-api/apidom-ns-json-schema-draft-4",
@@ -20785,7 +20783,7 @@
   },
   {
    "package": "@swagger-api/apidom-ns-openapi-3-0",
-   "measuredVersion": "1.15.0",
+   "measuredVersion": "1.16.0",
    "targets": [
     {
      "target": "minim",
@@ -21540,7 +21538,7 @@
   },
   {
    "package": "@uiw/codemirror-themes",
-   "measuredVersion": "4.25.13",
+   "measuredVersion": "4.25.14",
    "targets": [
     {
      "target": "style-mod",
@@ -21561,7 +21559,7 @@
   },
   {
    "package": "@unhead/schema",
-   "measuredVersion": "3.5.4",
+   "measuredVersion": "3.5.5",
    "targets": [
     {
      "target": "unhead",
@@ -23820,7 +23818,7 @@
   },
   {
    "package": "chromatic",
-   "measuredVersion": "18.15.3",
+   "measuredVersion": "18.15.5",
    "targets": [
     {
      "target": "bufferutil",
@@ -23832,7 +23830,7 @@
       "bufferutil"
      ],
      "files": [
-      "dist/node-src-42EtdXGz.cjs"
+      "dist/node-src-BtYJa2N3.cjs"
      ],
      "fileCount": 1
     },
@@ -23846,7 +23844,7 @@
       "kerberos"
      ],
      "files": [
-      "dist/e2ePackage-Osg93awL.cjs"
+      "dist/e2ePackage-BYnTqZ1K.cjs"
      ],
      "fileCount": 1
     },
@@ -23860,7 +23858,7 @@
       "utf-8-validate"
      ],
      "files": [
-      "dist/node-src-42EtdXGz.cjs"
+      "dist/node-src-BtYJa2N3.cjs"
      ],
      "fileCount": 1
     }
@@ -24889,7 +24887,7 @@
   },
   {
    "package": "eslint-plugin-jsdoc",
-   "measuredVersion": "65.6.1",
+   "measuredVersion": "65.6.2",
    "targets": [
     {
      "target": "@eslint/core",
@@ -25065,7 +25063,7 @@
   },
   {
    "package": "eslint-plugin-vue",
-   "measuredVersion": "10.12.1",
+   "measuredVersion": "10.13.0",
    "targets": [
     {
      "target": "eslint-scope",
@@ -26982,7 +26980,7 @@
   },
   {
    "package": "langsmith",
-   "measuredVersion": "0.14.0",
+   "measuredVersion": "0.14.1",
    "targets": [
     {
      "target": "@jest/globals",
@@ -27135,7 +27133,7 @@
   },
   {
    "package": "magic-regexp",
-   "measuredVersion": "0.11.2",
+   "measuredVersion": "0.11.3",
    "targets": [
     {
      "target": "@nuxt/kit",
@@ -28160,7 +28158,7 @@
   },
   {
    "package": "oxc-minify",
-   "measuredVersion": "0.160.0",
+   "measuredVersion": "0.161.0",
    "targets": [
     {
      "target": "@oxc-minify/binding-wasm32-wasi",
@@ -28200,7 +28198,7 @@
   },
   {
    "package": "oxc-parser",
-   "measuredVersion": "0.160.0",
+   "measuredVersion": "0.161.0",
    "targets": [
     {
      "target": "@oxc-parser/binding-wasm32-wasi",
@@ -28261,7 +28259,7 @@
   },
   {
    "package": "oxc-transform",
-   "measuredVersion": "0.160.0",
+   "measuredVersion": "0.161.0",
    "targets": [
     {
      "target": "@oxc-transform/binding-wasm32-wasi",
@@ -29271,6 +29269,28 @@
    ]
   },
   {
+   "package": "react-native-svg",
+   "measuredVersion": "15.16.2",
+   "targets": [
+    {
+     "target": "@react-native/assets-registry",
+     "class": "guarded",
+     "field": "peer",
+     "candidate": false,
+     "reason": "guarded class — the package handles absence, so nothing may be installed for it",
+     "specifiers": [
+      "@react-native/assets-registry/registry"
+     ],
+     "files": [
+      "lib/commonjs/lib/resolveAssetUri.web.js",
+      "lib/module/lib/resolveAssetUri.web.js",
+      "src/lib/resolveAssetUri.web.ts"
+     ],
+     "fileCount": 3
+    }
+   ]
+  },
+  {
    "package": "react-native-svg-transformer",
    "measuredVersion": "1.5.3",
    "targets": [
@@ -29672,7 +29692,7 @@
   },
   {
    "package": "remotion",
-   "measuredVersion": "4.0.547",
+   "measuredVersion": "4.0.548",
    "targets": [
     {
      "target": "zod",
@@ -29944,7 +29964,7 @@
   },
   {
    "package": "satori",
-   "measuredVersion": "0.63.2",
+   "measuredVersion": "0.64.2",
    "targets": [
     {
      "target": "react",
@@ -29959,7 +29979,7 @@
       "dist/experimental.d.ts",
       "dist/index.d.ts",
       "dist/standalone.d.ts",
-      "dist/wasm-9062e2b3.d.ts"
+      "dist/wasm-109b6e02.d.ts"
      ],
      "fileCount": 4
     }
@@ -30284,7 +30304,7 @@
   },
   {
    "package": "svelte-check",
-   "measuredVersion": "4.7.8",
+   "measuredVersion": "4.7.9",
    "targets": [
     {
      "target": "picomatch",
@@ -30490,7 +30510,7 @@
   },
   {
    "package": "systeminformation",
-   "measuredVersion": "5.33.30",
+   "measuredVersion": "5.33.31",
    "targets": [
     {
      "target": "macos-temperature-sensor",
@@ -31372,7 +31392,7 @@
   },
   {
    "package": "vue-router",
-   "measuredVersion": "5.5.3",
+   "measuredVersion": "5.6.0",
    "targets": [
     {
      "target": "@vue/language-core",
@@ -32446,6 +32466,7 @@
    "snappy -> @napi-rs/snappy-openharmony-arm",
    "snappy -> @napi-rs/snappy-openharmony-x64",
    "snappy -> @napi-rs/snappy-win32-x64-gnu",
+   "svelte-check -> @typescript/native",
    "svelte-eslint-parser -> estree",
    "ts-jest -> babel__core",
    "unrs-resolver -> @unrs/resolver-binding-darwin-universal",

@@ -1,5 +1,5 @@
-// @nubjs/extensions 1.0.65 — generated 2026-11-30, do not edit.
-// 747 packages, 1066 undeclared dependencies found by scanning
+// @nubjs/extensions 1.0.65 — generated 2026-12-01, do not edit.
+// 748 packages, 1067 undeclared dependencies found by scanning
 // the 10000 most-downloaded npm packages, plus every rule from
 // @yarnpkg/extensions@2.0.7.
 // https://github.com/nubjs/package-extensions
@@ -8351,6 +8351,19 @@ export const packageExtensions = [
      "optional": true
     },
     "react-native": {
+     "optional": true
+    }
+   }
+  }
+ ],
+ [
+  "react-native-svg@*",
+  {
+   "peerDependencies": {
+    "@react-native/assets-registry": "*"
+   },
+   "peerDependenciesMeta": {
+    "@react-native/assets-registry": {
      "optional": true
     }
    }

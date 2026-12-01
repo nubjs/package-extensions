@@ -765,8 +765,8 @@
           "duplexify"
         ],
         "metaOnly": false,
-        "version": "5.16.1",
-        "why": "latest 5.16.1 is outside <4.2.7"
+        "version": "5.17.0",
+        "why": "latest 5.17.0 is outside <4.2.7"
       },
       {
         "package": "consolidate",
@@ -1010,7 +1010,7 @@
           "vue"
         ],
         "metaOnly": false,
-        "version": "5.5.3",
+        "version": "5.6.0",
         "why": "the package now declares every target"
       },
       {
