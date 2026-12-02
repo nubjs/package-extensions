@@ -1,5 +1,5 @@
-// @nubjs/extensions 1.0.65 — generated 2026-12-01, do not edit.
-// 748 packages, 1067 undeclared dependencies found by scanning
+// @nubjs/extensions 1.0.66 — generated 2026-12-02, do not edit.
+// 747 packages, 1066 undeclared dependencies found by scanning
 // the 10000 most-downloaded npm packages, plus every rule from
 // @yarnpkg/extensions@2.0.7.
 // https://github.com/nubjs/package-extensions
@@ -4139,19 +4139,6 @@ export const packageExtensions = [
    },
    "peerDependenciesMeta": {
     "react": {
-     "optional": true
-    }
-   }
-  }
- ],
- [
-  "@storybook/builder-webpack5@*",
-  {
-   "peerDependencies": {
-    "@storybook/global": "*"
-   },
-   "peerDependenciesMeta": {
-    "@storybook/global": {
      "optional": true
     }
    }

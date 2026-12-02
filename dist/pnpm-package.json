@@ -3370,16 +3370,6 @@
           }
         }
       },
-      "@storybook/builder-webpack5@*": {
-        "peerDependencies": {
-          "@storybook/global": "*"
-        },
-        "peerDependenciesMeta": {
-          "@storybook/global": {
-            "optional": true
-          }
-        }
-      },
       "@storybook/core@*": {
         "peerDependencies": {
           "react": "*",

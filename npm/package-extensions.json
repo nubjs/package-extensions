@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01",
+ "generated": "2026-12-02",
  "corpus": {
   "ranking": "npm-high-impact topDownload",
   "size": 10000,
@@ -8,8 +8,8 @@
  },
  "sources": {
   "scan": {
-   "entries": 1067,
-   "packages": 616
+   "entries": 1066,
+   "packages": 615
   },
   "yarn": {
    "package": "@yarnpkg/extensions",
@@ -28,19 +28,19 @@
   }
  },
  "totals": {
-  "packages": 748,
-  "selectors": 768,
-  "entries": 1067,
+  "packages": 747,
+  "selectors": 767,
+  "entries": 1066,
   "byClass": {
    "runtime": 157,
-   "adapter": 124,
+   "adapter": 123,
    "types": 478,
    "deep-path": 0,
    "guarded": 308
   },
   "byField": {
    "dependency": 21,
-   "peer": 1046
+   "peer": 1045
   },
   "candidatesForReview": 60,
   "droppedUnpublishedTargets": 203,
@@ -744,7 +744,7 @@
     "svelte/compiler"
    ],
    "files": [
-    "bin/svelte_extractor-BXUkNMU7.js"
+    "bin/svelte_extractor-D1FrMysZ.js"
    ]
   },
   {
@@ -6209,16 +6209,6 @@
    },
    "peerDependenciesMeta": {
     "react": {
-     "optional": true
-    }
-   }
-  },
-  "@storybook/builder-webpack5@*": {
-   "peerDependencies": {
-    "@storybook/global": "*"
-   },
-   "peerDependenciesMeta": {
-    "@storybook/global": {
      "optional": true
     }
    }
@@ -12177,7 +12167,7 @@
   },
   {
    "package": "@angular/common",
-   "measuredVersion": "22.3.0",
+   "measuredVersion": "22.3.2",
    "targets": [
     {
      "target": "@angular/upgrade",
@@ -12198,7 +12188,7 @@
   },
   {
    "package": "@angular/language-service",
-   "measuredVersion": "22.3.0",
+   "measuredVersion": "22.3.2",
    "targets": [
     {
      "target": "@angular/compiler",
@@ -12265,7 +12255,7 @@
   },
   {
    "package": "@angular/router",
-   "measuredVersion": "22.3.0",
+   "measuredVersion": "22.3.2",
    "targets": [
     {
      "target": "@angular/upgrade",
@@ -12286,7 +12276,7 @@
   },
   {
    "package": "@anthropic-ai/sdk",
-   "measuredVersion": "1.15.0",
+   "measuredVersion": "1.16.0",
    "targets": [
     {
      "target": "node-fetch",
@@ -12402,7 +12392,7 @@
   },
   {
    "package": "@applitools/spec-driver-webdriver",
-   "measuredVersion": "1.7.0",
+   "measuredVersion": "1.7.1",
    "targets": [
     {
      "target": "@applitools/test-utils",
@@ -12533,7 +12523,7 @@
   },
   {
    "package": "@astrojs/sitemap",
-   "measuredVersion": "3.7.6",
+   "measuredVersion": "3.7.7",
    "targets": [
     {
      "target": "astro",
@@ -13151,7 +13141,7 @@
   },
   {
    "package": "@dataform/core",
-   "measuredVersion": "3.1.9",
+   "measuredVersion": "3.1.10",
    "targets": [
     {
      "target": "long",
@@ -14493,7 +14483,7 @@
   },
   {
    "package": "@google/gemini-cli",
-   "measuredVersion": "0.71.1",
+   "measuredVersion": "0.72.0",
    "targets": [
     {
      "target": "bufferutil",
@@ -16008,7 +15998,7 @@
   },
   {
    "package": "@nuxt/devtools",
-   "measuredVersion": "4.2.2",
+   "measuredVersion": "4.3.0",
    "targets": [
     {
      "target": "@nuxt/schema",
@@ -16042,7 +16032,7 @@
   },
   {
    "package": "@nuxt/devtools-kit",
-   "measuredVersion": "4.2.2",
+   "measuredVersion": "4.3.0",
    "targets": [
     {
      "target": "@nuxt/schema",
@@ -16055,7 +16045,7 @@
      ],
      "files": [
       "dist/index.d.mts",
-      "dist/shared/devtools-kit.DvZAnLVa.d.mts",
+      "dist/shared/devtools-kit.ihEzlG-x.d.mts",
       "dist/types.d.mts"
      ],
      "fileCount": 3
@@ -16072,7 +16062,7 @@
      ],
      "files": [
       "dist/index.d.mts",
-      "dist/shared/devtools-kit.DvZAnLVa.d.mts",
+      "dist/shared/devtools-kit.ihEzlG-x.d.mts",
       "dist/types.d.mts"
      ],
      "fileCount": 3
@@ -16088,7 +16078,7 @@
      ],
      "files": [
       "dist/index.d.mts",
-      "dist/shared/devtools-kit.DvZAnLVa.d.mts",
+      "dist/shared/devtools-kit.ihEzlG-x.d.mts",
       "dist/types.d.mts"
      ],
      "fileCount": 3
@@ -16133,7 +16123,7 @@
      ],
      "files": [
       "dist/index.d.mts",
-      "dist/shared/devtools-kit.DvZAnLVa.d.mts",
+      "dist/shared/devtools-kit.ihEzlG-x.d.mts",
       "dist/types.d.mts"
      ],
      "fileCount": 3
@@ -16177,7 +16167,7 @@
      ],
      "files": [
       "dist/index.d.mts",
-      "dist/shared/devtools-kit.DvZAnLVa.d.mts",
+      "dist/shared/devtools-kit.ihEzlG-x.d.mts",
       "dist/types.d.mts"
      ],
      "fileCount": 3
@@ -16193,7 +16183,7 @@
      ],
      "files": [
       "dist/index.d.mts",
-      "dist/shared/devtools-kit.DvZAnLVa.d.mts",
+      "dist/shared/devtools-kit.ihEzlG-x.d.mts",
       "dist/types.d.mts"
      ],
      "fileCount": 3
@@ -16211,7 +16201,7 @@
       "dist/index.d.mts",
       "dist/runtime/host-client.mjs",
       "dist/runtime/iframe-client.mjs",
-      "dist/shared/devtools-kit.DvZAnLVa.d.mts",
+      "dist/shared/devtools-kit.ihEzlG-x.d.mts",
       "dist/types.d.mts"
      ],
      "fileCount": 5
@@ -16227,7 +16217,7 @@
      ],
      "files": [
       "dist/index.d.mts",
-      "dist/shared/devtools-kit.DvZAnLVa.d.mts",
+      "dist/shared/devtools-kit.ihEzlG-x.d.mts",
       "dist/types.d.mts"
      ],
      "fileCount": 3
@@ -17880,7 +17870,7 @@
   },
   {
    "package": "@oclif/core",
-   "measuredVersion": "5.1.12",
+   "measuredVersion": "5.1.14",
    "targets": [
     {
      "target": "pnpapi",
@@ -18604,7 +18594,7 @@
   },
   {
    "package": "@react-native-community/cli",
-   "measuredVersion": "21.0.0",
+   "measuredVersion": "21.1.0",
    "targets": [
     {
      "target": "@react-native-community/cli-config-apple",
@@ -18616,9 +18606,10 @@
       "@react-native-community/cli-config-apple"
      ],
      "files": [
-      "build/commands/init/init.js"
+      "build/commands/init/init.js",
+      "build/commands/init/spm.js"
      ],
-     "fileCount": 1
+     "fileCount": 2
     },
     {
      "target": "@react-native-community/cli-platform-apple",
@@ -18641,18 +18632,20 @@
      "candidate": false,
      "reason": "guarded class — the package handles absence, so nothing may be installed for it",
      "specifiers": [
-      "react-native"
+      "react-native",
+      "react-native/scripts/setup-apple-spm"
      ],
      "files": [
-      "build/commands/init/init.js"
+      "build/commands/init/init.js",
+      "build/commands/init/spm.js"
      ],
-     "fileCount": 1
+     "fileCount": 2
     }
    ]
   },
   {
    "package": "@react-native-community/cli-clean",
-   "measuredVersion": "21.0.0",
+   "measuredVersion": "21.1.0",
    "targets": [
     {
      "target": "@react-native-community/cli-types",
@@ -18672,7 +18665,7 @@
   },
   {
    "package": "@react-native-community/cli-config",
-   "measuredVersion": "21.0.0",
+   "measuredVersion": "21.1.0",
    "targets": [
     {
      "target": "@react-native-community/cli-types",
@@ -18693,7 +18686,7 @@
   },
   {
    "package": "@react-native-community/cli-config-apple",
-   "measuredVersion": "21.0.0",
+   "measuredVersion": "21.1.0",
    "targets": [
     {
      "target": "@react-native-community/cli-types",
@@ -18744,7 +18737,7 @@
   },
   {
    "package": "@react-native-community/cli-doctor",
-   "measuredVersion": "21.0.0",
+   "measuredVersion": "21.1.0",
    "targets": [
     {
      "target": "@react-native-community/cli-types",
@@ -18799,7 +18792,7 @@
   },
   {
    "package": "@react-native-community/cli-platform-android",
-   "measuredVersion": "21.0.0",
+   "measuredVersion": "21.1.0",
    "targets": [
     {
      "target": "@react-native-community/cli-types",
@@ -18821,7 +18814,7 @@
   },
   {
    "package": "@react-native-community/cli-platform-apple",
-   "measuredVersion": "21.0.0",
+   "measuredVersion": "21.1.0",
    "targets": [
     {
      "target": "@react-native-community/cli-types",
@@ -18857,7 +18850,7 @@
   },
   {
    "package": "@react-native-community/cli-platform-ios",
-   "measuredVersion": "21.0.0",
+   "measuredVersion": "21.1.0",
    "targets": [
     {
      "target": "@react-native-community/cli-types",
@@ -19496,7 +19489,7 @@
   },
   {
    "package": "@rsbuild/core",
-   "measuredVersion": "2.3.6",
+   "measuredVersion": "2.3.7",
    "targets": [
     {
      "target": "tsx",
@@ -19643,7 +19636,7 @@
   },
   {
    "package": "@scalar/types",
-   "measuredVersion": "0.34.0",
+   "measuredVersion": "0.34.1",
    "targets": [
     {
      "target": "har-format",
@@ -19752,7 +19745,7 @@
   },
   {
    "package": "@sentry/vercel-edge",
-   "measuredVersion": "11.21.0",
+   "measuredVersion": "11.22.0",
    "targets": [
     {
      "target": "@sentry/opentelemetry",
@@ -19860,7 +19853,7 @@
   },
   {
    "package": "@sigstore/sign",
-   "measuredVersion": "5.1.0",
+   "measuredVersion": "5.1.1",
    "targets": [
     {
      "target": "@sigstore/rekor-types",
@@ -20155,7 +20148,7 @@
   },
   {
    "package": "@storybook/addon-a11y",
-   "measuredVersion": "10.6.9",
+   "measuredVersion": "11.0.0",
    "targets": [
     {
      "target": "@storybook/icons",
@@ -20203,7 +20196,7 @@
   },
   {
    "package": "@storybook/addon-designs",
-   "measuredVersion": "12.0.0",
+   "measuredVersion": "13.0.0",
    "targets": [
     {
      "target": "@storybook/icons",
@@ -20215,7 +20208,7 @@
       "@storybook/icons"
      ],
      "files": [
-      "dist/chunk-6WFNP6UH.js"
+      "dist/chunk-54J57ST2.js"
      ],
      "fileCount": 1
     }
@@ -20257,7 +20250,7 @@
   },
   {
    "package": "@storybook/addon-onboarding",
-   "measuredVersion": "10.6.9",
+   "measuredVersion": "11.0.0",
    "targets": [
     {
      "target": "@storybook/icons",
@@ -20269,7 +20262,7 @@
       "@storybook/icons"
      ],
      "files": [
-      "dist/_browser-chunks/Onboarding-ISBUXTH6.js"
+      "dist/_browser-chunks/Onboarding-SR6LWOES.js"
      ],
      "fileCount": 1
     },
@@ -20283,9 +20276,9 @@
       "react"
      ],
      "files": [
-      "dist/_browser-chunks/Onboarding-ISBUXTH6.js",
-      "dist/_browser-chunks/Survey-ONUNS54C.js",
-      "dist/_browser-chunks/chunk-IQU35HZW.js",
+      "dist/_browser-chunks/Onboarding-SR6LWOES.js",
+      "dist/_browser-chunks/Survey-VJEGT4RP.js",
+      "dist/_browser-chunks/chunk-KOESDW5S.js",
       "dist/manager.js"
      ],
      "fileCount": 4
@@ -20301,7 +20294,7 @@
       "react-dom"
      ],
      "files": [
-      "dist/_browser-chunks/Onboarding-ISBUXTH6.js",
+      "dist/_browser-chunks/Onboarding-SR6LWOES.js",
       "dist/manager.js"
      ],
      "fileCount": 2
@@ -20310,7 +20303,7 @@
   },
   {
    "package": "@storybook/addon-themes",
-   "measuredVersion": "10.6.9",
+   "measuredVersion": "11.0.0",
    "targets": [
     {
      "target": "@storybook/icons",
@@ -20345,7 +20338,7 @@
   },
   {
    "package": "@storybook/addon-vitest",
-   "measuredVersion": "10.6.9",
+   "measuredVersion": "11.0.0",
    "targets": [
     {
      "target": "react",
@@ -20358,26 +20351,6 @@
      ],
      "files": [
       "dist/manager.js"
-     ],
-     "fileCount": 1
-    }
-   ]
-  },
-  {
-   "package": "@storybook/builder-webpack5",
-   "measuredVersion": "10.6.9",
-   "targets": [
-    {
-     "target": "@storybook/global",
-     "class": "adapter",
-     "field": "peer",
-     "candidate": false,
-     "reason": "adapter class — the consumer picked and installed the backend",
-     "specifiers": [
-      "@storybook/global"
-     ],
-     "files": [
-      "templates/virtualModuleModernEntry.js"
      ],
      "fileCount": 1
     }
@@ -20465,7 +20438,7 @@
   },
   {
    "package": "@storybook/nextjs",
-   "measuredVersion": "10.6.9",
+   "measuredVersion": "11.0.0",
    "targets": [
     {
      "target": "sb-original",
@@ -20487,7 +20460,7 @@
   },
   {
    "package": "@storybook/nextjs-vite",
-   "measuredVersion": "10.6.9",
+   "measuredVersion": "11.0.0",
    "targets": [
     {
      "target": "sb-original",
@@ -22917,7 +22890,7 @@
   },
   {
    "package": "@whiskeysockets/baileys",
-   "measuredVersion": "7.0.0-rc14",
+   "measuredVersion": "7.0.0",
    "targets": [
     {
      "target": "long",
@@ -23509,7 +23482,7 @@
   },
   {
    "package": "astro",
-   "measuredVersion": "7.4.13",
+   "measuredVersion": "7.4.14",
    "targets": [
     {
      "target": "@astrojs/cloudflare",
@@ -24062,7 +24035,7 @@
   },
   {
    "package": "cypress",
-   "measuredVersion": "16.4.0",
+   "measuredVersion": "16.5.0",
    "targets": [
     {
      "target": "@angular/common",
@@ -24887,7 +24860,7 @@
   },
   {
    "package": "eslint-plugin-jsdoc",
-   "measuredVersion": "65.6.2",
+   "measuredVersion": "65.6.3",
    "targets": [
     {
      "target": "@eslint/core",
@@ -26940,7 +26913,7 @@
   },
   {
    "package": "knip",
-   "measuredVersion": "6.49.0",
+   "measuredVersion": "6.50.0",
    "targets": [
     {
      "target": "vue",
@@ -26980,7 +26953,7 @@
   },
   {
    "package": "langsmith",
-   "measuredVersion": "0.14.1",
+   "measuredVersion": "0.14.2",
    "targets": [
     {
      "target": "@jest/globals",
@@ -27231,7 +27204,7 @@
   },
   {
    "package": "mermaid",
-   "measuredVersion": "12.4.0",
+   "measuredVersion": "12.4.1",
    "targets": [
     {
      "target": "@iconify/types",
@@ -28379,7 +28352,7 @@
   },
   {
    "package": "playwright-core",
-   "measuredVersion": "1.65.1",
+   "measuredVersion": "1.65.2",
    "targets": [
     {
      "target": "bufferutil",
@@ -28566,7 +28539,7 @@
   },
   {
    "package": "posthog-node",
-   "measuredVersion": "6.2.1",
+   "measuredVersion": "6.2.3",
    "targets": [
     {
      "target": "express",
@@ -29116,7 +29089,7 @@
   },
   {
    "package": "react-native-gesture-handler",
-   "measuredVersion": "3.5.0",
+   "measuredVersion": "3.5.1",
    "targets": [
     {
      "target": "react-native-reanimated",
@@ -29391,7 +29364,7 @@
   },
   {
    "package": "react-native-worklets",
-   "measuredVersion": "0.14.0",
+   "measuredVersion": "0.14.1",
    "targets": [
     {
      "target": "@babel/plugin-transform-react-jsx",
@@ -29813,7 +29786,7 @@
   },
   {
    "package": "rrdom",
-   "measuredVersion": "2.2.2",
+   "measuredVersion": "2.3.1",
    "targets": [
     {
      "target": "@rrweb/types",
@@ -29833,7 +29806,7 @@
   },
   {
    "package": "rrweb-snapshot",
-   "measuredVersion": "2.2.2",
+   "measuredVersion": "2.3.1",
    "targets": [
     {
      "target": "@rrweb/types",
@@ -29964,7 +29937,7 @@
   },
   {
    "package": "satori",
-   "measuredVersion": "0.64.2",
+   "measuredVersion": "0.64.3",
    "targets": [
     {
      "target": "react",
@@ -30172,7 +30145,7 @@
   },
   {
    "package": "storybook",
-   "measuredVersion": "10.6.9",
+   "measuredVersion": "11.0.0",
    "targets": [
     {
      "target": "react",
@@ -30185,16 +30158,16 @@
       "react/jsx-runtime"
      ],
      "files": [
-      "dist/_browser-chunks/WithTooltip-CDUNV5IS.js",
-      "dist/_browser-chunks/chunk-J3E3FSHW.js",
-      "dist/_browser-chunks/chunk-W22LQPXL.js",
-      "dist/_browser-chunks/syntaxhighlighter-4REYKNEV.js",
+      "dist/_browser-chunks/chunk-BWBQ22C7.js",
+      "dist/_browser-chunks/chunk-J7ADXWXE.js",
+      "dist/_browser-chunks/syntaxhighlighter-B2MAAL74.js",
+      "dist/chunk-BlqgNOiL.d.ts",
       "dist/chunk-BxCdsGId.d.ts",
-      "dist/chunk-CGyOUSP9.d.ts",
-      "dist/chunk-CSYKg21N.d.ts",
-      "dist/chunk-CdMoRv3z.d.ts"
+      "dist/chunk-dLcg-krh.d.ts",
+      "dist/components/index.d.ts",
+      "dist/components/index.js"
      ],
-     "fileCount": 15
+     "fileCount": 13
     },
     {
      "target": "react-dom",
@@ -30206,11 +30179,10 @@
       "react-dom"
      ],
      "files": [
-      "dist/_browser-chunks/WithTooltip-CDUNV5IS.js",
-      "dist/_browser-chunks/chunk-W22LQPXL.js",
+      "dist/_browser-chunks/chunk-BWBQ22C7.js",
       "dist/components/index.js"
      ],
-     "fileCount": 3
+     "fileCount": 2
     },
     {
      "target": "valibot",
@@ -30230,7 +30202,7 @@
   },
   {
    "package": "storybook-addon-pseudo-states",
-   "measuredVersion": "10.6.9",
+   "measuredVersion": "11.0.0",
    "targets": [
     {
      "target": "@storybook/icons",
@@ -31090,7 +31062,7 @@
   },
   {
    "package": "vite",
-   "measuredVersion": "8.4.0",
+   "measuredVersion": "8.4.1",
    "targets": [
     {
      "target": "pnpapi",
@@ -31454,7 +31426,7 @@
   },
   {
    "package": "vuetify",
-   "measuredVersion": "4.3.5",
+   "measuredVersion": "4.3.6",
    "targets": [
     {
      "target": "@vue/reactivity",
@@ -31573,7 +31545,7 @@
   },
   {
    "package": "workerd",
-   "measuredVersion": "1.20261129.1",
+   "measuredVersion": "1.20261201.1",
    "targets": [
     {
      "target": "pnpapi",
@@ -31593,7 +31565,7 @@
   },
   {
    "package": "wrangler",
-   "measuredVersion": "4.169.1",
+   "measuredVersion": "4.170.0",
    "targets": [
     {
      "target": "babylon",
@@ -31745,7 +31717,7 @@
  "candidates": [
   {
    "package": "@applitools/spec-driver-webdriver",
-   "measuredVersion": "1.7.0",
+   "measuredVersion": "1.7.1",
    "target": "@applitools/test-utils",
    "specifiers": [
     "@applitools/test-utils/src/parse-env"
@@ -31892,7 +31864,7 @@
   },
   {
    "package": "@react-native-community/cli",
-   "measuredVersion": "21.0.0",
+   "measuredVersion": "21.1.0",
    "target": "@react-native-community/cli-config-apple",
    "specifiers": [
     "@react-native-community/cli-config-apple"
@@ -31900,7 +31872,7 @@
   },
   {
    "package": "@react-native-community/cli",
-   "measuredVersion": "21.0.0",
+   "measuredVersion": "21.1.0",
    "target": "@react-native-community/cli-platform-apple",
    "specifiers": [
     "@react-native-community/cli-platform-apple"
@@ -31908,7 +31880,7 @@
   },
   {
    "package": "@react-native-community/cli-config-apple",
-   "measuredVersion": "21.0.0",
+   "measuredVersion": "21.1.0",
    "target": "fs-extra",
    "specifiers": [
     "fs-extra"
@@ -31916,7 +31888,7 @@
   },
   {
    "package": "@react-native-community/cli-doctor",
-   "measuredVersion": "21.0.0",
+   "measuredVersion": "21.1.0",
    "target": "fs-extra",
    "specifiers": [
     "fs-extra"
@@ -31924,7 +31896,7 @@
   },
   {
    "package": "@react-native-community/cli-platform-apple",
-   "measuredVersion": "21.0.0",
+   "measuredVersion": "21.1.0",
    "target": "fs-extra",
    "specifiers": [
     "fs-extra"
@@ -31932,7 +31904,7 @@
   },
   {
    "package": "@storybook/nextjs-vite",
-   "measuredVersion": "10.6.9",
+   "measuredVersion": "11.0.0",
    "target": "sb-original",
    "specifiers": [
     "sb-original/image-context"
@@ -31948,7 +31920,7 @@
   },
   {
    "package": "astro",
-   "measuredVersion": "7.4.13",
+   "measuredVersion": "7.4.14",
    "target": "@astrojs/cloudflare",
    "specifiers": [
     "@astrojs/cloudflare/info"
@@ -32188,7 +32160,7 @@
   },
   {
    "package": "react-native-gesture-handler",
-   "measuredVersion": "3.5.0",
+   "measuredVersion": "3.5.1",
    "target": "react-native-reanimated",
    "specifiers": [
     "react-native-reanimated",
@@ -32198,7 +32170,7 @@
   },
   {
    "package": "react-native-gesture-handler",
-   "measuredVersion": "3.5.0",
+   "measuredVersion": "3.5.1",
    "target": "react-native-worklets",
    "specifiers": [
     "react-native-worklets"

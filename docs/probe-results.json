@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01",
-  "dataset": "e2505fbc665b0bc6",
+  "generated": "2026-12-02",
+  "dataset": "2684e6292f8df01f",
   "instrument": {
     "yarn": "4.18.0",
     "mode": "pnp, pnpFallbackMode: none"
@@ -8,25 +8,19 @@
   "tally": {
     "confirmed": 2,
     "confirmedViaPath": 6,
-    "notOnImport": 43,
-    "installFailed": 0,
+    "notOnImport": 35,
+    "installFailed": 8,
     "inconclusive": 2
   },
   "results": [
     {
       "package": "@applitools/spec-driver-webdriver",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "expected": [
         "@applitools/test-utils"
       ],
-      "verdict": "notOnImport",
-      "confirmed": [],
-      "confirmedViaPath": [],
-      "citedPathsTried": 1,
-      "accessedButNotPredicted": [],
-      "unprovidedPeers": [],
-      "byOtherIssuers": [],
-      "specifiersTried": 2
+      "verdict": "installFailed",
+      "detail": "\u001b[94m➤\u001b[39m YN0000: · Yarn 4.18.0\n\u001b[94m➤\u001b[39m \u001b[90mYN0000\u001b[39m: ┌ Resolution step\n::group::Resolution step\n\u001b[91m➤\u001b[39m YN0016: │ \u001b[38;5;166m@applitools/\u001b[39m\u001b[38;5;173mspec-driver-webdriver\u001b[39m\u001b[38;5;37m@\u001b[39m\u001b[38;5;37mnpm:1.7.1\u001b[39m: All versions satisfying \"1.7.1\" are quarantined\n::endgroup::\n\u001b[9"
     },
     {
       "package": "@ardatan/relay-compiler",
@@ -322,90 +316,54 @@
     },
     {
       "package": "@react-native-community/cli",
-      "version": "21.0.0",
+      "version": "21.1.0",
       "expected": [
         "@react-native-community/cli-config-apple",
         "@react-native-community/cli-platform-apple",
         "react-native"
       ],
-      "verdict": "notOnImport",
-      "confirmed": [],
-      "confirmedViaPath": [],
-      "citedPathsTried": 1,
-      "accessedButNotPredicted": [],
-      "unprovidedPeers": [],
-      "byOtherIssuers": [],
-      "specifiersTried": 2
+      "verdict": "installFailed",
+      "detail": "\u001b[94m➤\u001b[39m YN0000: · Yarn 4.18.0\n\u001b[94m➤\u001b[39m \u001b[90mYN0000\u001b[39m: ┌ Resolution step\n::group::Resolution step\n\u001b[91m➤\u001b[39m YN0016: │ \u001b[38;5;166m@react-native-community/\u001b[39m\u001b[38;5;173mcli\u001b[39m\u001b[38;5;37m@\u001b[39m\u001b[38;5;37mnpm:21.1.0\u001b[39m: All versions satisfying \"21.1.0\" are quarantined\n::endgroup::\n\u001b[91m➤\u001b"
     },
     {
       "package": "@react-native-community/cli-config-apple",
-      "version": "21.0.0",
+      "version": "21.1.0",
       "expected": [
         "@react-native-community/cli-types",
         "fs-extra",
         "ora"
       ],
-      "verdict": "notOnImport",
-      "confirmed": [],
-      "confirmedViaPath": [],
-      "citedPathsTried": 6,
-      "accessedButNotPredicted": [],
-      "unprovidedPeers": [],
-      "byOtherIssuers": [],
-      "specifiersTried": 7
+      "verdict": "installFailed",
+      "detail": "\u001b[94m➤\u001b[39m YN0000: · Yarn 4.18.0\n\u001b[94m➤\u001b[39m \u001b[90mYN0000\u001b[39m: ┌ Resolution step\n::group::Resolution step\n\u001b[91m➤\u001b[39m YN0016: │ \u001b[38;5;166m@react-native-community/\u001b[39m\u001b[38;5;173mcli-config-apple\u001b[39m\u001b[38;5;37m@\u001b[39m\u001b[38;5;37mnpm:21.1.0\u001b[39m: All versions satisfying \"21.1.0\" are quarantined\n::endgr"
     },
     {
       "package": "@react-native-community/cli-doctor",
-      "version": "21.0.0",
+      "version": "21.1.0",
       "expected": [
         "@react-native-community/cli-types",
         "fs-extra"
       ],
-      "verdict": "notOnImport",
-      "confirmed": [],
-      "confirmedViaPath": [],
-      "citedPathsTried": 3,
-      "accessedButNotPredicted": [],
-      "unprovidedPeers": [],
-      "byOtherIssuers": [],
-      "specifiersTried": 4
+      "verdict": "installFailed",
+      "detail": "\u001b[94m➤\u001b[39m YN0000: · Yarn 4.18.0\n\u001b[94m➤\u001b[39m \u001b[90mYN0000\u001b[39m: ┌ Resolution step\n::group::Resolution step\n\u001b[91m➤\u001b[39m YN0016: │ \u001b[38;5;166m@react-native-community/\u001b[39m\u001b[38;5;173mcli-doctor\u001b[39m\u001b[38;5;37m@\u001b[39m\u001b[38;5;37mnpm:21.1.0\u001b[39m: All versions satisfying \"21.1.0\" are quarantined\n::endgroup::\n"
     },
     {
       "package": "@react-native-community/cli-platform-apple",
-      "version": "21.0.0",
+      "version": "21.1.0",
       "expected": [
         "@react-native-community/cli-types",
         "fs-extra"
       ],
-      "verdict": "notOnImport",
-      "confirmed": [],
-      "confirmedViaPath": [],
-      "citedPathsTried": 4,
-      "accessedButNotPredicted": [],
-      "unprovidedPeers": [],
-      "byOtherIssuers": [],
-      "specifiersTried": 5
+      "verdict": "installFailed",
+      "detail": "\u001b[94m➤\u001b[39m YN0000: · Yarn 4.18.0\n\u001b[94m➤\u001b[39m \u001b[90mYN0000\u001b[39m: ┌ Resolution step\n::group::Resolution step\n\u001b[91m➤\u001b[39m YN0016: │ \u001b[38;5;166m@react-native-community/\u001b[39m\u001b[38;5;173mcli-platform-apple\u001b[39m\u001b[38;5;37m@\u001b[39m\u001b[38;5;37mnpm:21.1.0\u001b[39m: All versions satisfying \"21.1.0\" are quarantined\n::end"
     },
     {
       "package": "@storybook/nextjs-vite",
-      "version": "10.6.9",
+      "version": "11.0.0",
       "expected": [
         "sb-original"
       ],
-      "verdict": "notOnImport",
-      "confirmed": [],
-      "confirmedViaPath": [],
-      "citedPathsTried": 1,
-      "accessedButNotPredicted": [],
-      "unprovidedPeers": [
-        "storybook",
-        "next",
-        "react"
-      ],
-      "byOtherIssuers": [
-        "vite-tsconfig-paths -> vite (unprovided peer)"
-      ],
-      "specifiersTried": 12
+      "verdict": "installFailed",
+      "detail": "\u001b[94m➤\u001b[39m YN0000: · Yarn 4.18.0\n\u001b[94m➤\u001b[39m \u001b[90mYN0000\u001b[39m: ┌ Resolution step\n::group::Resolution step\n\u001b[91m➤\u001b[39m YN0016: │ \u001b[38;5;166m@storybook/\u001b[39m\u001b[38;5;173mnextjs-vite\u001b[39m\u001b[38;5;37m@\u001b[39m\u001b[38;5;37mnpm:11.0.0\u001b[39m: All versions satisfying \"11.0.0\" are quarantined\n::endgroup::\n\u001b[91m➤\u001b[39m "
     },
     {
       "package": "@swagger-api/apidom-reference",
@@ -427,18 +385,12 @@
     },
     {
       "package": "astro",
-      "version": "7.4.13",
+      "version": "7.4.14",
       "expected": [
         "@astrojs/cloudflare"
       ],
-      "verdict": "notOnImport",
-      "confirmed": [],
-      "confirmedViaPath": [],
-      "citedPathsTried": 1,
-      "accessedButNotPredicted": [],
-      "unprovidedPeers": [],
-      "byOtherIssuers": [],
-      "specifiersTried": 27
+      "verdict": "installFailed",
+      "detail": "\u001b[94m➤\u001b[39m YN0000: · Yarn 4.18.0\n\u001b[94m➤\u001b[39m \u001b[90mYN0000\u001b[39m: ┌ Resolution step\n::group::Resolution step\n\u001b[91m➤\u001b[39m YN0016: │ \u001b[38;5;173mastro\u001b[39m\u001b[38;5;37m@\u001b[39m\u001b[38;5;37mnpm:7.4.14\u001b[39m: All versions satisfying \"7.4.14\" are quarantined\n::endgroup::\n\u001b[91m➤\u001b[39m YN0016: \u001b[38;5;173mastro\u001b[39m\u001b[38"
     },
     {
       "package": "domino",
@@ -796,19 +748,13 @@
     },
     {
       "package": "react-native-gesture-handler",
-      "version": "3.5.0",
+      "version": "3.5.1",
       "expected": [
         "react-native-reanimated",
         "react-native-worklets"
       ],
-      "verdict": "notOnImport",
-      "confirmed": [],
-      "confirmedViaPath": [],
-      "citedPathsTried": 9,
-      "accessedButNotPredicted": [],
-      "unprovidedPeers": [],
-      "byOtherIssuers": [],
-      "specifiersTried": 10
+      "verdict": "installFailed",
+      "detail": "\u001b[94m➤\u001b[39m YN0000: · Yarn 4.18.0\n\u001b[94m➤\u001b[39m \u001b[90mYN0000\u001b[39m: ┌ Resolution step\n::group::Resolution step\n\u001b[91m➤\u001b[39m YN0016: │ \u001b[38;5;173mreact-native-gesture-handler\u001b[39m\u001b[38;5;37m@\u001b[39m\u001b[38;5;37mnpm:3.5.1\u001b[39m: All versions satisfying \"3.5.1\" are quarantined\n::endgroup::\n\u001b[91m➤\u001b[39m YN0016: \u001b[38"
     },
     {
       "package": "react-native-reanimated",
@@ -913,7 +859,7 @@
         "yamlparser"
       ],
       "verdict": "inconclusive",
-      "detail": "(node:6154) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.\n(Use `node --trace-deprecation ...` to show where the warning was created)\n/tmp/probe-fG9aWX/.pnp.cjs:5750\n      throw EROFS(`open '${p}'`);\n      ^\n\nError: EROFS: read-only file"
+      "detail": "(node:5745) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.\n(Use `node --trace-deprecation ...` to show where the warning was created)\n/tmp/probe-64ozqf/.pnp.cjs:5750\n      throw EROFS(`open '${p}'`);\n      ^\n\nError: EROFS: read-only file"
     }
   ]
 }

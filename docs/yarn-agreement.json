@@ -683,8 +683,8 @@
           "vue-template-compiler"
         ],
         "metaOnly": false,
-        "version": "9.2.0",
-        "why": "latest 9.2.0 is outside <=6.3.4"
+        "version": "9.2.3",
+        "why": "latest 9.2.3 is outside <=6.3.4"
       },
       {
         "package": "react-draggable",
@@ -909,8 +909,8 @@
           "jest-matcher-utils"
         ],
         "metaOnly": false,
-        "version": "1.65.1",
-        "why": "latest 1.65.1 is outside <=1.14.1"
+        "version": "1.65.2",
+        "why": "latest 1.65.2 is outside <=1.14.1"
       },
       {
         "package": "webpack",

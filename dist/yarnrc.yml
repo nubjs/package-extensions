@@ -1,5 +1,5 @@
-# Generated 2026-12-01 from the 10000 most-downloaded npm packages.
-# 748 packages, 1067 undeclared dependencies.
+# Generated 2026-12-02 from the 10000 most-downloaded npm packages.
+# 747 packages, 1066 undeclared dependencies.
 # Source, method and per-entry evidence: https://github.com/nubjs/package-extensions
 # Do not hand-edit — this block is regenerated.
 
@@ -2155,12 +2155,6 @@ packageExtensions:
       react: "*"
     peerDependenciesMeta:
       react:
-        optional: true
-  "@storybook/builder-webpack5@*":
-    peerDependencies:
-      "@storybook/global": "*"
-    peerDependenciesMeta:
-      "@storybook/global":
         optional: true
   "@storybook/core@*":
     peerDependencies:
