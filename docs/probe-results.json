@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-02",
-  "dataset": "2684e6292f8df01f",
+  "generated": "2026-12-03",
+  "dataset": "8e620e9d846cff99",
   "instrument": {
     "yarn": "4.18.0",
     "mode": "pnp, pnpFallbackMode: none"
   },
   "tally": {
     "confirmed": 2,
-    "confirmedViaPath": 6,
-    "notOnImport": 35,
-    "installFailed": 8,
+    "confirmedViaPath": 4,
+    "notOnImport": 36,
+    "installFailed": 10,
     "inconclusive": 2
   },
   "results": [
@@ -19,8 +19,14 @@
       "expected": [
         "@applitools/test-utils"
       ],
-      "verdict": "installFailed",
-      "detail": "\u001b[94m➤\u001b[39m YN0000: · Yarn 4.18.0\n\u001b[94m➤\u001b[39m \u001b[90mYN0000\u001b[39m: ┌ Resolution step\n::group::Resolution step\n\u001b[91m➤\u001b[39m YN0016: │ \u001b[38;5;166m@applitools/\u001b[39m\u001b[38;5;173mspec-driver-webdriver\u001b[39m\u001b[38;5;37m@\u001b[39m\u001b[38;5;37mnpm:1.7.1\u001b[39m: All versions satisfying \"1.7.1\" are quarantined\n::endgroup::\n\u001b[9"
+      "verdict": "notOnImport",
+      "confirmed": [],
+      "confirmedViaPath": [],
+      "citedPathsTried": 1,
+      "accessedButNotPredicted": [],
+      "unprovidedPeers": [],
+      "byOtherIssuers": [],
+      "specifiersTried": 2
     },
     {
       "package": "@ardatan/relay-compiler",
@@ -68,6 +74,17 @@
       "unprovidedPeers": [],
       "byOtherIssuers": [],
       "specifiersTried": 3
+    },
+    {
+      "package": "@expo/metro-config",
+      "version": "58.0.25",
+      "expected": [
+        "babel-preset-expo",
+        "expo-widgets",
+        "metro-runtime"
+      ],
+      "verdict": "installFailed",
+      "detail": "\u001b[94m➤\u001b[39m YN0000: · Yarn 4.18.0\n\u001b[94m➤\u001b[39m \u001b[90mYN0000\u001b[39m: ┌ Resolution step\n::group::Resolution step\n\u001b[91m➤\u001b[39m YN0016: │ \u001b[38;5;166m@expo/\u001b[39m\u001b[38;5;173mmetro-config\u001b[39m\u001b[38;5;37m@\u001b[39m\u001b[38;5;37mnpm:58.0.25\u001b[39m: All versions satisfying \"58.0.25\" are quarantined\n::endgroup::\n\u001b[91m➤\u001b[39m YN"
     },
     {
       "package": "@globalart/nestcord",
@@ -125,24 +142,14 @@
     },
     {
       "package": "@mastra/core",
-      "version": "1.86.0",
+      "version": "1.87.0",
       "expected": [
         "@workflow/serde",
         "msw",
         "undici"
       ],
-      "verdict": "notOnImport",
-      "confirmed": [],
-      "confirmedViaPath": [],
-      "citedPathsTried": 8,
-      "accessedButNotPredicted": [],
-      "unprovidedPeers": [
-        "zod"
-      ],
-      "byOtherIssuers": [
-        "@ai-sdk/provider-utils -> zod (unprovided peer)"
-      ],
-      "specifiersTried": 34
+      "verdict": "installFailed",
+      "detail": "\u001b[94m➤\u001b[39m YN0000: · Yarn 4.18.0\n\u001b[94m➤\u001b[39m \u001b[90mYN0000\u001b[39m: ┌ Resolution step\n::group::Resolution step\n\u001b[91m➤\u001b[39m YN0016: │ \u001b[38;5;166m@mastra/\u001b[39m\u001b[38;5;173mcore\u001b[39m\u001b[38;5;37m@\u001b[39m\u001b[38;5;37mnpm:1.87.0\u001b[39m: All versions satisfying \"1.87.0\" are quarantined\n::endgroup::\n\u001b[91m➤\u001b[39m YN0016: \u001b["
     },
     {
       "package": "@newrelic/security-agent",
@@ -316,54 +323,54 @@
     },
     {
       "package": "@react-native-community/cli",
-      "version": "21.1.0",
+      "version": "21.1.1",
       "expected": [
         "@react-native-community/cli-config-apple",
         "@react-native-community/cli-platform-apple",
         "react-native"
       ],
       "verdict": "installFailed",
-      "detail": "\u001b[94m➤\u001b[39m YN0000: · Yarn 4.18.0\n\u001b[94m➤\u001b[39m \u001b[90mYN0000\u001b[39m: ┌ Resolution step\n::group::Resolution step\n\u001b[91m➤\u001b[39m YN0016: │ \u001b[38;5;166m@react-native-community/\u001b[39m\u001b[38;5;173mcli\u001b[39m\u001b[38;5;37m@\u001b[39m\u001b[38;5;37mnpm:21.1.0\u001b[39m: All versions satisfying \"21.1.0\" are quarantined\n::endgroup::\n\u001b[91m➤\u001b"
+      "detail": "\u001b[94m➤\u001b[39m YN0000: · Yarn 4.18.0\n\u001b[94m➤\u001b[39m \u001b[90mYN0000\u001b[39m: ┌ Resolution step\n::group::Resolution step\n\u001b[91m➤\u001b[39m YN0016: │ \u001b[38;5;166m@react-native-community/\u001b[39m\u001b[38;5;173mcli\u001b[39m\u001b[38;5;37m@\u001b[39m\u001b[38;5;37mnpm:21.1.1\u001b[39m: All versions satisfying \"21.1.1\" are quarantined\n::endgroup::\n\u001b[91m➤\u001b"
     },
     {
       "package": "@react-native-community/cli-config-apple",
-      "version": "21.1.0",
+      "version": "21.1.1",
       "expected": [
         "@react-native-community/cli-types",
         "fs-extra",
         "ora"
       ],
       "verdict": "installFailed",
-      "detail": "\u001b[94m➤\u001b[39m YN0000: · Yarn 4.18.0\n\u001b[94m➤\u001b[39m \u001b[90mYN0000\u001b[39m: ┌ Resolution step\n::group::Resolution step\n\u001b[91m➤\u001b[39m YN0016: │ \u001b[38;5;166m@react-native-community/\u001b[39m\u001b[38;5;173mcli-config-apple\u001b[39m\u001b[38;5;37m@\u001b[39m\u001b[38;5;37mnpm:21.1.0\u001b[39m: All versions satisfying \"21.1.0\" are quarantined\n::endgr"
+      "detail": "\u001b[94m➤\u001b[39m YN0000: · Yarn 4.18.0\n\u001b[94m➤\u001b[39m \u001b[90mYN0000\u001b[39m: ┌ Resolution step\n::group::Resolution step\n\u001b[91m➤\u001b[39m YN0016: │ \u001b[38;5;166m@react-native-community/\u001b[39m\u001b[38;5;173mcli-config-apple\u001b[39m\u001b[38;5;37m@\u001b[39m\u001b[38;5;37mnpm:21.1.1\u001b[39m: All versions satisfying \"21.1.1\" are quarantined\n::endgr"
     },
     {
       "package": "@react-native-community/cli-doctor",
-      "version": "21.1.0",
+      "version": "21.1.1",
       "expected": [
         "@react-native-community/cli-types",
         "fs-extra"
       ],
       "verdict": "installFailed",
-      "detail": "\u001b[94m➤\u001b[39m YN0000: · Yarn 4.18.0\n\u001b[94m➤\u001b[39m \u001b[90mYN0000\u001b[39m: ┌ Resolution step\n::group::Resolution step\n\u001b[91m➤\u001b[39m YN0016: │ \u001b[38;5;166m@react-native-community/\u001b[39m\u001b[38;5;173mcli-doctor\u001b[39m\u001b[38;5;37m@\u001b[39m\u001b[38;5;37mnpm:21.1.0\u001b[39m: All versions satisfying \"21.1.0\" are quarantined\n::endgroup::\n"
+      "detail": "\u001b[94m➤\u001b[39m YN0000: · Yarn 4.18.0\n\u001b[94m➤\u001b[39m \u001b[90mYN0000\u001b[39m: ┌ Resolution step\n::group::Resolution step\n\u001b[91m➤\u001b[39m YN0016: │ \u001b[38;5;166m@react-native-community/\u001b[39m\u001b[38;5;173mcli-doctor\u001b[39m\u001b[38;5;37m@\u001b[39m\u001b[38;5;37mnpm:21.1.1\u001b[39m: All versions satisfying \"21.1.1\" are quarantined\n::endgroup::\n"
     },
     {
       "package": "@react-native-community/cli-platform-apple",
-      "version": "21.1.0",
+      "version": "21.1.1",
       "expected": [
         "@react-native-community/cli-types",
         "fs-extra"
       ],
       "verdict": "installFailed",
-      "detail": "\u001b[94m➤\u001b[39m YN0000: · Yarn 4.18.0\n\u001b[94m➤\u001b[39m \u001b[90mYN0000\u001b[39m: ┌ Resolution step\n::group::Resolution step\n\u001b[91m➤\u001b[39m YN0016: │ \u001b[38;5;166m@react-native-community/\u001b[39m\u001b[38;5;173mcli-platform-apple\u001b[39m\u001b[38;5;37m@\u001b[39m\u001b[38;5;37mnpm:21.1.0\u001b[39m: All versions satisfying \"21.1.0\" are quarantined\n::end"
+      "detail": "\u001b[94m➤\u001b[39m YN0000: · Yarn 4.18.0\n\u001b[94m➤\u001b[39m \u001b[90mYN0000\u001b[39m: ┌ Resolution step\n::group::Resolution step\n\u001b[91m➤\u001b[39m YN0016: │ \u001b[38;5;166m@react-native-community/\u001b[39m\u001b[38;5;173mcli-platform-apple\u001b[39m\u001b[38;5;37m@\u001b[39m\u001b[38;5;37mnpm:21.1.1\u001b[39m: All versions satisfying \"21.1.1\" are quarantined\n::end"
     },
     {
       "package": "@storybook/nextjs-vite",
-      "version": "11.0.0",
+      "version": "11.0.1",
       "expected": [
         "sb-original"
       ],
       "verdict": "installFailed",
-      "detail": "\u001b[94m➤\u001b[39m YN0000: · Yarn 4.18.0\n\u001b[94m➤\u001b[39m \u001b[90mYN0000\u001b[39m: ┌ Resolution step\n::group::Resolution step\n\u001b[91m➤\u001b[39m YN0016: │ \u001b[38;5;166m@storybook/\u001b[39m\u001b[38;5;173mnextjs-vite\u001b[39m\u001b[38;5;37m@\u001b[39m\u001b[38;5;37mnpm:11.0.0\u001b[39m: All versions satisfying \"11.0.0\" are quarantined\n::endgroup::\n\u001b[91m➤\u001b[39m "
+      "detail": "\u001b[94m➤\u001b[39m YN0000: · Yarn 4.18.0\n\u001b[94m➤\u001b[39m \u001b[90mYN0000\u001b[39m: ┌ Resolution step\n::group::Resolution step\n\u001b[91m➤\u001b[39m YN0016: │ \u001b[38;5;166m@storybook/\u001b[39m\u001b[38;5;173mnextjs-vite\u001b[39m\u001b[38;5;37m@\u001b[39m\u001b[38;5;37mnpm:11.0.1\u001b[39m: All versions satisfying \"11.0.1\" are quarantined\n::endgroup::\n\u001b[91m➤\u001b[39m "
     },
     {
       "package": "@swagger-api/apidom-reference",
@@ -389,8 +396,14 @@
       "expected": [
         "@astrojs/cloudflare"
       ],
-      "verdict": "installFailed",
-      "detail": "\u001b[94m➤\u001b[39m YN0000: · Yarn 4.18.0\n\u001b[94m➤\u001b[39m \u001b[90mYN0000\u001b[39m: ┌ Resolution step\n::group::Resolution step\n\u001b[91m➤\u001b[39m YN0016: │ \u001b[38;5;173mastro\u001b[39m\u001b[38;5;37m@\u001b[39m\u001b[38;5;37mnpm:7.4.14\u001b[39m: All versions satisfying \"7.4.14\" are quarantined\n::endgroup::\n\u001b[91m➤\u001b[39m YN0016: \u001b[38;5;173mastro\u001b[39m\u001b[38"
+      "verdict": "notOnImport",
+      "confirmed": [],
+      "confirmedViaPath": [],
+      "citedPathsTried": 1,
+      "accessedButNotPredicted": [],
+      "unprovidedPeers": [],
+      "byOtherIssuers": [],
+      "specifiersTried": 27
     },
     {
       "package": "domino",
@@ -498,20 +511,12 @@
     },
     {
       "package": "expo-file-system",
-      "version": "58.0.15",
+      "version": "58.0.16",
       "expected": [
         "expo-modules-core"
       ],
-      "verdict": "notOnImport",
-      "confirmed": [],
-      "confirmedViaPath": [],
-      "citedPathsTried": 8,
-      "accessedButNotPredicted": [],
-      "unprovidedPeers": [
-        "expo"
-      ],
-      "byOtherIssuers": [],
-      "specifiersTried": 14
+      "verdict": "installFailed",
+      "detail": "\u001b[94m➤\u001b[39m YN0000: · Yarn 4.18.0\n\u001b[94m➤\u001b[39m \u001b[90mYN0000\u001b[39m: ┌ Resolution step\n::group::Resolution step\n\u001b[91m➤\u001b[39m YN0016: │ \u001b[38;5;173mexpo-file-system\u001b[39m\u001b[38;5;37m@\u001b[39m\u001b[38;5;37mnpm:58.0.16\u001b[39m: All versions satisfying \"58.0.16\" are quarantined\n::endgroup::\n\u001b[91m➤\u001b[39m YN0016: \u001b[38;5;173me"
     },
     {
       "package": "expo-font",
@@ -578,21 +583,13 @@
     },
     {
       "package": "firebase-tools",
-      "version": "15.37.0",
+      "version": "15.38.0",
       "expected": [
         "astro",
         "firebase-functions"
       ],
-      "verdict": "confirmedViaPath",
-      "confirmed": [],
-      "confirmedViaPath": [
-        "firebase-functions"
-      ],
-      "citedPathsTried": 9,
-      "accessedButNotPredicted": [],
-      "unprovidedPeers": [],
-      "byOtherIssuers": [],
-      "specifiersTried": 10
+      "verdict": "installFailed",
+      "detail": "\u001b[94m➤\u001b[39m YN0000: · Yarn 4.18.0\n\u001b[94m➤\u001b[39m \u001b[90mYN0000\u001b[39m: ┌ Resolution step\n::group::Resolution step\n\u001b[91m➤\u001b[39m YN0016: │ \u001b[38;5;173mfirebase-tools\u001b[39m\u001b[38;5;37m@\u001b[39m\u001b[38;5;37mnpm:15.38.0\u001b[39m: All versions satisfying \"15.38.0\" are quarantined\n::endgroup::\n\u001b[91m➤\u001b[39m YN0016: \u001b[38;5;173mfir"
     },
     {
       "package": "formatly",
@@ -671,28 +668,18 @@
     },
     {
       "package": "next",
-      "version": "16.4.6",
+      "version": "16.5.0",
       "expected": [
         "critters",
         "next-rspack",
         "private-next-instrumentation-client",
         "react-server-dom-turbopack",
         "react-server-dom-webpack",
-        "server-only"
+        "server-only",
+        "webpack"
       ],
-      "verdict": "confirmedViaPath",
-      "confirmed": [],
-      "confirmedViaPath": [
-        "private-next-instrumentation-client",
-        "react-server-dom-webpack"
-      ],
-      "citedPathsTried": 20,
-      "accessedButNotPredicted": [],
-      "unprovidedPeers": [
-        "react"
-      ],
-      "byOtherIssuers": [],
-      "specifiersTried": 21
+      "verdict": "installFailed",
+      "detail": "\u001b[94m➤\u001b[39m YN0000: · Yarn 4.18.0\n\u001b[94m➤\u001b[39m \u001b[90mYN0000\u001b[39m: ┌ Resolution step\n::group::Resolution step\n\u001b[91m➤\u001b[39m YN0016: │ \u001b[38;5;173mnext\u001b[39m\u001b[38;5;37m@\u001b[39m\u001b[38;5;37mnpm:16.5.0\u001b[39m: All versions satisfying \"16.5.0\" are quarantined\n::endgroup::\n\u001b[91m➤\u001b[39m YN0016: \u001b[38;5;173mnext\u001b[39m\u001b[38;5"
     },
     {
       "package": "prettier-plugin-organize-imports",
@@ -753,8 +740,14 @@
         "react-native-reanimated",
         "react-native-worklets"
       ],
-      "verdict": "installFailed",
-      "detail": "\u001b[94m➤\u001b[39m YN0000: · Yarn 4.18.0\n\u001b[94m➤\u001b[39m \u001b[90mYN0000\u001b[39m: ┌ Resolution step\n::group::Resolution step\n\u001b[91m➤\u001b[39m YN0016: │ \u001b[38;5;173mreact-native-gesture-handler\u001b[39m\u001b[38;5;37m@\u001b[39m\u001b[38;5;37mnpm:3.5.1\u001b[39m: All versions satisfying \"3.5.1\" are quarantined\n::endgroup::\n\u001b[91m➤\u001b[39m YN0016: \u001b[38"
+      "verdict": "notOnImport",
+      "confirmed": [],
+      "confirmedViaPath": [],
+      "citedPathsTried": 9,
+      "accessedButNotPredicted": [],
+      "unprovidedPeers": [],
+      "byOtherIssuers": [],
+      "specifiersTried": 10
     },
     {
       "package": "react-native-reanimated",
@@ -859,7 +852,7 @@
         "yamlparser"
       ],
       "verdict": "inconclusive",
-      "detail": "(node:5745) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.\n(Use `node --trace-deprecation ...` to show where the warning was created)\n/tmp/probe-64ozqf/.pnp.cjs:5750\n      throw EROFS(`open '${p}'`);\n      ^\n\nError: EROFS: read-only file"
+      "detail": "(node:6315) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.\n(Use `node --trace-deprecation ...` to show where the warning was created)\n/tmp/probe-7XsJN0/.pnp.cjs:5750\n      throw EROFS(`open '${p}'`);\n      ^\n\nError: EROFS: read-only file"
     }
   ]
 }

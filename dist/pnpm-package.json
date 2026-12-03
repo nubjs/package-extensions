@@ -748,13 +748,17 @@
       "@expo/metro-config@*": {
         "peerDependencies": {
           "babel-preset-expo": "*",
-          "expo-widgets": "*"
+          "expo-widgets": "*",
+          "metro-runtime": "*"
         },
         "peerDependenciesMeta": {
           "babel-preset-expo": {
             "optional": true
           },
           "expo-widgets": {
+            "optional": true
+          },
+          "metro-runtime": {
             "optional": true
           }
         }
@@ -5892,9 +5896,13 @@
       },
       "lighthouse@*": {
         "peerDependencies": {
+          "@formatjs/icu-messageformat-parser": "*",
           "puppeteer": "*"
         },
         "peerDependenciesMeta": {
+          "@formatjs/icu-messageformat-parser": {
+            "optional": true
+          },
           "puppeteer": {
             "optional": true
           }
@@ -6115,7 +6123,8 @@
           "private-next-instrumentation-client": "*",
           "react-server-dom-turbopack": "*",
           "react-server-dom-webpack": "*",
-          "server-only": "*"
+          "server-only": "*",
+          "webpack": "*"
         },
         "peerDependenciesMeta": {
           "critters": {
@@ -6134,6 +6143,9 @@
             "optional": true
           },
           "server-only": {
+            "optional": true
+          },
+          "webpack": {
             "optional": true
           }
         }

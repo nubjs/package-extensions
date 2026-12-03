@@ -1,5 +1,5 @@
-# Generated 2026-12-02 from the 10000 most-downloaded npm packages.
-# 747 packages, 1066 undeclared dependencies.
+# Generated 2026-12-03 from the 10000 most-downloaded npm packages.
+# 747 packages, 1069 undeclared dependencies.
 # Source, method and per-entry evidence: https://github.com/nubjs/package-extensions
 # Do not hand-edit — this block is regenerated.
 
@@ -471,10 +471,13 @@ packageExtensions:
     peerDependencies:
       babel-preset-expo: "*"
       expo-widgets: "*"
+      metro-runtime: "*"
     peerDependenciesMeta:
       babel-preset-expo:
         optional: true
       expo-widgets:
+        optional: true
+      metro-runtime:
         optional: true
   "@expo/server@*":
     peerDependencies:
@@ -3768,8 +3771,11 @@ packageExtensions:
         optional: true
   lighthouse@*:
     peerDependencies:
+      "@formatjs/icu-messageformat-parser": "*"
       puppeteer: "*"
     peerDependenciesMeta:
+      "@formatjs/icu-messageformat-parser":
+        optional: true
       puppeteer:
         optional: true
   loglevel-plugin-prefix@*:
@@ -3909,6 +3915,7 @@ packageExtensions:
       react-server-dom-turbopack: "*"
       react-server-dom-webpack: "*"
       server-only: "*"
+      webpack: "*"
     peerDependenciesMeta:
       critters:
         optional: true
@@ -3921,6 +3928,8 @@ packageExtensions:
       react-server-dom-webpack:
         optional: true
       server-only:
+        optional: true
+      webpack:
         optional: true
   next-intl@*:
     peerDependencies:

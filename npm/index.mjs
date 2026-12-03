@@ -1,5 +1,5 @@
-// @nubjs/extensions 1.0.66 — generated 2026-12-02, do not edit.
-// 747 packages, 1066 undeclared dependencies found by scanning
+// @nubjs/extensions 1.0.67 — generated 2026-12-03, do not edit.
+// 747 packages, 1069 undeclared dependencies found by scanning
 // the 10000 most-downloaded npm packages, plus every rule from
 // @yarnpkg/extensions@2.0.7.
 // https://github.com/nubjs/package-extensions
@@ -957,13 +957,17 @@ export const packageExtensions = [
   {
    "peerDependencies": {
     "babel-preset-expo": "*",
-    "expo-widgets": "*"
+    "expo-widgets": "*",
+    "metro-runtime": "*"
    },
    "peerDependenciesMeta": {
     "babel-preset-expo": {
      "optional": true
     },
     "expo-widgets": {
+     "optional": true
+    },
+    "metro-runtime": {
      "optional": true
     }
    }
@@ -7235,9 +7239,13 @@ export const packageExtensions = [
   "lighthouse@*",
   {
    "peerDependencies": {
+    "@formatjs/icu-messageformat-parser": "*",
     "puppeteer": "*"
    },
    "peerDependenciesMeta": {
+    "@formatjs/icu-messageformat-parser": {
+     "optional": true
+    },
     "puppeteer": {
      "optional": true
     }
@@ -7515,7 +7523,8 @@ export const packageExtensions = [
     "private-next-instrumentation-client": "*",
     "react-server-dom-turbopack": "*",
     "react-server-dom-webpack": "*",
-    "server-only": "*"
+    "server-only": "*",
+    "webpack": "*"
    },
    "peerDependenciesMeta": {
     "critters": {
@@ -7534,6 +7543,9 @@ export const packageExtensions = [
      "optional": true
     },
     "server-only": {
+     "optional": true
+    },
+    "webpack": {
      "optional": true
     }
    }

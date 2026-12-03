@@ -670,7 +670,7 @@
           "@babel/types"
         ],
         "metaOnly": false,
-        "version": "8.1.3",
+        "version": "8.1.5",
         "why": "the package now declares every target"
       },
       {
@@ -879,7 +879,7 @@
           "json-parse-even-better-errors"
         ],
         "metaOnly": false,
-        "version": "10.0.0",
+        "version": "10.0.1",
         "why": "the package now declares every target"
       },
       {
@@ -1000,7 +1000,7 @@
           "vue"
         ],
         "metaOnly": false,
-        "version": "11.4.24",
+        "version": "11.4.25",
         "why": "the package now declares every target"
       },
       {
@@ -1010,7 +1010,7 @@
           "vue"
         ],
         "metaOnly": false,
-        "version": "5.6.0",
+        "version": "5.6.1",
         "why": "the package now declares every target"
       },
       {
