@@ -4934,20 +4934,6 @@
           }
         }
       },
-      "eslint-import-context@*": {
-        "peerDependencies": {
-          "@typescript-eslint/utils": "*",
-          "type-fest": "*"
-        },
-        "peerDependenciesMeta": {
-          "@typescript-eslint/utils": {
-            "optional": true
-          },
-          "type-fest": {
-            "optional": true
-          }
-        }
-      },
       "eslint-plugin-compat@*": {
         "dependencies": {
           "caniuse-lite": "*"

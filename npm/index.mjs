@@ -1,5 +1,5 @@
-// @nubjs/extensions 1.0.67 — generated 2026-12-03, do not edit.
-// 747 packages, 1069 undeclared dependencies found by scanning
+// @nubjs/extensions 1.0.68 — generated 2026-12-04, do not edit.
+// 746 packages, 1067 undeclared dependencies found by scanning
 // the 10000 most-downloaded npm packages, plus every rule from
 // @yarnpkg/extensions@2.0.7.
 // https://github.com/nubjs/package-extensions
@@ -6021,23 +6021,6 @@ export const packageExtensions = [
    },
    "peerDependenciesMeta": {
     "eslint": {
-     "optional": true
-    }
-   }
-  }
- ],
- [
-  "eslint-import-context@*",
-  {
-   "peerDependencies": {
-    "@typescript-eslint/utils": "*",
-    "type-fest": "*"
-   },
-   "peerDependenciesMeta": {
-    "@typescript-eslint/utils": {
-     "optional": true
-    },
-    "type-fest": {
      "optional": true
     }
    }

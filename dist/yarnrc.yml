@@ -1,5 +1,5 @@
-# Generated 2026-12-03 from the 10000 most-downloaded npm packages.
-# 747 packages, 1069 undeclared dependencies.
+# Generated 2026-12-04 from the 10000 most-downloaded npm packages.
+# 746 packages, 1067 undeclared dependencies.
 # Source, method and per-entry evidence: https://github.com/nubjs/package-extensions
 # Do not hand-edit — this block is regenerated.
 
@@ -3172,15 +3172,6 @@ packageExtensions:
       eslint: "*"
     peerDependenciesMeta:
       eslint:
-        optional: true
-  eslint-import-context@*:
-    peerDependencies:
-      "@typescript-eslint/utils": "*"
-      type-fest: "*"
-    peerDependenciesMeta:
-      "@typescript-eslint/utils":
-        optional: true
-      type-fest:
         optional: true
   eslint-plugin-compat@*:
     dependencies:

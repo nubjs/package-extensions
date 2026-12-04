@@ -260,6 +260,7 @@
   "@oxc-project/types": true,
   "@oxc-resolver/binding-darwin-universal": false,
   "@oxc-resolver/binding-freebsd-arm64": false,
+  "@oxc-resolver/binding-freebsd-ppc64": false,
   "@oxc-resolver/binding-linux-loong64-gnu": false,
   "@oxc-resolver/binding-linux-loong64-musl": false,
   "@oxc-resolver/binding-openharmony-arm": false,
