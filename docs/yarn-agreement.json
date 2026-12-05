@@ -9,17 +9,17 @@
     "corpusKnown": true
   },
   "buckets": {
-    "applicable": 16,
-    "fixed": 44,
+    "applicable": 14,
+    "fixed": 46,
     "optionality": 1,
     "outOfCorpus": 98,
     "unresolved": 0
   },
   "agreement": {
-    "entriesFullyMatched": 9,
+    "entriesFullyMatched": 7,
     "entriesPartiallyMatched": 1,
     "entriesMissed": 6,
-    "edgeAgreement": "8/21",
+    "edgeAgreement": "6/19",
     "edgesNotReferenced": 6,
     "edgesDynamicSpecifier": 10
   },
@@ -355,40 +355,6 @@
           "@parcel/core": "dynamic"
         },
         "notReferenced": []
-      },
-      {
-        "package": "volar-service-typescript",
-        "range": "*",
-        "targets": [
-          "typescript"
-        ],
-        "metaOnly": false,
-        "version": "0.0.71",
-        "undeclared": [
-          "typescript"
-        ],
-        "hit": [
-          "typescript"
-        ],
-        "miss": [],
-        "scanned": true
-      },
-      {
-        "package": "volar-service-typescript-twoslash-queries",
-        "range": "*",
-        "targets": [
-          "typescript"
-        ],
-        "metaOnly": false,
-        "version": "0.0.71",
-        "undeclared": [
-          "typescript"
-        ],
-        "hit": [
-          "typescript"
-        ],
-        "miss": [],
-        "scanned": true
       }
     ],
     "missed": [
@@ -1051,7 +1017,27 @@
           "typescript"
         ],
         "metaOnly": false,
-        "version": "2.4.31",
+        "version": "2.4.32",
+        "why": "the package now declares every target"
+      },
+      {
+        "package": "volar-service-typescript",
+        "range": "*",
+        "targets": [
+          "typescript"
+        ],
+        "metaOnly": false,
+        "version": "0.0.72",
+        "why": "the package now declares every target"
+      },
+      {
+        "package": "volar-service-typescript-twoslash-queries",
+        "range": "*",
+        "targets": [
+          "typescript"
+        ],
+        "metaOnly": false,
+        "version": "0.0.72",
         "why": "the package now declares every target"
       }
     ],

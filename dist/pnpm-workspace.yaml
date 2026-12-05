@@ -1,5 +1,5 @@
-# Generated 2026-12-04 from the 10000 most-downloaded npm packages.
-# 746 packages, 1067 undeclared dependencies.
+# Generated 2026-12-05 from the 10000 most-downloaded npm packages.
+# 746 packages, 1065 undeclared dependencies.
 # Source, method and per-entry evidence: https://github.com/nubjs/package-extensions
 # Do not hand-edit — this block is regenerated.
 
@@ -4879,18 +4879,6 @@ packageExtensions:
         optional: true
       typescript:
         optional: true
-  volar-service-typescript@*:
-    peerDependencies:
-      typescript: "*"
-    peerDependenciesMeta:
-      typescript:
-        optional: true
-  volar-service-typescript-twoslash-queries@*:
-    peerDependencies:
-      typescript: "*"
-    peerDependenciesMeta:
-      typescript:
-        optional: true
   vue-bundle-renderer@*:
     peerDependencies:
       vite: "*"
@@ -5731,6 +5719,18 @@ packageExtensions:
       typescript:
         optional: true
   "@volar/language-service@*":
+    peerDependencies:
+      typescript: "*"
+    peerDependenciesMeta:
+      typescript:
+        optional: true
+  volar-service-typescript@*:
+    peerDependencies:
+      typescript: "*"
+    peerDependenciesMeta:
+      typescript:
+        optional: true
+  volar-service-typescript-twoslash-queries@*:
     peerDependencies:
       typescript: "*"
     peerDependenciesMeta:

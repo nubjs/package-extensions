@@ -1,5 +1,5 @@
-// @nubjs/extensions 1.0.68 — generated 2026-12-04, do not edit.
-// 746 packages, 1067 undeclared dependencies found by scanning
+// @nubjs/extensions 1.0.69 — generated 2026-12-05, do not edit.
+// 746 packages, 1065 undeclared dependencies found by scanning
 // the 10000 most-downloaded npm packages, plus every rule from
 // @yarnpkg/extensions@2.0.7.
 // https://github.com/nubjs/package-extensions
@@ -9470,32 +9470,6 @@ exports.packageExtensions = [
   }
  ],
  [
-  "volar-service-typescript@*",
-  {
-   "peerDependencies": {
-    "typescript": "*"
-   },
-   "peerDependenciesMeta": {
-    "typescript": {
-     "optional": true
-    }
-   }
-  }
- ],
- [
-  "volar-service-typescript-twoslash-queries@*",
-  {
-   "peerDependencies": {
-    "typescript": "*"
-   },
-   "peerDependenciesMeta": {
-    "typescript": {
-     "optional": true
-    }
-   }
-  }
- ],
- [
   "vue-bundle-renderer@*",
   {
    "peerDependencies": {
@@ -11325,6 +11299,32 @@ exports.packageExtensions = [
  ],
  [
   "@volar/language-service@*",
+  {
+   "peerDependencies": {
+    "typescript": "*"
+   },
+   "peerDependenciesMeta": {
+    "typescript": {
+     "optional": true
+    }
+   }
+  }
+ ],
+ [
+  "volar-service-typescript@*",
+  {
+   "peerDependencies": {
+    "typescript": "*"
+   },
+   "peerDependenciesMeta": {
+    "typescript": {
+     "optional": true
+    }
+   }
+  }
+ ],
+ [
+  "volar-service-typescript-twoslash-queries@*",
   {
    "peerDependencies": {
     "typescript": "*"

@@ -7676,26 +7676,6 @@
           }
         }
       },
-      "volar-service-typescript@*": {
-        "peerDependencies": {
-          "typescript": "*"
-        },
-        "peerDependenciesMeta": {
-          "typescript": {
-            "optional": true
-          }
-        }
-      },
-      "volar-service-typescript-twoslash-queries@*": {
-        "peerDependencies": {
-          "typescript": "*"
-        },
-        "peerDependenciesMeta": {
-          "typescript": {
-            "optional": true
-          }
-        }
-      },
       "vue-bundle-renderer@*": {
         "peerDependencies": {
           "vite": "*"
@@ -9024,6 +9004,26 @@
         }
       },
       "@volar/language-service@*": {
+        "peerDependencies": {
+          "typescript": "*"
+        },
+        "peerDependenciesMeta": {
+          "typescript": {
+            "optional": true
+          }
+        }
+      },
+      "volar-service-typescript@*": {
+        "peerDependencies": {
+          "typescript": "*"
+        },
+        "peerDependenciesMeta": {
+          "typescript": {
+            "optional": true
+          }
+        }
+      },
+      "volar-service-typescript-twoslash-queries@*": {
         "peerDependencies": {
           "typescript": "*"
         },

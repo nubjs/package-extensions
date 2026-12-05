@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04",
+  "generated": "2026-12-05",
   "corpus": {
     "ranking": "npm-high-impact topDownload",
     "size": 10000,
@@ -8,16 +8,16 @@
   },
   "sources": {
     "scan": {
-      "entries": 1067,
-      "packages": 614
+      "entries": 1065,
+      "packages": 612
     },
     "yarn": {
       "package": "@yarnpkg/extensions",
       "version": "2.0.7",
       "entries": 159,
       "packages": 142,
-      "packagesOutsideScan": 132,
-      "addedAsNewKeys": 152,
+      "packagesOutsideScan": 134,
+      "addedAsNewKeys": 154,
       "mergedIntoExistingKeys": 4
     },
     "manual": {
@@ -30,17 +30,17 @@
   "totals": {
     "packages": 746,
     "selectors": 766,
-    "entries": 1067,
+    "entries": 1065,
     "byClass": {
       "runtime": 159,
       "adapter": 123,
-      "types": 477,
+      "types": 475,
       "deep-path": 0,
       "guarded": 308
     },
     "byField": {
       "dependency": 21,
-      "peer": 1046
+      "peer": 1044
     },
     "candidatesForReview": 61,
     "droppedUnpublishedTargets": 204,
@@ -10494,26 +10494,6 @@
         }
       }
     },
-    "volar-service-typescript@*": {
-      "peerDependencies": {
-        "typescript": "*"
-      },
-      "peerDependenciesMeta": {
-        "typescript": {
-          "optional": true
-        }
-      }
-    },
-    "volar-service-typescript-twoslash-queries@*": {
-      "peerDependencies": {
-        "typescript": "*"
-      },
-      "peerDependenciesMeta": {
-        "typescript": {
-          "optional": true
-        }
-      }
-    },
     "vue-bundle-renderer@*": {
       "peerDependencies": {
         "vite": "*"
@@ -11842,6 +11822,26 @@
       }
     },
     "@volar/language-service@*": {
+      "peerDependencies": {
+        "typescript": "*"
+      },
+      "peerDependenciesMeta": {
+        "typescript": {
+          "optional": true
+        }
+      }
+    },
+    "volar-service-typescript@*": {
+      "peerDependencies": {
+        "typescript": "*"
+      },
+      "peerDependenciesMeta": {
+        "typescript": {
+          "optional": true
+        }
+      }
+    },
+    "volar-service-typescript-twoslash-queries@*": {
       "peerDependencies": {
         "typescript": "*"
       },
@@ -13373,7 +13373,7 @@
     },
     {
       "package": "@es-joy/jsdoccomment",
-      "measuredVersion": "1.2.4",
+      "measuredVersion": "1.2.5",
       "targets": [
         {
           "target": "eslint",
@@ -13748,7 +13748,7 @@
     },
     {
       "package": "@fastify/helmet",
-      "measuredVersion": "13.2.0",
+      "measuredVersion": "13.2.1",
       "targets": [
         {
           "target": "fastify",
@@ -14921,7 +14921,7 @@
     },
     {
       "package": "@jimp/plugin-blur",
-      "measuredVersion": "2.2.2",
+      "measuredVersion": "2.3.0",
       "targets": [
         {
           "target": "@jimp/types",
@@ -15224,7 +15224,7 @@
     },
     {
       "package": "@loaders.gl/images",
-      "measuredVersion": "5.0.4",
+      "measuredVersion": "5.0.5",
       "targets": [
         {
           "target": "probe.gl",
@@ -15266,7 +15266,7 @@
     },
     {
       "package": "@mantine/hooks",
-      "measuredVersion": "9.8.3",
+      "measuredVersion": "9.9.0",
       "targets": [
         {
           "target": "react-dom",
@@ -15525,7 +15525,7 @@
     },
     {
       "package": "@module-federation/managers",
-      "measuredVersion": "2.9.5",
+      "measuredVersion": "2.9.7",
       "targets": [
         {
           "target": "webpack",
@@ -15546,7 +15546,7 @@
     },
     {
       "package": "@module-federation/manifest",
-      "measuredVersion": "2.9.5",
+      "measuredVersion": "2.9.7",
       "targets": [
         {
           "target": "webpack",
@@ -15568,7 +15568,7 @@
     },
     {
       "package": "@module-federation/sdk",
-      "measuredVersion": "2.9.5",
+      "measuredVersion": "2.9.7",
       "targets": [
         {
           "target": "webpack",
@@ -15752,7 +15752,7 @@
     },
     {
       "package": "@netlify/serverless-functions-api",
-      "measuredVersion": "2.31.0",
+      "measuredVersion": "2.31.1",
       "targets": [
         {
           "target": "@netlify/cache",
@@ -19580,7 +19580,7 @@
     },
     {
       "package": "@salesforce/sf-plugins-core",
-      "measuredVersion": "13.0.9",
+      "measuredVersion": "13.0.10",
       "targets": [
         {
           "target": "sinon",
@@ -19600,7 +19600,7 @@
     },
     {
       "package": "@scalar/openapi-upgrader",
-      "measuredVersion": "0.5.5",
+      "measuredVersion": "0.5.6",
       "targets": [
         {
           "target": "@scalar/types",
@@ -19623,7 +19623,7 @@
     },
     {
       "package": "@scalar/types",
-      "measuredVersion": "0.34.2",
+      "measuredVersion": "0.35.0",
       "targets": [
         {
           "target": "har-format",
@@ -20803,7 +20803,7 @@
     },
     {
       "package": "@swc/core",
-      "measuredVersion": "1.16.22",
+      "measuredVersion": "1.16.30",
       "targets": [
         {
           "target": "@swc/core-android-arm-eabi",
@@ -22771,7 +22771,7 @@
     },
     {
       "package": "@vue/language-core",
-      "measuredVersion": "3.3.14",
+      "measuredVersion": "3.4.0",
       "targets": [
         {
           "target": "@vue/compiler-sfc",
@@ -22877,7 +22877,7 @@
     },
     {
       "package": "@whiskeysockets/baileys",
-      "measuredVersion": "7.0.1",
+      "measuredVersion": "7.0.2",
       "targets": [
         {
           "target": "long",
@@ -23333,7 +23333,7 @@
     },
     {
       "package": "appium-adb",
-      "measuredVersion": "17.0.7",
+      "measuredVersion": "17.1.0",
       "targets": [
         {
           "target": "@appium/types",
@@ -23778,7 +23778,7 @@
     },
     {
       "package": "chromatic",
-      "measuredVersion": "18.16.0",
+      "measuredVersion": "18.17.0",
       "targets": [
         {
           "target": "bufferutil",
@@ -23790,7 +23790,7 @@
             "bufferutil"
           ],
           "files": [
-            "dist/node-src-Cl29jBiQ.cjs"
+            "dist/node-src-B4KRBpSR.cjs"
           ],
           "fileCount": 1
         },
@@ -23804,7 +23804,7 @@
             "kerberos"
           ],
           "files": [
-            "dist/statsPaths-BU_6YQ-d.cjs"
+            "dist/statsPaths-DNygRNXp.cjs"
           ],
           "fileCount": 1
         },
@@ -23818,7 +23818,7 @@
             "utf-8-validate"
           ],
           "files": [
-            "dist/node-src-Cl29jBiQ.cjs"
+            "dist/node-src-B4KRBpSR.cjs"
           ],
           "fileCount": 1
         }
@@ -24167,7 +24167,7 @@
     },
     {
       "package": "danger",
-      "measuredVersion": "14.1.0",
+      "measuredVersion": "14.2.0",
       "targets": [
         {
           "target": "prettier",
@@ -24793,7 +24793,7 @@
     },
     {
       "package": "eslint-plugin-import-x",
-      "measuredVersion": "4.18.1",
+      "measuredVersion": "4.19.0",
       "targets": [
         {
           "target": "@typescript-eslint/scope-manager",
@@ -24813,7 +24813,7 @@
     },
     {
       "package": "eslint-plugin-jsdoc",
-      "measuredVersion": "65.7.0",
+      "measuredVersion": "65.7.1",
       "targets": [
         {
           "target": "@eslint/core",
@@ -26866,7 +26866,7 @@
     },
     {
       "package": "knip",
-      "measuredVersion": "6.51.0",
+      "measuredVersion": "6.51.1",
       "targets": [
         {
           "target": "vue",
@@ -26906,7 +26906,7 @@
     },
     {
       "package": "langsmith",
-      "measuredVersion": "0.14.4",
+      "measuredVersion": "0.14.5",
       "targets": [
         {
           "target": "@jest/globals",
@@ -27393,7 +27393,7 @@
     },
     {
       "package": "motion",
-      "measuredVersion": "14.14.0",
+      "measuredVersion": "15.0.1",
       "targets": [
         {
           "target": "motion-dom",
@@ -28281,7 +28281,7 @@
     },
     {
       "package": "parse-url",
-      "measuredVersion": "11.1.0",
+      "measuredVersion": "11.1.1",
       "targets": [
         {
           "target": "normalize-url",
@@ -28419,7 +28419,7 @@
     },
     {
       "package": "pm2",
-      "measuredVersion": "7.1.3",
+      "measuredVersion": "7.1.4",
       "targets": [
         {
           "target": "@opentelemetry/auto-instrumentations-node",
@@ -28528,7 +28528,7 @@
     },
     {
       "package": "posthog-node",
-      "measuredVersion": "6.4.2",
+      "measuredVersion": "6.6.0",
       "targets": [
         {
           "target": "express",
@@ -29149,7 +29149,7 @@
     },
     {
       "package": "react-native-reanimated",
-      "measuredVersion": "4.8.0",
+      "measuredVersion": "4.8.1",
       "targets": [
         {
           "target": "react-native-svg",
@@ -29675,7 +29675,7 @@
     },
     {
       "package": "resend",
-      "measuredVersion": "6.41.0",
+      "measuredVersion": "6.42.0",
       "targets": [
         {
           "target": "react",
@@ -31290,48 +31290,6 @@
       ]
     },
     {
-      "package": "volar-service-typescript",
-      "measuredVersion": "0.0.71",
-      "targets": [
-        {
-          "target": "typescript",
-          "class": "types",
-          "field": "peer",
-          "candidate": false,
-          "reason": "types class — no runtime edge, only a declaration-file reference",
-          "specifiers": [
-            "typescript"
-          ],
-          "files": [
-            "index.d.ts",
-            "lib/plugins/semantic.d.ts",
-            "lib/plugins/syntactic.d.ts"
-          ],
-          "fileCount": 3
-        }
-      ]
-    },
-    {
-      "package": "volar-service-typescript-twoslash-queries",
-      "measuredVersion": "0.0.71",
-      "targets": [
-        {
-          "target": "typescript",
-          "class": "types",
-          "field": "peer",
-          "candidate": false,
-          "reason": "types class — no runtime edge, only a declaration-file reference",
-          "specifiers": [
-            "typescript"
-          ],
-          "files": [
-            "index.d.ts"
-          ],
-          "fileCount": 1
-        }
-      ]
-    },
-    {
       "package": "vue-bundle-renderer",
       "measuredVersion": "2.5.0",
       "targets": [
@@ -31534,7 +31492,7 @@
     },
     {
       "package": "workerd",
-      "measuredVersion": "1.20261202.1",
+      "measuredVersion": "1.20261203.1",
       "targets": [
         {
           "target": "pnpapi",
@@ -32175,7 +32133,7 @@
     },
     {
       "package": "react-native-reanimated",
-      "measuredVersion": "4.8.0",
+      "measuredVersion": "4.8.1",
       "target": "react-native-web",
       "specifiers": [
         "react-native-web"
