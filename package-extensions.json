@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05",
+  "generated": "2026-12-06",
   "corpus": {
     "ranking": "npm-high-impact topDownload",
     "size": 10000,
@@ -8,8 +8,8 @@
   },
   "sources": {
     "scan": {
-      "entries": 1065,
-      "packages": 612
+      "entries": 1064,
+      "packages": 611
     },
     "yarn": {
       "package": "@yarnpkg/extensions",
@@ -28,18 +28,18 @@
     }
   },
   "totals": {
-    "packages": 746,
-    "selectors": 766,
-    "entries": 1065,
+    "packages": 745,
+    "selectors": 765,
+    "entries": 1064,
     "byClass": {
-      "runtime": 159,
+      "runtime": 158,
       "adapter": 123,
       "types": 475,
       "deep-path": 0,
       "guarded": 308
     },
     "byField": {
-      "dependency": 21,
+      "dependency": 20,
       "peer": 1044
     },
     "candidatesForReview": 61,
@@ -7053,11 +7053,6 @@
         "@webassemblyjs/helper-numbers": "*"
       }
     },
-    "@whiskeysockets/baileys@*": {
-      "dependencies": {
-        "long": "*"
-      }
-    },
     "@xterm/addon-web-links@*": {
       "peerDependencies": {
         "@xterm/xterm": "*"
@@ -13373,7 +13368,7 @@
     },
     {
       "package": "@es-joy/jsdoccomment",
-      "measuredVersion": "1.2.5",
+      "measuredVersion": "1.2.6",
       "targets": [
         {
           "target": "eslint",
@@ -19580,7 +19575,7 @@
     },
     {
       "package": "@salesforce/sf-plugins-core",
-      "measuredVersion": "13.0.10",
+      "measuredVersion": "13.0.12",
       "targets": [
         {
           "target": "sinon",
@@ -20922,7 +20917,7 @@
     },
     {
       "package": "@tanstack/react-start-rsc",
-      "measuredVersion": "0.1.69",
+      "measuredVersion": "0.1.70",
       "targets": [
         {
           "target": "vite",
@@ -20934,7 +20929,7 @@
             "vite"
           ],
           "files": [
-            "dist/esm/src/plugin/vite.d.ts"
+            "dist/esm/plugin/vite.d.ts"
           ],
           "fileCount": 1
         }
@@ -20942,7 +20937,7 @@
     },
     {
       "package": "@tanstack/router-devtools-core",
-      "measuredVersion": "1.168.4",
+      "measuredVersion": "1.168.5",
       "targets": [
         {
           "target": "@solidjs/web",
@@ -20963,7 +20958,7 @@
     },
     {
       "package": "@tanstack/router-plugin",
-      "measuredVersion": "1.170.0",
+      "measuredVersion": "1.170.1",
       "targets": [
         {
           "target": "@tanstack/virtual-file-routes",
@@ -22870,29 +22865,6 @@
             "esm/index.js",
             "lib/grammar.js",
             "lib/index.js"
-          ],
-          "fileCount": 4
-        }
-      ]
-    },
-    {
-      "package": "@whiskeysockets/baileys",
-      "measuredVersion": "7.0.2",
-      "targets": [
-        {
-          "target": "long",
-          "class": "runtime",
-          "field": "dependency",
-          "candidate": false,
-          "reason": "probe 7.0.0-rc14: importing the package under Yarn PnP with pnpFallbackMode none throws \"tried to access long\"",
-          "specifiers": [
-            "long"
-          ],
-          "files": [
-            "WAProto/index.d.ts",
-            "lib/Socket/index.d.ts",
-            "lib/Socket/messages-recv.js",
-            "lib/Utils/generics.d.ts"
           ],
           "fileCount": 4
         }
@@ -24813,7 +24785,7 @@
     },
     {
       "package": "eslint-plugin-jsdoc",
-      "measuredVersion": "65.7.1",
+      "measuredVersion": "65.7.2",
       "targets": [
         {
           "target": "@eslint/core",
@@ -26025,7 +25997,7 @@
     },
     {
       "package": "hast-util-to-parse5",
-      "measuredVersion": "8.0.1",
+      "measuredVersion": "8.0.2",
       "targets": [
         {
           "target": "parse5",
@@ -26866,7 +26838,7 @@
     },
     {
       "package": "knip",
-      "measuredVersion": "6.51.1",
+      "measuredVersion": "6.52.0",
       "targets": [
         {
           "target": "vue",
@@ -28528,7 +28500,7 @@
     },
     {
       "package": "posthog-node",
-      "measuredVersion": "6.6.0",
+      "measuredVersion": "6.7.0",
       "targets": [
         {
           "target": "express",
@@ -30471,7 +30443,7 @@
     },
     {
       "package": "systeminformation",
-      "measuredVersion": "5.33.31",
+      "measuredVersion": "5.33.32",
       "targets": [
         {
           "target": "macos-temperature-sensor",

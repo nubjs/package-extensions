@@ -4235,11 +4235,6 @@
           "@webassemblyjs/helper-numbers": "*"
         }
       },
-      "@whiskeysockets/baileys@*": {
-        "dependencies": {
-          "long": "*"
-        }
-      },
       "@xterm/addon-web-links@*": {
         "peerDependencies": {
           "@xterm/xterm": "*"

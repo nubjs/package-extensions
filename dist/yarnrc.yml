@@ -1,5 +1,5 @@
-# Generated 2026-12-05 from the 10000 most-downloaded npm packages.
-# 746 packages, 1065 undeclared dependencies.
+# Generated 2026-12-06 from the 10000 most-downloaded npm packages.
+# 745 packages, 1064 undeclared dependencies.
 # Source, method and per-entry evidence: https://github.com/nubjs/package-extensions
 # Do not hand-edit — this block is regenerated.
 
@@ -2720,9 +2720,6 @@ packageExtensions:
   "@webassemblyjs/wast-parser@*":
     dependencies:
       "@webassemblyjs/helper-numbers": "*"
-  "@whiskeysockets/baileys@*":
-    dependencies:
-      long: "*"
   "@xterm/addon-web-links@*":
     peerDependencies:
       "@xterm/xterm": "*"
