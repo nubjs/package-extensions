@@ -649,8 +649,8 @@
           "vue-template-compiler"
         ],
         "metaOnly": false,
-        "version": "9.2.3",
-        "why": "latest 9.2.3 is outside <=6.3.4"
+        "version": "9.2.4",
+        "why": "latest 9.2.4 is outside <=6.3.4"
       },
       {
         "package": "react-draggable",
@@ -906,8 +906,8 @@
           "webpack-cli"
         ],
         "metaOnly": true,
-        "version": "6.1.0",
-        "why": "latest 6.1.0 is outside <3.10.2"
+        "version": "6.2.0",
+        "why": "latest 6.2.0 is outside <3.10.2"
       },
       {
         "package": "terser",
@@ -966,7 +966,7 @@
           "vue"
         ],
         "metaOnly": false,
-        "version": "11.4.25",
+        "version": "11.4.26",
         "why": "the package now declares every target"
       },
       {
@@ -1017,7 +1017,7 @@
           "typescript"
         ],
         "metaOnly": false,
-        "version": "2.4.32",
+        "version": "2.4.33",
         "why": "the package now declares every target"
       },
       {

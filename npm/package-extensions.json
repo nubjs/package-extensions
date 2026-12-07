@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06",
+ "generated": "2026-12-07",
  "corpus": {
   "ranking": "npm-high-impact topDownload",
   "size": 10000,
@@ -13368,7 +13368,7 @@
   },
   {
    "package": "@es-joy/jsdoccomment",
-   "measuredVersion": "1.2.6",
+   "measuredVersion": "1.2.7",
    "targets": [
     {
      "target": "eslint",
@@ -17852,7 +17852,7 @@
   },
   {
    "package": "@oclif/core",
-   "measuredVersion": "5.1.15",
+   "measuredVersion": "5.1.16",
    "targets": [
     {
      "target": "pnpapi",
@@ -19070,7 +19070,7 @@
   },
   {
    "package": "@react-navigation/bottom-tabs",
-   "measuredVersion": "7.22.0",
+   "measuredVersion": "7.22.1",
    "targets": [
     {
      "target": "@react-navigation/core",
@@ -19091,7 +19091,7 @@
   },
   {
    "package": "@react-navigation/native",
-   "measuredVersion": "7.5.2",
+   "measuredVersion": "7.5.3",
    "targets": [
     {
      "target": "@react-navigation/routers",
@@ -19111,7 +19111,7 @@
   },
   {
    "package": "@react-navigation/native-stack",
-   "measuredVersion": "7.21.1",
+   "measuredVersion": "7.21.2",
    "targets": [
     {
      "target": "@react-navigation/core",
@@ -19131,7 +19131,7 @@
   },
   {
    "package": "@react-navigation/stack",
-   "measuredVersion": "7.12.2",
+   "measuredVersion": "7.12.3",
    "targets": [
     {
      "target": "@react-navigation/core",
@@ -19575,7 +19575,7 @@
   },
   {
    "package": "@salesforce/sf-plugins-core",
-   "measuredVersion": "13.0.12",
+   "measuredVersion": "13.0.14",
    "targets": [
     {
      "target": "sinon",
@@ -21089,7 +21089,7 @@
   },
   {
    "package": "@turbo/gen",
-   "measuredVersion": "2.11.13",
+   "measuredVersion": "2.11.14",
    "targets": [
     {
      "target": "kerberos",
@@ -22766,7 +22766,7 @@
   },
   {
    "package": "@vue/language-core",
-   "measuredVersion": "3.4.0",
+   "measuredVersion": "3.4.1",
    "targets": [
     {
      "target": "@vue/compiler-sfc",
@@ -23729,7 +23729,7 @@
   },
   {
    "package": "bullmq",
-   "measuredVersion": "6.7.12",
+   "measuredVersion": "6.7.13",
    "targets": [
     {
      "target": "@valkey/valkey-glide",
@@ -24785,7 +24785,7 @@
   },
   {
    "package": "eslint-plugin-jsdoc",
-   "measuredVersion": "65.7.2",
+   "measuredVersion": "65.7.3",
    "targets": [
     {
      "target": "@eslint/core",
@@ -26838,7 +26838,7 @@
   },
   {
    "package": "knip",
-   "measuredVersion": "6.52.0",
+   "measuredVersion": "6.53.0",
    "targets": [
     {
      "target": "vue",
@@ -29428,7 +29428,7 @@
   },
   {
    "package": "recast",
-   "measuredVersion": "0.24.3",
+   "measuredVersion": "0.24.4",
    "targets": [
     {
      "target": "babylon",
@@ -31382,7 +31382,7 @@
   },
   {
    "package": "webpack-dev-server",
-   "measuredVersion": "6.1.0",
+   "measuredVersion": "6.2.0",
    "targets": [
     {
      "target": "qs",
