@@ -67,6 +67,23 @@ try {
   const b = readFileSync(second, 'utf8');
   if (a !== b) throw new Error('two rebuilds from the same scan produced different output');
 
+  // A failed scan is not a fix: the entry stays until a scan finds nothing.
+  const has = (extensions) => Boolean(extensions['manual-seed-fixture@*']?.peerDependencies?.['@angular/core']);
+  const noManual = join(dir, 'no-manual.json');
+  const rescan = join(dir, 'rescan.json');
+  const third = join(dir, 'third.json');
+  writeFileSync(noManual, JSON.stringify({ entries: [] }));
+  build(scan, noManual, third, 'inherit');
+  const before = readFileSync(third, 'utf8');
+  for (const [failed, kept] of [[[{ package: 'manual-seed-fixture', error: 'timeout' }], true], [[], false]]) {
+    const { offenders } = JSON.parse(readFileSync(scan, 'utf8'));
+    writeFileSync(rescan, JSON.stringify({ scanned_ok: 1, failed, offenders: offenders.filter((o) => o.package !== 'manual-seed-fixture') }));
+    build(rescan, noManual, third, 'inherit');
+    const now = JSON.parse(readFileSync(third, 'utf8'));
+    if (has(now.packageExtensions) !== kept) throw new Error(`after a ${failed.length ? 'failed' : 'clean'} scan the entry was ${kept ? 'dropped' : 'kept'}`);
+    if (kept && JSON.stringify(now.findings) !== JSON.stringify(JSON.parse(before).findings)) throw new Error('a failed scan changed the findings it kept');
+  }
+
   const doc = JSON.parse(a);
   const manualExtension = doc.packageExtensions['manual-seed-fixture@*'];
   if (manualExtension?.dependencies?.['@angular/core'] !== '^20.0.0' || manualExtension.peerDependencies?.['@angular/core']) {

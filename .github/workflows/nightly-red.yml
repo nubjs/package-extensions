@@ -1,0 +1,44 @@
+name: Nightly red
+
+# A failed scheduled run notifies nobody: `rebuild` failed for two weeks unseen.
+# This opens one issue per workflow when its scheduled run fails, and closes it
+# when a scheduled run of that workflow passes again.
+
+on:
+  workflow_run:
+    # Every workflow with a schedule. harness/workflows.test.mjs fails when one is missing.
+    workflows: [rebuild, Publish]
+    types: [completed]
+
+permissions:
+  issues: write
+
+jobs:
+  report:
+    # Someone is watching a run they started by hand, and its inputs can differ.
+    if: ${{ github.event.workflow_run.event == 'schedule' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Open, update or close the issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TITLE: Nightly ${{ github.event.workflow_run.name }} is failing
+          CONCLUSION: ${{ github.event.workflow_run.conclusion }}
+          RUN_URL: ${{ github.event.workflow_run.html_url }}
+        run: |
+          set -euo pipefail
+          # The author is compared here because `--app github-actions` finds nothing.
+          issue=$(gh issue list --limit 100 --json number,title,author \
+            --jq 'map(select(.title == env.TITLE and .author.login == "app/github-actions"))[0].number // empty')
+          if [ "$CONCLUSION" = success ]; then
+            [ -z "$issue" ] || gh issue close "$issue" --comment "Passed: $RUN_URL"
+          elif [ -n "$issue" ]; then
+            gh issue comment "$issue" --body "Still failing (\`$CONCLUSION\`): $RUN_URL"
+          else
+            # Assigned, because an issue notifies only the people who watch the
+            # repository, and it has no watchers.
+            gh issue create --title "$TITLE" --assignee colinhacks --body "Nightly run ended with \`$CONCLUSION\`: $RUN_URL
+
+          This issue closes automatically when a nightly run passes."
+          fi

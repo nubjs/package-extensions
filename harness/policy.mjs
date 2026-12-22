@@ -99,6 +99,10 @@ const DUPLICATION_BREAKS = [
   'expo', 'electron', '@angular/', '@vue/runtime-core', '@vue/runtime-dom',
   // Plugin hosts that compare identity across the plugin boundary.
   'eslint', 'typescript', 'webpack', 'vite', 'rollup', 'jest', 'vitest', 'nx',
+  // Schemas are passed between packages, and a zod 3 object holding a zod 4 schema
+  // throws `keyValidator._parse is not a function`. As a `*` dependency of
+  // `@remotion/zod-types` it would be zod 4 in a project on zod 3.
+  'zod',
   // Throws by name on objects from another copy of itself. `prosemirror-model`'s
   // `Fragment.from` reports "looks like multiple versions of prosemirror-model
   // were loaded".

@@ -8,6 +8,9 @@
 // will pass on it forever. So every check here either compares generator output
 // against a real CONSUMER parser, or refuses a document that is structurally
 // fine and empty.
+//
+// Data only. A failure here holds back the rebuild and the release, so the README
+// is checked by `sync-readme.mjs --check`, after the data is committed.
 
 import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
@@ -17,8 +20,6 @@ import { pathToFileURL } from 'node:url';
 
 import YAML from 'yaml';
 import semver from 'semver';
-
-import { readmeFigures } from './readme-figures.mjs';
 
 import { mustNotBeDependency } from './policy.mjs';
 
@@ -48,9 +49,6 @@ function check(name, fn) {
 
 const doc = JSON.parse(readFileSync(resolve(ROOT, 'package-extensions.json'), 'utf8'));
 const exts = doc.packageExtensions;
-
-/** The corpus a published dataset is built from. A smaller run is a smoke test. */
-const FULL_CORPUS = 10000;
 
 // ---------------------------------------------------------------- substance
 
@@ -227,55 +225,6 @@ check('no dropped target leaked into an emitted entry', () => {
   const leaked = [...emitted].filter((t) => droppedTargets.has(t));
   if (leaked.length) throw new Error(`${leaked.length} dropped targets emitted anyway, first: ${leaked[0]}`);
   return `${emitted.size} distinct targets, ${droppedTargets.size} dropped`;
-});
-
-check('every extension key quoted in the README still exists', () => {
-  // The dataset moves under the prose. `@hookform/resolvers` was the README's
-  // headline example until the package declared its twenty-two optional peers
-  // upstream and vanished from the scan, leaving a documented entry that shipped
-  // nowhere. An example nobody can find is worse than no example.
-  // The README describes the full corpus, so a reduced run legitimately lacks
-  // its examples. Coupling a documentation invariant to corpus size made the
-  // workflow's own `top=300` smoke test impossible to pass.
-  if (doc.corpus.size < FULL_CORPUS) {
-    throw new NotApplicable(`corpus is ${doc.corpus.size}, not a full run — the README documents the ${FULL_CORPUS}-package dataset`);
-  }
-  const md = readFileSync(resolve(ROOT, 'README.md'), 'utf8');
-  const quoted = [...new Set([...md.matchAll(/"([^"]+@\*)"/g)].map((m) => m[1]))];
-  const missing = quoted.filter((k) => !exts[k]);
-  if (missing.length) throw new Error(`README quotes ${missing.length} key(s) absent from the dataset: ${missing.join(', ')}`);
-  return `${quoted.length} quoted keys`;
-});
-
-check('every dataset total the README states matches the dataset', () => {
-  // The README quotes derived numbers in prose, and nothing was checking them.
-  // They drifted across three rebuilds — the headline said 1,055 packages while
-  // the dataset held 812, and the class table was a scan and a half out of date.
-  // The key-drift check above does not cover this: a stale COUNT names no key.
-  if (doc.corpus.size < FULL_CORPUS) {
-    throw new NotApplicable(`corpus is ${doc.corpus.size}, not a full run — the README documents the ${FULL_CORPUS}-package dataset`);
-  }
-  const md = readFileSync(resolve(ROOT, 'README.md'), 'utf8');
-  // The patterns live in readme-figures.mjs because `sync-readme.mjs` rewrites
-  // exactly this set. Two copies would drift, and a sync that updated a figure
-  // this gate does not check would edit prose nobody verified.
-  const wrong = readmeFigures(doc)
-    .map(({ label, pattern, expected }) => {
-      const m = md.match(pattern);
-      // A pattern that stops matching is reported, never skipped. Reword the
-      // prose and this fails, which is the prompt to confirm the number came
-      // with it — and the sync deliberately cannot repair this case.
-      if (!m) return `${label}: the README no longer states this — update ${pattern}`;
-      const got = Number(m[1].replace(/,/g, ''));
-      return got === expected ? null : `${label}: README says ${got}, dataset has ${expected}`;
-    })
-    .filter(Boolean);
-  // A stale figure here means `sync-readme.mjs` did not run, or could not reach
-  // this sentence. It is not something to fix by hand in the README.
-  if (wrong.length) {
-    throw new Error(`${wrong.length} stale figure(s) — run \`node harness/sync-readme.mjs\`: ${wrong.join('; ')}`);
-  }
-  return `${readmeFigures(doc).length} figures agree`;
 });
 
 // --------------------------------------------- generator against a consumer
