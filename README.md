@@ -273,4 +273,4 @@ A generated dataset is worth trusting or it is not, and `verify.mjs` is where th
 
 [Yarn's database](https://github.com/yarnpkg/berry/blob/master/packages/yarnpkg-extensions/sources/index.ts) ships inside Yarn, is applied by pnpm on every install, and carries 159 hand-curated entries, each pinned to the version range a merged upstream pull request later fixed. It is the model for this one and covers a different set: those entries are mostly historical, bounded above by the release that fixed them, while a generated scan finds what is broken in the current release. Every one of them is included here.
 
-Nub uses this data to decide which packages need a project-local copy under its global virtual store. The database is published separately because the finding is about the ecosystem rather than about any one package manager.
+Nub ships a snapshot of this data in each release and applies it on every install unless `ignoreCompatibilityDb` is set. The database is published separately because the finding is about the ecosystem rather than about any one package manager.
