@@ -162,6 +162,10 @@
     "ci-info": {
       "field": "dependency",
       "why": "probe 9.0.5: importing the package under Yarn PnP with pnpFallbackMode none throws \"tried to access ci-info\""
+    },
+    "libnpmaccess": {
+      "field": "dependency",
+      "why": "probe 9.0.5: importing the package under Yarn PnP with pnpFallbackMode none throws \"tried to access libnpmaccess\""
     }
   },
   "@nx/eslint-plugin": {
@@ -224,6 +228,10 @@
     "react": {
       "field": "peer",
       "why": "react-csv really does require react with only a devDependency declared, and the probe confirms the throw — but a dependency would give the consumer a second React copy and break hooks and context. A framework is supplied by the consumer however strong the evidence that the import is real."
+    },
+    "prop-types": {
+      "field": "dependency",
+      "why": "probe 2.2.2: importing the package under Yarn PnP with pnpFallbackMode none throws \"tried to access prop-types\""
     }
   },
   "string.prototype.codepointat": {
@@ -296,6 +304,58 @@
     "prosemirror-model": {
       "field": "dependency",
       "why": "probe 1.6.0: importing the package under Yarn PnP with pnpFallbackMode none throws \"tried to access prosemirror-model\""
+    }
+  },
+  "@aws-amplify/data-schema": {
+    "tslib": {
+      "field": "dependency",
+      "why": "probe 1.26.3: importing the package under Yarn PnP with pnpFallbackMode none throws \"tried to access tslib\""
+    }
+  },
+  "@aws-amplify/data-schema-types": {
+    "tslib": {
+      "field": "dependency",
+      "why": "probe 1.3.2: importing the package under Yarn PnP with pnpFallbackMode none throws \"tried to access tslib\""
+    }
+  },
+  "@aws-amplify/datastore": {
+    "tslib": {
+      "field": "dependency",
+      "why": "probe 5.1.15: importing the package under Yarn PnP with pnpFallbackMode none throws \"tried to access tslib\""
+    }
+  },
+  "@azure/monitor-opentelemetry-exporter": {
+    "@azure/logger": {
+      "field": "dependency",
+      "why": "probe 1.0.0-beta.48: importing the package under Yarn PnP with pnpFallbackMode none throws \"tried to access @azure/logger\""
+    }
+  },
+  "@graphql-tools/executor-common": {
+    "tslib": {
+      "field": "dependency",
+      "why": "probe 2.1.1: importing the package under Yarn PnP with pnpFallbackMode none throws \"tried to access tslib\""
+    }
+  },
+  "@huggingface/transformers": {
+    "onnxruntime-common": {
+      "field": "dependency",
+      "why": "probe 4.3.2: importing the package under Yarn PnP with pnpFallbackMode none throws \"tried to access onnxruntime-common\""
+    }
+  },
+  "@remotion/zod-types": {
+    "zod": {
+      "field": "dependency",
+      "why": "probe 4.0.551: importing the package under Yarn PnP with pnpFallbackMode none throws \"tried to access zod\""
+    }
+  },
+  "mutation-testing-elements": {
+    "lit": {
+      "field": "dependency",
+      "why": "probe 3.9.0: importing the package under Yarn PnP with pnpFallbackMode none throws \"tried to access lit\""
+    },
+    "lit-html": {
+      "field": "dependency",
+      "why": "probe 3.9.0: importing the package under Yarn PnP with pnpFallbackMode none throws \"tried to access lit-html\""
     }
   }
 }

@@ -5,23 +5,23 @@
     "entries": 159
   },
   "corpus": {
-    "scannedOk": 9979,
+    "scannedOk": 10096,
     "corpusKnown": true
   },
   "buckets": {
-    "applicable": 14,
-    "fixed": 46,
+    "applicable": 10,
+    "fixed": 43,
     "optionality": 1,
-    "outOfCorpus": 98,
+    "outOfCorpus": 105,
     "unresolved": 0
   },
   "agreement": {
-    "entriesFullyMatched": 7,
-    "entriesPartiallyMatched": 1,
-    "entriesMissed": 6,
-    "edgeAgreement": "6/19",
+    "entriesFullyMatched": 6,
+    "entriesPartiallyMatched": 0,
+    "entriesMissed": 4,
+    "edgeAgreement": "3/9",
     "edgesNotReferenced": 6,
-    "edgesDynamicSpecifier": 10
+    "edgesDynamicSpecifier": 4
   },
   "detail": {
     "applicable": [
@@ -54,43 +54,6 @@
         ]
       },
       {
-        "package": "postcss-syntax",
-        "range": "*",
-        "targets": [
-          "postcss-html",
-          "postcss-jsx",
-          "postcss-less",
-          "postcss-markdown",
-          "postcss-scss"
-        ],
-        "metaOnly": true,
-        "version": "0.36.2",
-        "undeclared": [
-          "postcss-html",
-          "postcss-jsx",
-          "postcss-less",
-          "postcss-markdown",
-          "postcss-scss"
-        ],
-        "hit": [],
-        "miss": [
-          "postcss-html",
-          "postcss-jsx",
-          "postcss-less",
-          "postcss-markdown",
-          "postcss-scss"
-        ],
-        "scanned": true,
-        "missDetail": {
-          "postcss-html": "dynamic",
-          "postcss-jsx": "dynamic",
-          "postcss-less": "dynamic",
-          "postcss-markdown": "dynamic",
-          "postcss-scss": "dynamic"
-        },
-        "notReferenced": []
-      },
-      {
         "package": "promise-inflight",
         "range": "*",
         "targets": [
@@ -120,51 +83,6 @@
         ],
         "hit": [
           "react"
-        ],
-        "miss": [],
-        "scanned": true
-      },
-      {
-        "package": "useragent",
-        "range": "^2.0.0",
-        "targets": [
-          "request",
-          "yamlparser",
-          "semver"
-        ],
-        "metaOnly": false,
-        "version": "2.3.0",
-        "undeclared": [
-          "request",
-          "yamlparser",
-          "semver"
-        ],
-        "hit": [
-          "request",
-          "yamlparser"
-        ],
-        "miss": [
-          "semver"
-        ],
-        "scanned": true,
-        "missDetail": {
-          "semver": "literal"
-        },
-        "notReferenced": []
-      },
-      {
-        "package": "git-node-fs",
-        "range": "*",
-        "targets": [
-          "js-git"
-        ],
-        "metaOnly": false,
-        "version": "1.0.0",
-        "undeclared": [
-          "js-git"
-        ],
-        "hit": [
-          "js-git"
         ],
         "miss": [],
         "scanned": true
@@ -334,67 +252,9 @@
           "vue": "literal"
         },
         "notReferenced": []
-      },
-      {
-        "package": "@parcel/resolver-default",
-        "range": ">=2",
-        "targets": [
-          "@parcel/core"
-        ],
-        "metaOnly": false,
-        "version": "2.16.4",
-        "undeclared": [
-          "@parcel/core"
-        ],
-        "hit": [],
-        "miss": [
-          "@parcel/core"
-        ],
-        "scanned": true,
-        "missDetail": {
-          "@parcel/core": "dynamic"
-        },
-        "notReferenced": []
       }
     ],
     "missed": [
-      {
-        "package": "postcss-syntax",
-        "range": "*",
-        "targets": [
-          "postcss-html",
-          "postcss-jsx",
-          "postcss-less",
-          "postcss-markdown",
-          "postcss-scss"
-        ],
-        "metaOnly": true,
-        "version": "0.36.2",
-        "undeclared": [
-          "postcss-html",
-          "postcss-jsx",
-          "postcss-less",
-          "postcss-markdown",
-          "postcss-scss"
-        ],
-        "hit": [],
-        "miss": [
-          "postcss-html",
-          "postcss-jsx",
-          "postcss-less",
-          "postcss-markdown",
-          "postcss-scss"
-        ],
-        "scanned": true,
-        "missDetail": {
-          "postcss-html": "dynamic",
-          "postcss-jsx": "dynamic",
-          "postcss-less": "dynamic",
-          "postcss-markdown": "dynamic",
-          "postcss-scss": "dynamic"
-        },
-        "notReferenced": []
-      },
       {
         "package": "eslint-module-utils",
         "range": "*",
@@ -492,27 +352,6 @@
           "vue": "literal"
         },
         "notReferenced": []
-      },
-      {
-        "package": "@parcel/resolver-default",
-        "range": ">=2",
-        "targets": [
-          "@parcel/core"
-        ],
-        "metaOnly": false,
-        "version": "2.16.4",
-        "undeclared": [
-          "@parcel/core"
-        ],
-        "hit": [],
-        "miss": [
-          "@parcel/core"
-        ],
-        "scanned": true,
-        "missDetail": {
-          "@parcel/core": "dynamic"
-        },
-        "notReferenced": []
       }
     ],
     "fixed": [
@@ -539,16 +378,6 @@
         "why": "latest 0.6.0 is outside <0.5.1"
       },
       {
-        "package": "@pm2/agent",
-        "range": "<1.0.4",
-        "targets": [
-          "debug"
-        ],
-        "metaOnly": false,
-        "version": "2.1.1",
-        "why": "the package now declares every target"
-      },
-      {
         "package": "debug",
         "range": "<4.2.0",
         "targets": [
@@ -566,8 +395,8 @@
           "@types/keyv"
         ],
         "metaOnly": false,
-        "version": "16.2.0",
-        "why": "latest 16.2.0 is outside <11"
+        "version": "16.3.2",
+        "why": "latest 16.3.2 is outside <11"
       },
       {
         "package": "cacheable-lookup",
@@ -587,16 +416,6 @@
         ],
         "metaOnly": false,
         "version": "10.10.0",
-        "why": "the package now declares every target"
-      },
-      {
-        "package": "ink-select-input",
-        "range": "<4.1.0",
-        "targets": [
-          "react"
-        ],
-        "metaOnly": false,
-        "version": "6.2.0",
         "why": "the package now declares every target"
       },
       {
@@ -620,23 +439,13 @@
         "why": "the package now declares every target"
       },
       {
-        "package": "@apollographql/apollo-tools",
-        "range": "<=0.5.2",
-        "targets": [
-          "graphql"
-        ],
-        "metaOnly": false,
-        "version": "0.5.4",
-        "why": "the package now declares every target"
-      },
-      {
         "package": "@babel/parser",
         "range": "*",
         "targets": [
           "@babel/types"
         ],
         "metaOnly": false,
-        "version": "8.1.5",
+        "version": "8.1.9",
         "why": "the package now declares every target"
       },
       {
@@ -660,17 +469,7 @@
           "react-dom"
         ],
         "metaOnly": false,
-        "version": "4.7.2",
-        "why": "the package now declares every target"
-      },
-      {
-        "package": "apollo-upload-client",
-        "range": "<14",
-        "targets": [
-          "graphql"
-        ],
-        "metaOnly": false,
-        "version": "20.0.0",
+        "version": "5.0.0",
         "why": "the package now declares every target"
       },
       {
@@ -681,17 +480,7 @@
           "utf-8-validate"
         ],
         "metaOnly": false,
-        "version": "8.23.1",
-        "why": "the package now declares every target"
-      },
-      {
-        "package": "react-portal",
-        "range": "<4.2.2",
-        "targets": [
-          "react-dom"
-        ],
-        "metaOnly": false,
-        "version": "4.3.0",
+        "version": "8.23.4",
         "why": "the package now declares every target"
       },
       {
@@ -731,8 +520,8 @@
           "duplexify"
         ],
         "metaOnly": false,
-        "version": "5.17.0",
-        "why": "latest 5.17.0 is outside <4.2.7"
+        "version": "5.18.1",
+        "why": "latest 5.18.1 is outside <4.2.7"
       },
       {
         "package": "consolidate",
@@ -875,8 +664,8 @@
           "jest-matcher-utils"
         ],
         "metaOnly": false,
-        "version": "1.65.2",
-        "why": "latest 1.65.2 is outside <=1.14.1"
+        "version": "1.66.1",
+        "why": "latest 1.66.1 is outside <=1.14.1"
       },
       {
         "package": "webpack",
@@ -886,8 +675,8 @@
           "webpack-command"
         ],
         "metaOnly": true,
-        "version": "5.113.0",
-        "why": "latest 5.113.0 is outside <4.44.1"
+        "version": "5.114.2",
+        "why": "latest 5.114.2 is outside <4.44.1"
       },
       {
         "package": "webpack",
@@ -896,8 +685,8 @@
           "webpack-cli"
         ],
         "metaOnly": true,
-        "version": "5.113.0",
-        "why": "latest 5.113.0 is outside <5.0.0-beta.23"
+        "version": "5.114.2",
+        "why": "latest 5.114.2 is outside <5.0.0-beta.23"
       },
       {
         "package": "webpack-dev-server",
@@ -906,8 +695,8 @@
           "webpack-cli"
         ],
         "metaOnly": true,
-        "version": "6.2.0",
-        "why": "latest 6.2.0 is outside <3.10.2"
+        "version": "6.4.1",
+        "why": "latest 6.4.1 is outside <3.10.2"
       },
       {
         "package": "terser",
@@ -927,16 +716,6 @@
         ],
         "metaOnly": false,
         "version": "10.1.0",
-        "why": "the package now declares every target"
-      },
-      {
-        "package": "@parcel/transformer-image",
-        "range": "<2.5.0",
-        "targets": [
-          "@parcel/core"
-        ],
-        "metaOnly": false,
-        "version": "2.16.4",
         "why": "the package now declares every target"
       },
       {
@@ -960,13 +739,24 @@
         "why": "the package now declares every target"
       },
       {
+        "package": "react-rnd",
+        "range": "<10.3.7",
+        "targets": [
+          "react",
+          "react-dom"
+        ],
+        "metaOnly": false,
+        "version": "10.5.6",
+        "why": "the package now declares every target"
+      },
+      {
         "package": "vue-i18n",
         "range": "<9",
         "targets": [
           "vue"
         ],
         "metaOnly": false,
-        "version": "11.4.26",
+        "version": "11.5.3",
         "why": "the package now declares every target"
       },
       {
@@ -976,7 +766,7 @@
           "vue"
         ],
         "metaOnly": false,
-        "version": "5.6.1",
+        "version": "5.7.6",
         "why": "the package now declares every target"
       },
       {
@@ -1017,7 +807,27 @@
           "typescript"
         ],
         "metaOnly": false,
-        "version": "2.4.33",
+        "version": "2.4.36",
+        "why": "the package now declares every target"
+      },
+      {
+        "package": "@volar/language-server",
+        "range": "*",
+        "targets": [
+          "typescript"
+        ],
+        "metaOnly": false,
+        "version": "2.4.36",
+        "why": "the package now declares every target"
+      },
+      {
+        "package": "@volar/language-service",
+        "range": "*",
+        "targets": [
+          "typescript"
+        ],
+        "metaOnly": false,
+        "version": "2.4.36",
         "why": "the package now declares every target"
       },
       {
