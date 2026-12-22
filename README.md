@@ -11,10 +11,10 @@ A package has an undeclared dependency when its published code imports a package
 packageExtensions:
   "@nrwl/devkit@*":
     dependencies:
-      tslib: "*"                    # its code imports this and its manifest never lists it
+      tslib: "*"                    # imported by its code, missing from package.json
   "@formkit/auto-animate@*":
     peerDependencies:               # 2 of its 7 optional peers
-      react: "*"                    # used when the project has it, never installed for it
+      react: "*"                    # resolved if the project has it, never auto-installed
       vue: "*"
     peerDependenciesMeta:
       react:
@@ -85,7 +85,7 @@ Bun has no `packageExtensions` setting. Its source carries no reference to one, 
 
 ### What it fixes, end to end
 
-Measured in September 2026 by installing `@nrwl/devkit` 19.8.4 under Yarn PnP, with nothing changed but the contents of `dist/yarnrc.yml`:
+Measured in September 2026 by installing `@nrwl/devkit` 19.8.4 under Yarn PnP, with nothing changed but `dist/yarnrc.yml` from that run:
 
 ```
 # without the dataset
@@ -96,7 +96,7 @@ dependencies; this makes the require call ambiguous and unsound.
 loaded ok, exports: 69
 ```
 
-The same package in a pnpm workspace member with `hoist: false` behaves the same way. That case exercises both halves of the dataset at once: `tslib` resolves through a reviewed `dependencies` entry, and `nx` through an optional peer the consumer supplies.
+The same package in a pnpm workspace member with `hoist: false` behaved the same way. That case exercised both halves of the dataset at once: `tslib` resolved through a reviewed `dependencies` entry, and `nx` through an optional peer the consumer supplied.
 
 ## The four classes
 
@@ -204,7 +204,7 @@ A miss is a statement about the detector, not about the dataset. Every Yarn rule
 The causes are known static-analysis limits rather than noise:
 
 - **Dynamic specifiers.** `eslint-module-utils` loads its resolvers as `` tryRequire(`eslint-import-resolver-${name}`) ``, and `postcss-syntax` loads syntaxes the same way. Only a string literal is recorded, so an interpolated name is invisible. This one stays unsolved on purpose: the static prefix is all that survives, and enumerating the registry for packages matching `postcss-` would admit thousands of unrelated names. Over-inclusion breaks installs, so curation is the only sound answer — which is what Yarn did, and what this dataset inherits by carrying those entries.
-- **Legacy deep-path entry points — fixed, and then withheld.** `redux-persist` has no `exports` map, and `lib/index.js` never references `lib/integration/react.js`, so the walk from `main` never reached the `require("react")` that consumers hit by importing `redux-persist/integration/react`. The detector now seeds every published file when a package ships no `exports` map, which found that case and hundreds of others. Those 232 are recorded under `withheldDeepPath` and **not emitted**, because the same seeding parses published source: a package built with a tsconfig `baseUrl` imports its own modules by bare-looking specifiers, so `pusher-js` appears to need `core` and `isomorphic`, which are directories inside it. Telling those apart needs the offender's own file list, which belongs in the detector rather than here.
+- **Legacy deep-path entry points — fixed, and then withheld.** `redux-persist` has no `exports` map, and `lib/index.js` never references `lib/integration/react.js`, so the walk from `main` never reached the `require("react")` that consumers hit by importing `redux-persist/integration/react`. The detector now seeds every published file when a package ships no `exports` map, which found that case and many others. Those 232 are recorded under `withheldDeepPath` and **not emitted**, because the same seeding parses published source: a package built with a tsconfig `baseUrl` imports its own modules by bare-looking specifiers, so `pusher-js` appears to need `core` and `isomorphic`, which are directories inside it. Telling those apart needs the offender's own file list, which belongs in the detector rather than here.
 - **Type-only erasure.** Imports that erase before runtime are dropped by design, which is right for a runtime question and wrong for a type-check.
 
 Regenerate the comparison with `node harness/compare-yarn.mjs --scan records/<run>/scan.json`.

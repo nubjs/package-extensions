@@ -51,13 +51,13 @@ export function readmeExample(block, { packageExtensions, yarnKeys }, downloads)
   const only = (map) => Object.fromEntries(listed.map((name) => [name, map[name]]));
 
   return [
-    ...render(dependency, packageExtensions[dependency], { 2: 'its code imports this and its manifest never lists it' }),
+    ...render(dependency, packageExtensions[dependency], { 2: 'imported by its code, missing from package.json' }),
     ...render(
       peers,
       { peerDependencies: only(peerDependencies), peerDependenciesMeta: only(packageExtensions[peers].peerDependenciesMeta) },
       {
         ...(listed.length < all.length && { 1: `${listed.length} of its ${all.length} optional peers` }),
-        2: 'used when the project has it, never installed for it',
+        2: 'resolved if the project has it, never auto-installed',
       }
     ),
   ].join('');

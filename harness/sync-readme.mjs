@@ -47,7 +47,7 @@ for (const { label, pattern, expected } of readmeFigures(doc, json('docs/yarn-ag
 }
 
 // A key quoted anywhere else is a hand-kept example, which will go stale one day.
-for (const [, key] of md.matchAll(/"([^"\s]+@\*)"/g)) {
+for (const key of new Set([...md.matchAll(/"([^"\s]+@\*)"/g)].map((m) => m[1]))) {
   if (!doc.packageExtensions[key]) broken.push(`${key}: quoted in the README and absent from the dataset`);
 }
 
