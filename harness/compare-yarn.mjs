@@ -23,7 +23,7 @@
 //                 undeclared. Out of scope by construction.
 //   out-of-corpus the package is not in the top 10,000.
 
-import { readFileSync, existsSync, writeFileSync, readdirSync } from 'node:fs';
+import { mkdirSync, readFileSync, writeFileSync, readdirSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { mkdtempSync, rmSync } from 'node:fs';
@@ -54,14 +54,12 @@ if (!scanPath) {
 const dir = mkdtempSync(join(tmpdir(), 'yext-'));
 let yarnEntries;
 let yarnVersion;
+let ranking;
 try {
-  const meta = await (await fetch('https://registry.npmjs.org/@yarnpkg/extensions', {
-    headers: { accept: 'application/vnd.npm.install-v1+json' },
-  })).json();
-  yarnVersion = meta['dist-tags'].latest;
-  const tarball = meta.versions[yarnVersion].dist.tarball;
-  execFileSync('sh', ['-c', `curl -sL ${JSON.stringify(tarball)} | tar xz -C ${JSON.stringify(dir)}`]);
-  const mod = await import(join(dir, 'package/lib/index.js'));
+  ranking = await latestRelease('npm-high-impact', join(dir, 'ranking'));
+  const yarn = await latestRelease('@yarnpkg/extensions', join(dir, 'yarn'));
+  yarnVersion = yarn.version;
+  const mod = await import(join(yarn.path, 'lib/index.js'));
   yarnEntries = (mod.packageExtensions ?? mod.default?.packageExtensions).map(([selector, data]) => {
     const at = selector.lastIndexOf('@');
     return {
@@ -79,6 +77,9 @@ try {
       metaOnly: !data.dependencies && !data.peerDependencies && Boolean(data.peerDependenciesMeta),
     };
   });
+  // Read as text, the way the detector reads it.
+  const source = readFileSync(join(ranking.path, 'lib/top-download.js'), 'utf8');
+  ranking.packages = [...source.matchAll(/'([^']+)'/g)].map((m) => m[1]);
 } finally {
   rmSync(dir, { recursive: true, force: true });
 }
@@ -97,10 +98,15 @@ for (const o of scan.offenders) {
 const scanFailed = new Set((scan.failed ?? []).map((f) => f.package));
 
 // The corpus: whatever the detector actually walked. `scanned_ok` counts it but
-// does not name it, so membership is decided by the ranking the scan used.
-const corpusPath = resolve(ROOT, 'inputs/corpus.json');
-let corpus = null;
-if (existsSync(corpusPath)) corpus = new Set(JSON.parse(readFileSync(corpusPath, 'utf8')).packages);
+// does not name it, so membership is decided by the ranking the scan used. That
+// ranking is a new release of `npm-high-impact` about twice a year, and a list
+// saved from an older one would count a package that left it as a miss.
+const top = scan.scanned_ok + (scan.failed?.length ?? 0);
+const corpus = new Set(ranking.packages.slice(0, top));
+writeFileSync(
+  resolve(ROOT, 'inputs/corpus.json'),
+  `${JSON.stringify({ ranking: 'npm-high-impact topDownload', source: `npm-high-impact@${ranking.version}`, top, packages: [...corpus] }, null, 1)}\n`
+);
 
 // ---------------------------------------------------- resolve current state
 
@@ -117,6 +123,17 @@ await Promise.all(
     }
   })
 );
+
+/** Download and unpack the latest release of a package. */
+async function latestRelease(name, into) {
+  const meta = await (await fetch(`https://registry.npmjs.org/${name}`, {
+    headers: { accept: 'application/vnd.npm.install-v1+json' },
+  })).json();
+  const version = meta['dist-tags'].latest;
+  mkdirSync(into);
+  execFileSync('sh', ['-c', `curl -sL ${JSON.stringify(meta.versions[version].dist.tarball)} | tar xz -C ${JSON.stringify(into)}`]);
+  return { version, path: join(into, 'package') };
+}
 
 async function manifest(name) {
   for (let a = 0; a < 4; a++) {
@@ -158,7 +175,7 @@ for (const e of yarnEntries) {
     buckets.unresolved.push({ ...e, why: 'not resolvable on the registry' });
     continue;
   }
-  if (corpus && !corpus.has(e.package)) {
+  if (!corpus.has(e.package)) {
     buckets.outOfCorpus.push({ ...e, version: m.version });
     continue;
   }
@@ -307,7 +324,7 @@ const edgeDynamic = app.reduce(
 
 const out = {
   yarnDatabase: { package: '@yarnpkg/extensions', version: yarnVersion, entries: yarnEntries.length },
-  corpus: { scannedOk: scan.scanned_ok, corpusKnown: Boolean(corpus) },
+  corpus: { ranking: `npm-high-impact@${ranking.version}`, scannedOk: scan.scanned_ok },
   buckets: {
     applicable: app.length,
     fixed: buckets.fixed.length,

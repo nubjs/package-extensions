@@ -16,6 +16,6 @@ jobs:
           node-version: 24
       - run: npm ci --ignore-scripts --no-audit --no-fund
       - run: node harness/test-curated-seed.mjs
-      - run: node --test harness/registry.test.mjs
-      - run: node --test harness/downloads.test.mjs
+      - run: node --test harness/*.test.mjs
       - run: node harness/verify.mjs
+      - run: node harness/sync-readme.mjs --check
