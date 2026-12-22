@@ -199,13 +199,31 @@ if (process.argv.includes('--promote')) {
 }
 
 /**
+ * Every target a bare import is missing, not only the first.
+ *
+ * An import stops at the first one, so a package gets what it named and is tried
+ * again. `mutation-testing-elements` asks for `lit` and only then for `lit-html`,
+ * and an entry with `lit` alone leaves it as broken as no entry.
+ */
+async function probe(finding) {
+  const first = await attempt(finding, []);
+  const confirmed = [...(first.confirmed ?? [])];
+  for (let more = confirmed; more.length; confirmed.push(...more)) {
+    more = ((await attempt(finding, confirmed)).confirmed ?? []).filter((t) => !confirmed.includes(t));
+  }
+  if (!confirmed.length) return first;
+  return { ...first, confirmed, confirmedViaPath: first.confirmedViaPath.filter((t) => !confirmed.includes(t)) };
+}
+
+/**
  * One package, alone, under the strictest resolver setting.
  *
  * The consumer declares ONLY the offender. That is deliberate: it is the
  * condition under which an undeclared import has nothing to resolve against, so
- * a throw is attributable to the package rather than to the fixture.
+ * a throw is attributable to the package rather than to the fixture. `supplied`
+ * names the targets an earlier attempt already proved missing.
  */
-async function probe(finding) {
+async function attempt(finding, supplied) {
   const dir = mkdtempSync(join(tmpdir(), 'probe-'));
   const base = { package: finding.package, version: finding.measuredVersion, expected: finding.targets.map((t) => t.target) };
   try {
@@ -234,6 +252,9 @@ async function probe(finding) {
         // that looked like evidence and contained none — and this is the file
         // that decides whether a finding becomes a real `dependencies` entry.
         'enableImmutableInstalls: false',
+        ...(supplied.length
+          ? [`packageExtensions: ${JSON.stringify({ [`${finding.package}@*`]: { dependencies: Object.fromEntries(supplied.map((t) => [t, '*'])) } })}`]
+          : []),
       ].join('\n')
     );
 

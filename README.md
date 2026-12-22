@@ -23,7 +23,7 @@ packageExtensions:
         optional: true
 ```
 
-**745 package names.** The scan covers 9,979 of the top 10,000 and finds 611 with an undeclared dependency across 1,064 edges. The Yarn seed contributes 142 package names, including 134 not found by the scan.
+**745 package names.** The scan covers 9,979 of the top 10,000, plus every package that already has an entry, and finds 611 with an undeclared dependency across 1,064 edges. The Yarn seed contributes 142 package names, including 134 not found by the scan.
 
 ## Installing
 
@@ -232,7 +232,8 @@ The detector is [`nub-phantom`](https://github.com/nubjs/nub/tree/main/crates/nu
 npm install
 
 # Scan the corpus. Needs a nub-phantom build from nubjs/nub.
-nub-phantom scan --top 10000 --concurrency 8 --json > records/<run>/scan.json
+node harness/corpus.mjs --top 10000 > names.txt
+nub-phantom scan --from names.txt --concurrency 8 --json > records/<run>/scan.json
 
 node harness/build.mjs --scan records/<run>/scan.json   # -> package-extensions.json
 node harness/emit.mjs                                    # -> dist/
@@ -251,7 +252,7 @@ Manually reviewed additions belong in [`inputs/manual-extensions.json`](inputs/m
 
 Re-scanning is what keeps the dataset from rotting, and it moves in both directions:
 
-- **Entries disappear** when a package fixes its manifest. Between 5.4.0 and 5.9.1 `@hookform/resolvers` declared twenty-two optional peers, so it appears in an earlier scan with fifteen entries and is absent from this one entirely.
+- **Entries disappear** when a package fixes its manifest, not when it leaves the top 10,000. Between 5.4.0 and 5.9.1 `@hookform/resolvers` declared twenty-two optional peers, so it appears in an earlier scan with fifteen entries and is absent from this one entirely.
 - **Entries appear** when a new version introduces an import it does not declare.
 
 ### The gate

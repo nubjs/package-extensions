@@ -109,8 +109,9 @@ jobs:
       - name: Scan
         run: |
           mkdir -p "records/${{ steps.prov.outputs.run }}"
+          node harness/corpus.mjs --top "${{ inputs.top || '10000' }}" > "$RUNNER_TEMP/names.txt"
           .nub/crates/nub-phantom/target/release/nub-phantom scan \
-            --top "${{ inputs.top || '10000' }}" \
+            --from "$RUNNER_TEMP/names.txt" \
             --concurrency "${{ inputs.concurrency || '8' }}" \
             --json \
             > "records/${{ steps.prov.outputs.run }}/scan.json" \

@@ -45,6 +45,17 @@ validateManualEntries(manual, manualPath);
 // ---------------------------------------------------------------- flatten
 
 let rows = scan.offenders.flatMap(rowsForOffender);
+
+// A package whose scan failed was not measured, so its last findings stand. Without
+// this, one registry error would drop the entry, and a package that has left the
+// ranking is only scanned while it has one (see corpus.mjs).
+const unscanned = new Set((scan.failed ?? []).map((f) => f.package));
+const last = existsSync(outPath) ? JSON.parse(readFileSync(outPath, 'utf8')).findings : [];
+rows.push(
+  ...last
+    .filter((f) => unscanned.has(f.package))
+    .flatMap((f) => f.targets.map((t) => ({ files: [], fileCount: 0, ...t, package: f.package, measuredVersion: f.measuredVersion })))
+);
 if (!includeGuarded) rows = rows.filter((r) => r.class !== 'guarded');
 
 // WITHHELD, PENDING A DETECTOR FIX. Deep-path seeding finds real entry points —
@@ -404,13 +415,18 @@ for (const r of rows) {
 }
 candidates.sort((a, b) => (a.package === b.package ? (a.target < b.target ? -1 : 1) : a.package < b.package ? -1 : 1));
 
+// The ranked packages are the published coverage. The kept ones are scanned on top.
+const corpus = JSON.parse(readFileSync(resolve(HERE, '../inputs/corpus.json'), 'utf8'));
+const failed = corpus.packages.filter((name) => unscanned.has(name)).length;
+
 const doc = {
   generated: new Date().toISOString().slice(0, 10),
   corpus: {
-    ranking: 'npm-high-impact topDownload',
-    size: (scan.scanned_ok ?? 0) + (scan.failed?.length ?? 0),
-    scannedOk: scan.scanned_ok,
-    failed: scan.failed?.length ?? 0,
+    ranking: corpus.ranking,
+    size: corpus.top,
+    scannedOk: corpus.top - failed,
+    failed,
+    kept: corpus.kept.length,
   },
   sources: {
     scan: { entries: rows.length, packages: byPackage.size },
