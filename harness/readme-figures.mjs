@@ -19,6 +19,7 @@ export function readmeFigures(doc, agreement, yarn) {
     { label: 'total edges', pattern: /undeclared dependency across ([\d,]+) edges/, expected: t.entries },
     { label: 'Yarn package names', pattern: /Yarn seed contributes ([\d,]+) package names/, expected: doc.sources.yarn.packages },
     { label: 'Yarn package names outside scan', pattern: /including ([\d,]+) not found by the scan/, expected: doc.sources.yarn.packagesOutsideScan },
+    { label: 'older versions only', pattern: /Another ([\d,]+) only have a rule for their older versions/, expected: doc.sources.fixed.packagesOutsideScan },
     { label: 'Yarn entries unchanged', pattern: /([\d,]+) of Yarn's 159 entries are byte-identical/, expected: unchanged },
     { label: 'Yarn entries extended', pattern: /the other ([\d,]+) gained a target/, expected: yarn.entries.length - unchanged },
     ...Object.entries(t.byClass)

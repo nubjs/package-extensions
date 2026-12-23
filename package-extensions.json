@@ -26,11 +26,15 @@
       "packages": 0,
       "addedAsNewKeys": 0,
       "mergedIntoExistingKeys": 0
+    },
+    "fixed": {
+      "entries": 10,
+      "packagesOutsideScan": 5
     }
   },
   "totals": {
-    "packages": 896,
-    "selectors": 916,
+    "packages": 901,
+    "selectors": 924,
     "entries": 1306,
     "byClass": {
       "runtime": 204,
@@ -13079,6 +13083,49 @@
         "fs-extra": {
           "optional": true
         }
+      }
+    },
+    "@nx/eslint-plugin@>19.7.5 <24.1.0": {
+      "dependencies": {
+        "@eslint/js": "*"
+      }
+    },
+    "@whiskeysockets/baileys@>6.7.18 <6.17.16": {
+      "dependencies": {
+        "long": "*"
+      }
+    },
+    "@whiskeysockets/baileys@>6.17.16 <7.1.0": {
+      "dependencies": {
+        "long": "*"
+      }
+    },
+    "echarts-for-react@>2.0.16 <3.1.0": {
+      "dependencies": {
+        "tslib": "*"
+      }
+    },
+    "nitro@>2.2.28 <3.0.261029-rc": {
+      "dependencies": {
+        "croner": "*",
+        "scule": "*",
+        "ufo": "*",
+        "unctx": "*"
+      }
+    },
+    "object.hasown@<1.1.5": {
+      "dependencies": {
+        "call-bind": "*"
+      }
+    },
+    "string.prototype.codepointat@>0.2.1 <1.0.2": {
+      "dependencies": {
+        "define-properties": "*"
+      }
+    },
+    "postcss-merge-longhand@>9.0.4 <9.2.1": {
+      "dependencies": {
+        "@csstools/css-tokenizer": "*"
       }
     },
     "@tailwindcss/aspect-ratio@<0.2.1": {
@@ -38632,6 +38679,89 @@
           "fileCount": 1
         }
       ]
+    }
+  ],
+  "fixed": [
+    {
+      "package": "@nx/eslint-plugin",
+      "target": "@eslint/js",
+      "ranges": [
+        ">19.7.5 <24.1.0"
+      ],
+      "reason": "probe 23.2.0: importing the package under Yarn PnP with pnpFallbackMode none throws \"tried to access @eslint/js\""
+    },
+    {
+      "package": "@whiskeysockets/baileys",
+      "target": "long",
+      "ranges": [
+        ">6.7.18 <6.17.16",
+        ">6.17.16 <7.1.0"
+      ],
+      "reason": "probe 7.0.0-rc14: importing the package under Yarn PnP with pnpFallbackMode none throws \"tried to access long\""
+    },
+    {
+      "package": "echarts-for-react",
+      "target": "tslib",
+      "ranges": [
+        ">2.0.16 <3.1.0"
+      ],
+      "reason": "probe 3.0.6: importing the package under Yarn PnP with pnpFallbackMode none throws \"tried to access tslib\""
+    },
+    {
+      "package": "nitro",
+      "target": "croner",
+      "ranges": [
+        ">2.2.28 <3.0.261029-rc"
+      ],
+      "reason": "probe 3.0.260903-beta: importing the package under Yarn PnP with pnpFallbackMode none throws \"tried to access croner\""
+    },
+    {
+      "package": "nitro",
+      "target": "scule",
+      "ranges": [
+        ">2.2.28 <3.0.261029-rc"
+      ],
+      "reason": "probe 3.0.260903-beta: importing the package under Yarn PnP with pnpFallbackMode none throws \"tried to access scule\""
+    },
+    {
+      "package": "nitro",
+      "target": "ufo",
+      "ranges": [
+        ">2.2.28 <3.0.261029-rc"
+      ],
+      "reason": "probe 3.0.260903-beta: importing the package under Yarn PnP with pnpFallbackMode none throws \"tried to access ufo\""
+    },
+    {
+      "package": "nitro",
+      "target": "unctx",
+      "ranges": [
+        ">2.2.28 <3.0.261029-rc"
+      ],
+      "reason": "probe 3.0.260903-beta: importing the package under Yarn PnP with pnpFallbackMode none throws \"tried to access unctx\""
+    },
+    {
+      "package": "object.hasown",
+      "target": "call-bind",
+      "ranges": [
+        "<1.1.5"
+      ],
+      "reason": "probe 1.1.4: importing the package under Yarn PnP with pnpFallbackMode none throws \"tried to access call-bind\""
+    },
+    {
+      "package": "string.prototype.codepointat",
+      "target": "define-properties",
+      "ranges": [
+        ">0.2.1 <1.0.2"
+      ],
+      "reason": "probe 1.0.1: importing the package under Yarn PnP with pnpFallbackMode none throws \"tried to access define-properties\""
+    },
+    {
+      "package": "postcss-merge-longhand",
+      "target": "@csstools/css-tokenizer",
+      "ranges": [
+        ">9.0.4 <9.2.1"
+      ],
+      "reason": "probe 9.1.0: importing the package under Yarn PnP with pnpFallbackMode none throws \"tried to access @csstools/css-tokenizer\""
     }
   ],
   "candidates": [

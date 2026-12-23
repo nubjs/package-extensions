@@ -311,16 +311,18 @@ export function extensionFor(pkg, rows, overrides = {}) {
 /**
  * The key both package managers parse: `name@<range>`.
  *
- * The range is `*` and that is a deliberate, documented limit rather than an
- * oversight. The scan measures ONE version — whatever `latest` was that day — so
- * a narrower range would assert something about versions nobody looked at. A
+ * The range of a finding is `*` and that is a deliberate, documented limit rather
+ * than an oversight. The scan measures ONE version — whatever `latest` was that day —
+ * so a narrower range would assert something about versions nobody looked at. A
  * stale entry costs little: both package managers merge an extension UNDER the
- * real manifest, so a package that has since declared the dependency wins, and
- * the next regeneration drops the entry. Yarn additionally rejects a key with no
- * range, so it cannot be omitted. Measured: both accept `@*` without complaint.
+ * real manifest, so a package that has since declared the dependency wins. Yarn
+ * additionally rejects a key with no range, so it cannot be omitted. Measured: both
+ * accept `@*` without complaint.
+ *
+ * Once a release fixes the package, `older-versions.mjs` has the range.
  */
-export function keyFor(pkg) {
-  return `${pkg}@*`;
+export function keyFor(pkg, range = '*') {
+  return `${pkg}@${range}`;
 }
 
 export function sortKeys(obj) {

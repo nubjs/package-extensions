@@ -23,7 +23,7 @@ packageExtensions:
         optional: true
 ```
 
-**896 package names.** The scan covers 9,976 of the top 10,000, plus every package that already has an entry, and finds 762 with an undeclared dependency across 1,306 edges. The Yarn seed contributes 142 package names, including 134 not found by the scan.
+**901 package names.** The scan covers 9,976 of the top 10,000, plus every package that already has an entry, and finds 762 with an undeclared dependency across 1,306 edges. The Yarn seed contributes 142 package names, including 134 not found by the scan. Another 5 only have a rule for their older versions.
 
 ## Installing
 
@@ -178,7 +178,19 @@ Host-provided names are refused for a different reason. VS Code injects `require
 
 ### Version ranges
 
-Every key this scan contributes carries an unbounded `@*` range. The scan measures one version — whatever `latest` was that day — so a narrower range would assert something about versions nobody looked at. Yarn additionally rejects a key with no range at all. Both package managers accept `@*` without complaint, and Yarn's own entries keep the tighter ranges they were published with.
+A rule the scan finds today carries an unbounded `@*` range. The scan measures one version — whatever `latest` was that day — so a narrower range would assert something about versions nobody looked at. Yarn additionally rejects a key with no range at all. Both package managers accept `@*` without complaint, and Yarn's own entries keep the tighter ranges they were published with.
+
+When a release fixes the package, a `dependencies` rule stays for the older versions that need it:
+
+```yaml
+"echarts-for-react@>2.0.16 <3.1.0":
+  dependencies:
+    tslib: "*"
+```
+
+The range starts after the last release without the import and ends at the one that declares it or drops it. Both ends come from reading the published files of every release. A fix that is also released for an older major gets a range of its own.
+
+These rules never leave the dataset. Many projects stay on an older version long after the fix, and a rule nobody needs costs one line. An optional peer isn't kept, because it installs nothing.
 
 ## Agreement with Yarn's database
 
@@ -252,7 +264,7 @@ Manually reviewed additions belong in [`inputs/manual-extensions.json`](inputs/m
 
 Re-scanning is what keeps the dataset from rotting, and it moves in both directions:
 
-- **Entries disappear** when a package fixes its manifest, not when it leaves the top 10,000. Between 5.4.0 and 5.9.1 `@hookform/resolvers` declared twenty-two optional peers, so it appears in an earlier scan with fifteen entries and is absent from this one entirely.
+- **Entries disappear** when a package fixes its manifest, not when it leaves the top 10,000. A `dependencies` rule stays [for the older versions](#version-ranges). Between 5.4.0 and 5.9.1 `@hookform/resolvers` declared twenty-two optional peers, so it appears in an earlier scan with fifteen entries and is absent from this one entirely.
 - **Entries appear** when a new version introduces an import it does not declare.
 
 ### The gate

@@ -75,7 +75,7 @@ check('the findings ledger covers every package this scan contributed', () => {
   // Scoped to our own layer. Yarn's entries are carried verbatim and have no
   // evidence row here by design — their provenance is `@yarnpkg/extensions`.
   const emitted = new Set(Object.keys(exts).filter((k) => !curatedKeys.has(k)).map(stripRange));
-  const recorded = new Set(doc.findings.map((f) => f.package));
+  const recorded = new Set([...doc.findings, ...doc.fixed].map((f) => f.package));
   const missing = [...emitted].filter((p) => !recorded.has(p));
   if (missing.length) throw new Error(`${missing.length} packages have an extension but no evidence row, first: ${missing[0]}`);
   return `${recorded.size} evidence rows, ${yarnKeys.size} Yarn keys and ${manualKeys.size} manually curated keys`;

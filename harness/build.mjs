@@ -17,6 +17,7 @@ import { fileURLToPath } from 'node:url';
 import { rowsForOffender, extensionFor, fieldFor, keyFor, sortKeys } from './policy.mjs';
 import { fetchYarnDatabase } from './yarn-db.mjs';
 import { registryStatus, assertVerifiedTargets } from './registry.mjs';
+import { rangesInNeed } from './older-versions.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const CACHE = resolve(HERE, '../inputs/registry-cache.json');
@@ -28,7 +29,7 @@ function arg(name, fallback) {
 
 const scanPath = arg('scan');
 const outPath = resolve(HERE, '..', arg('out', 'package-extensions.json'));
-const overridesPath = resolve(HERE, 'overrides.json');
+const overridesPath = resolve(HERE, '..', arg('overrides', 'harness/overrides.json'));
 const manualPath = resolve(HERE, '..', arg('manual', 'inputs/manual-extensions.json'));
 const includeGuarded = !process.argv.includes('--no-guarded');
 
@@ -50,9 +51,9 @@ let rows = scan.offenders.flatMap(rowsForOffender);
 // this, one registry error would drop the entry, and a package that has left the
 // ranking is only scanned while it has one (see corpus.mjs).
 const unscanned = new Set((scan.failed ?? []).map((f) => f.package));
-const last = existsSync(outPath) ? JSON.parse(readFileSync(outPath, 'utf8')).findings : [];
+const last = existsSync(outPath) ? JSON.parse(readFileSync(outPath, 'utf8')) : { findings: [], fixed: [] };
 rows.push(
-  ...last
+  ...last.findings
     .filter((f) => unscanned.has(f.package))
     .flatMap((f) => f.targets.map((t) => ({ files: [], fileCount: 0, ...t, package: f.package, measuredVersion: f.measuredVersion })))
 );
@@ -203,6 +204,30 @@ for (const pkg of [...byPackage.keys()].sort()) {
       })
       .sort((a, b) => (a.target < b.target ? -1 : 1)),
   });
+}
+
+// A release that fixes a package leaves the older ones as they were, and most projects
+// install one of those. So a hard dependency stays for them. An optional peer doesn't,
+// because it installs nothing.
+const fixed = [];
+for (const [pkg, decisions] of Object.entries(overrides)) {
+  for (const target of Object.keys(decisions)) {
+    const { field, reason } = fieldFor({ package: pkg, target }, overrides);
+    if (field !== 'dependency' || cache[target] !== true || packageExtensions[keyFor(pkg)]?.dependencies?.[target]) continue;
+    // Published files don't change, so the ranges are worked out once.
+    let ranges = last.fixed.find((f) => f.package === pkg && f.target === target)?.ranges;
+    try {
+      ranges ??= await rangesInNeed(pkg, target);
+    } catch (err) {
+      console.error(`::warning::${pkg} -> ${target} is left out until the next build: ${err.message}`);
+      continue;
+    }
+    fixed.push({ package: pkg, target, ranges, reason });
+    for (const range of ranges) {
+      const { dependencies } = (packageExtensions[keyFor(pkg, range)] ??= { dependencies: {} });
+      dependencies[target] = '*';
+    }
+  }
 }
 
 // Yarn's own database, included verbatim so that swapping this dataset in for
@@ -445,6 +470,12 @@ const doc = {
       addedAsNewKeys: manualResult.added,
       mergedIntoExistingKeys: manualResult.merged,
     },
+    fixed: {
+      entries: fixed.length,
+      packagesOutsideScan: [...new Set(Object.keys(packageExtensions).map(packageName))].filter(
+        (name) => !scanPackages.has(name) && !yarnPackages.has(name) && !manualPackages.has(name)
+      ).length,
+    },
   },
   totals: {
     // A package name can have several range selectors. The headline count is
@@ -479,6 +510,8 @@ const doc = {
   manualKeys: manual.entries.map(([selector]) => selector).sort(),
   packageExtensions,
   findings,
+  // Hard dependencies the latest release no longer needs, and the versions that do.
+  fixed,
   candidates,
   dropped,
 };

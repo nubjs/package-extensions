@@ -1,5 +1,5 @@
 // @nubjs/extensions 1.0.72 — generated 2026-12-23, do not edit.
-// 896 packages, 1306 undeclared dependencies found by scanning
+// 901 packages, 1306 undeclared dependencies found by scanning
 // the 10000 most-downloaded npm packages, plus every rule from
 // @yarnpkg/extensions@2.0.7.
 // https://github.com/nubjs/package-extensions
@@ -11963,6 +11963,73 @@ exports.packageExtensions = [
     "fs-extra": {
      "optional": true
     }
+   }
+  }
+ ],
+ [
+  "@nx/eslint-plugin@>19.7.5 <24.1.0",
+  {
+   "dependencies": {
+    "@eslint/js": "*"
+   }
+  }
+ ],
+ [
+  "@whiskeysockets/baileys@>6.7.18 <6.17.16",
+  {
+   "dependencies": {
+    "long": "*"
+   }
+  }
+ ],
+ [
+  "@whiskeysockets/baileys@>6.17.16 <7.1.0",
+  {
+   "dependencies": {
+    "long": "*"
+   }
+  }
+ ],
+ [
+  "echarts-for-react@>2.0.16 <3.1.0",
+  {
+   "dependencies": {
+    "tslib": "*"
+   }
+  }
+ ],
+ [
+  "nitro@>2.2.28 <3.0.261029-rc",
+  {
+   "dependencies": {
+    "croner": "*",
+    "scule": "*",
+    "ufo": "*",
+    "unctx": "*"
+   }
+  }
+ ],
+ [
+  "object.hasown@<1.1.5",
+  {
+   "dependencies": {
+    "call-bind": "*"
+   }
+  }
+ ],
+ [
+  "string.prototype.codepointat@>0.2.1 <1.0.2",
+  {
+   "dependencies": {
+    "define-properties": "*"
+   }
+  }
+ ],
+ [
+  "postcss-merge-longhand@>9.0.4 <9.2.1",
+  {
+   "dependencies": {
+    "@csstools/css-tokenizer": "*"
    }
   }
  ],

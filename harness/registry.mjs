@@ -1,15 +1,28 @@
 const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
 
-export async function registryStatus(name, { request = fetch, wait = sleep } = {}) {
+export const packumentUrl = name => `https://registry.npmjs.org/${encodeURIComponent(name)}`;
+
+/** Whether a package is published. `null` when the registry gave no answer. */
+export function registryStatus(name, options) {
+  return ask(packumentUrl(name), 'HEAD', response => response.ok, options);
+}
+
+/** What `read` makes of a registry document, or `null` when there is none. Throws when the registry gave no answer. */
+export async function fromRegistry(url, read, options) {
+  const answer = await ask(url, 'GET', async response => ({ value: response.ok ? await read(response) : null }), options);
+  if (!answer) throw new Error(`no answer from the registry for ${url}`);
+  return answer.value;
+}
+
+async function ask(url, method, read, { request = fetch, wait = sleep } = {}) {
   for (let attempt = 0; attempt < 4; attempt++) {
     try {
-      const response = await request(`https://registry.npmjs.org/${encodeURIComponent(name)}`, {
-        method: 'HEAD',
+      const response = await request(url, {
+        method,
         headers: { accept: 'application/vnd.npm.install-v1+json' },
         signal: AbortSignal.timeout(15_000),
       });
-      if (response.status === 404) return false;
-      if (response.ok) return true;
+      if (response.ok || response.status === 404) return await read(response);
       if (response.status !== 429 && response.status < 500) return null;
     } catch {
       // A failed request provides no evidence about whether a package exists.

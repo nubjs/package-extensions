@@ -19,7 +19,8 @@ const isOptionalPeers = (ext) =>
  *
  * An entry the README already shows stays for as long as the dataset has it, so
  * the example does not change with the download counts. A replacement is the most
- * downloaded package whose entry is short, leaving out Yarn's own rules.
+ * downloaded package whose entry is short, leaving out Yarn's own rules and the ones
+ * for older versions.
  *
  * @param block the example as the README shows it now, EXAMPLE's group 1
  * @param downloads weekly downloads by package name
@@ -30,7 +31,7 @@ export function readmeExample(block, { packageExtensions, yarnKeys }, downloads)
   const yarn = new Set(yarnKeys);
   const weekly = (key) => downloads[key.slice(0, key.lastIndexOf('@'))] ?? 0;
   const pick = (fits, isShort) => {
-    const keys = names(packageExtensions).filter((key) => fits(packageExtensions[key]));
+    const keys = names(packageExtensions).filter((key) => key.endsWith('@*') && fits(packageExtensions[key]));
     return (
       keys.find((key) => shown[key]) ??
       keys
