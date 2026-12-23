@@ -8,7 +8,8 @@
 // Leaving the ranking says nothing about whether a package was fixed. The ranking
 // is a new release of `npm-high-impact` about twice a year, and 1.14.0 dropped 121
 // packages with an entry in one night. Scanned again each time, a package keeps its
-// entry until a release no longer needs one.
+// entry until a release no longer needs one. A package with an entry for its older
+// versions stays on the list, because a later release can need it again.
 
 import { execFileSync } from 'node:child_process';
 import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
@@ -37,8 +38,8 @@ const packages = [...source.matchAll(/'([^']+)'/g)].map((m) => m[1]).slice(0, to
 if (packages.length < top) throw new Error(`npm-high-impact@${meta.version} lists ${packages.length} packages, fewer than ${top}`);
 
 const ranked = new Set(packages);
-const { findings } = JSON.parse(readFileSync(resolve(ROOT, 'package-extensions.json'), 'utf8'));
-const kept = findings.map((f) => f.package).filter((name) => !ranked.has(name));
+const { findings, fixed } = JSON.parse(readFileSync(resolve(ROOT, 'package-extensions.json'), 'utf8'));
+const kept = [...new Set([...findings, ...fixed].map((f) => f.package))].filter((name) => !ranked.has(name));
 
 const corpus = { ranking: 'npm-high-impact topDownload', source: `npm-high-impact@${meta.version}`, top, kept, packages };
 writeFileSync(resolve(ROOT, 'inputs/corpus.json'), `${JSON.stringify(corpus, null, 1)}\n`);

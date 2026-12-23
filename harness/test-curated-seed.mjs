@@ -15,6 +15,7 @@ try {
   const manual = join(dir, 'manual-extensions.json');
   const conflictingManual = join(dir, 'conflicting-manual-extensions.json');
   const invalidManual = join(dir, 'invalid-manual-extensions.json');
+  const overrides = join(dir, 'overrides.json');
   const first = join(dir, 'first.json');
   const second = join(dir, 'second.json');
   writeFileSync(
@@ -56,6 +57,8 @@ try {
       ['reactcss@*', { peerDependencies: { '@angular/core': '^20.0.0' } }],
     ] })}\n`
   );
+  // Not in the scan: object.hasown declares it since 1.1.5.
+  writeFileSync(overrides, JSON.stringify({ 'object.hasown': { 'call-bind': 'dependency' } }));
   writeFileSync(conflictingManual, `${JSON.stringify({ entries: [['reactcss@*', { peerDependencies: { react: '*' }, peerDependenciesMeta: { react: { optional: true } } }]] })}\n`);
   writeFileSync(invalidManual, `${JSON.stringify({ entries: [['not a selector', { dependencies: { doesNotMatter: '*' } }]] })}\n`);
 
@@ -85,6 +88,9 @@ try {
   }
 
   const doc = JSON.parse(a);
+  if (doc.packageExtensions['object.hasown@<1.1.5']?.dependencies?.['call-bind'] !== '*') {
+    throw new Error('a fixed dependency was dropped for the versions before the fix');
+  }
   const manualExtension = doc.packageExtensions['manual-seed-fixture@*'];
   if (manualExtension?.dependencies?.['@angular/core'] !== '^20.0.0' || manualExtension.peerDependencies?.['@angular/core']) {
     throw new Error('manual dependency did not replace the scanner peer');
@@ -144,7 +150,8 @@ try {
 }
 
 function build(scan, manual, out, stdio) {
-  return execFileSync(process.execPath, ['harness/build.mjs', '--scan', scan, '--manual', manual, '--out', out], {
+  const overrides = join(dir, 'overrides.json');
+  return execFileSync(process.execPath, ['harness/build.mjs', '--scan', scan, '--manual', manual, '--overrides', overrides, '--out', out], {
     cwd: ROOT,
     stdio,
   });
