@@ -23,18 +23,19 @@ test('an entry already shown stays while the dataset has it', () => {
   assert.equal(readmeExample(block, { packageExtensions: { ...others, ...shown }, yarnKeys: [] }, downloads), block);
 });
 
-test('an entry that left gives way to the most downloaded short one, never one of Yarn’s', () => {
+test('an entry that left gives way to the most downloaded short one, never one of Yarn’s or one for older versions', () => {
   const block = example(
     shown,
     {
       ...others,
       'dep-small@*': dependency('b'),
       'dep-two@*': dependency('b', 'c'),
+      'dep-fixed@<2.0.0': dependency('b'),
       'peer-long@*': peers('c', 'd', 'e'),
       'yarn-dep@*': dependency('b'),
       'yarn-peer@*': peers('c', 'd'),
     },
-    { yarnKeys: ['yarn-dep@*', 'yarn-peer@*'], downloads: { ...downloads, 'dep-two': 99, 'peer-long': 99, 'yarn-dep': 99, 'yarn-peer': 99 } }
+    { yarnKeys: ['yarn-dep@*', 'yarn-peer@*'], downloads: { ...downloads, 'dep-two': 99, 'dep-fixed': 99, 'peer-long': 99, 'yarn-dep': 99, 'yarn-peer': 99 } }
   );
   assert.deepEqual(YAML.parse(block), others);
 });
