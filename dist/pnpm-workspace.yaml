@@ -1073,8 +1073,11 @@ packageExtensions:
       vue:
         optional: true
   "@huggingface/transformers@*":
-    dependencies:
+    peerDependencies:
       onnxruntime-common: "*"
+    peerDependenciesMeta:
+      onnxruntime-common:
+        optional: true
   "@intlify/utils@*":
     peerDependencies:
       h3: "*"

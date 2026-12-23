@@ -1715,8 +1715,13 @@
         }
       },
       "@huggingface/transformers@*": {
-        "dependencies": {
+        "peerDependencies": {
           "onnxruntime-common": "*"
+        },
+        "peerDependenciesMeta": {
+          "onnxruntime-common": {
+            "optional": true
+          }
         }
       },
       "@intlify/utils@*": {
