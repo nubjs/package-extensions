@@ -40,8 +40,8 @@
    "guarded": 339
   },
   "byField": {
-   "dependency": 30,
-   "peer": 1276
+   "dependency": 29,
+   "peer": 1277
   },
   "candidatesForReview": 91,
   "droppedUnpublishedTargets": 339,
@@ -5121,8 +5121,13 @@
    }
   },
   "@huggingface/transformers@*": {
-   "dependencies": {
+   "peerDependencies": {
     "onnxruntime-common": "*"
+   },
+   "peerDependenciesMeta": {
+    "onnxruntime-common": {
+     "optional": true
+    }
    }
   },
   "@intlify/utils@*": {
@@ -18416,9 +18421,9 @@
     {
      "target": "onnxruntime-common",
      "class": "runtime",
-     "field": "dependency",
+     "field": "peer",
      "candidate": false,
-     "reason": "probe 4.3.2: importing the package under Yarn PnP with pnpFallbackMode none throws \"tried to access onnxruntime-common\"",
+     "reason": "override asked for a dependency, refused: onnxruntime-common is supplied by the consumer or its host, so a private copy would break rather than fix it",
      "specifiers": [
       "onnxruntime-common"
      ],
