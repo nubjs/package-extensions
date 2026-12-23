@@ -103,6 +103,10 @@ const DUPLICATION_BREAKS = [
   // throws `keyValidator._parse is not a function`. As a `*` dependency of
   // `@remotion/zod-types` it would be zod 4 in a project on zod 3.
   'zod',
+  // `@huggingface/transformers` tells its tensors apart with `instanceof`, against the
+  // class of `onnxruntime-node`, which pins one release of this package. As a `*`
+  // dependency it is a newer copy, and `new Tensor(tensor.ort_tensor)` throws.
+  'onnxruntime-common',
   // Throws by name on objects from another copy of itself. `prosemirror-model`'s
   // `Fragment.from` reports "looks like multiple versions of prosemirror-model
   // were loaded".

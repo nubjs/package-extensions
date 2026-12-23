@@ -159,6 +159,10 @@ console.log(`\nwrote ${outPath}`);
 // a review CANDIDATE, which is what excludes frameworks and host-provided names.
 // Refusals are printed rather than dropped: a confirmed throw against a
 // consumer-supplied target is still worth knowing about.
+//
+// Nor is a target promoted when the entry installs a second version of it. That
+// can be harmless or can split a class in two, as `onnxruntime-common` did under
+// `@huggingface/transformers`, so it stays in the review queue for a person.
 if (process.argv.includes('--promote')) {
   const path = resolve(ROOT, 'harness/overrides.json');
   const overrides = JSON.parse(readFileSync(path, 'utf8'));
@@ -166,6 +170,7 @@ if (process.argv.includes('--promote')) {
   let added = 0;
   let settled = 0;
   const refused = [];
+  const duplicated = [];
   for (const r of results) {
     if (r.verdict !== 'confirmed') continue;
     for (const target of r.confirmed) {
@@ -181,6 +186,10 @@ if (process.argv.includes('--promote')) {
         refused.push(`${r.package} -> ${target}`);
         continue;
       }
+      if (r.duplicated.includes(target)) {
+        duplicated.push(`${r.package} -> ${target}`);
+        continue;
+      }
       overrides[r.package] ??= {};
       overrides[r.package][target] = {
         field: 'dependency',
@@ -192,6 +201,10 @@ if (process.argv.includes('--promote')) {
   writeFileSync(path, `${JSON.stringify(overrides, null, 2)}\n`);
   console.log(`promoted ${added} confirmed finding(s) into harness/overrides.json`);
   if (settled) console.log(`${settled} confirmed finding(s) already carry a decision and were left alone`);
+  if (duplicated.length) {
+    console.log(`left ${duplicated.length} confirmed finding(s) for review, whose entry was not shown to install one version of the target:`);
+    for (const d of duplicated) console.log(`  ${d}`);
+  }
   if (refused.length) {
     console.log(`refused ${refused.length} confirmed finding(s) the policy does not let become a dependency:`);
     for (const r of refused) console.log(`  ${r}`);
@@ -208,11 +221,19 @@ if (process.argv.includes('--promote')) {
 async function probe(finding) {
   const first = await attempt(finding, []);
   const confirmed = [...(first.confirmed ?? [])];
+  let last = first;
   for (let more = confirmed; more.length; confirmed.push(...more)) {
-    more = ((await attempt(finding, confirmed)).confirmed ?? []).filter((t) => !confirmed.includes(t));
+    last = await attempt(finding, confirmed);
+    more = (last.confirmed ?? []).filter((t) => !confirmed.includes(t));
   }
   if (!confirmed.length) return first;
-  return { ...first, confirmed, confirmedViaPath: first.confirmedViaPath.filter((t) => !confirmed.includes(t)) };
+  return {
+    ...first,
+    confirmed,
+    confirmedViaPath: first.confirmedViaPath.filter((t) => !confirmed.includes(t)),
+    // An install that failed with the entry in place has shown nothing about it.
+    duplicated: last.duplicated ?? confirmed,
+  };
 }
 
 /**
@@ -263,6 +284,11 @@ async function attempt(finding, supplied) {
     } catch (err) {
       return { ...base, verdict: 'installFailed', detail: (err.stderr || err.stdout || err.message).slice(0, 300) };
     }
+
+    // A target another package in the tree pins to a different release. The entry
+    // would install a second version of it, which nobody has judged yet.
+    const lock = readFileSync(join(dir, 'yarn.lock'), 'utf8').split('\n');
+    const duplicated = supplied.filter((t) => lock.filter((line) => line.startsWith(`  resolution: "${t}@npm:`)).length > 1);
 
     // Import the main entry and every non-`.` exports subpath. An adapter-class
     // phantom lives only behind a subpath, so importing the root alone would
@@ -359,6 +385,7 @@ console.log(JSON.stringify(out));`
       ...base,
       verdict: confirmed.length ? 'confirmed' : confirmedViaPath.length ? 'confirmedViaPath' : 'notOnImport',
       confirmed,
+      duplicated,
       // Real, and reached only by requiring the file the finding cites or a
       // subpath export. Evidence, never a promotion basis.
       confirmedViaPath,
