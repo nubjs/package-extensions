@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-22",
-  "dataset": "edbf55cf50666a3e",
+  "generated": "2026-12-23",
+  "dataset": "2e129944320b674f",
   "instrument": {
     "yarn": "4.18.0",
     "mode": "pnp, pnpFallbackMode: none"
   },
   "tally": {
-    "confirmed": 10,
-    "confirmedViaPath": 7,
-    "notOnImport": 62,
-    "installFailed": 5,
+    "confirmed": 0,
+    "confirmedViaPath": 8,
+    "notOnImport": 59,
+    "installFailed": 7,
     "inconclusive": 2
   },
   "results": [
@@ -44,74 +44,6 @@
       ],
       "byOtherIssuers": [],
       "specifiersTried": 2
-    },
-    {
-      "package": "@aws-amplify/data-schema",
-      "version": "1.26.3",
-      "expected": [
-        "tslib"
-      ],
-      "verdict": "confirmed",
-      "confirmed": [
-        "tslib"
-      ],
-      "confirmedViaPath": [],
-      "citedPathsTried": 4,
-      "accessedButNotPredicted": [],
-      "unprovidedPeers": [],
-      "byOtherIssuers": [],
-      "specifiersTried": 7
-    },
-    {
-      "package": "@aws-amplify/data-schema-types",
-      "version": "1.3.2",
-      "expected": [
-        "tslib"
-      ],
-      "verdict": "confirmed",
-      "confirmed": [
-        "tslib"
-      ],
-      "confirmedViaPath": [],
-      "citedPathsTried": 2,
-      "accessedButNotPredicted": [],
-      "unprovidedPeers": [],
-      "byOtherIssuers": [],
-      "specifiersTried": 3
-    },
-    {
-      "package": "@aws-amplify/datastore",
-      "version": "5.1.15",
-      "expected": [
-        "tslib"
-      ],
-      "verdict": "confirmed",
-      "confirmed": [
-        "tslib"
-      ],
-      "confirmedViaPath": [],
-      "citedPathsTried": 8,
-      "accessedButNotPredicted": [],
-      "unprovidedPeers": [],
-      "byOtherIssuers": [],
-      "specifiersTried": 9
-    },
-    {
-      "package": "@azure/monitor-opentelemetry-exporter",
-      "version": "1.0.0-beta.48",
-      "expected": [
-        "@azure/logger"
-      ],
-      "verdict": "confirmed",
-      "confirmed": [
-        "@azure/logger"
-      ],
-      "confirmedViaPath": [],
-      "citedPathsTried": 2,
-      "accessedButNotPredicted": [],
-      "unprovidedPeers": [],
-      "byOtherIssuers": [],
-      "specifiersTried": 4
     },
     {
       "package": "@discordjs/ws",
@@ -236,20 +168,14 @@
     },
     {
       "package": "@expo/metro-config",
-      "version": "58.0.28",
+      "version": "58.0.29",
       "expected": [
         "babel-preset-expo",
         "expo-widgets",
         "metro-runtime"
       ],
-      "verdict": "notOnImport",
-      "confirmed": [],
-      "confirmedViaPath": [],
-      "citedPathsTried": 4,
-      "accessedButNotPredicted": [],
-      "unprovidedPeers": [],
-      "byOtherIssuers": [],
-      "specifiersTried": 9
+      "verdict": "installFailed",
+      "detail": "\u001b[94m➤\u001b[39m YN0000: · Yarn 4.18.0\n\u001b[94m➤\u001b[39m \u001b[90mYN0000\u001b[39m: ┌ Resolution step\n::group::Resolution step\n\u001b[91m➤\u001b[39m YN0016: │ \u001b[38;5;166m@expo/\u001b[39m\u001b[38;5;173mmetro-config\u001b[39m\u001b[38;5;37m@\u001b[39m\u001b[38;5;37mnpm:58.0.29\u001b[39m: All versions satisfying \"58.0.29\" are quarantined\n::endgroup::\n\u001b[91m➤\u001b[39m YN"
     },
     {
       "package": "@globalart/nestcord",
@@ -269,59 +195,6 @@
       ],
       "byOtherIssuers": [],
       "specifiersTried": 5
-    },
-    {
-      "package": "@graphql-tools/executor-common",
-      "version": "2.1.1",
-      "expected": [
-        "tslib"
-      ],
-      "verdict": "confirmed",
-      "confirmed": [
-        "tslib"
-      ],
-      "confirmedViaPath": [],
-      "citedPathsTried": 1,
-      "accessedButNotPredicted": [],
-      "unprovidedPeers": [],
-      "byOtherIssuers": [],
-      "specifiersTried": 2
-    },
-    {
-      "package": "@huggingface/transformers",
-      "version": "4.3.2",
-      "expected": [
-        "onnxruntime-common"
-      ],
-      "verdict": "confirmed",
-      "confirmed": [
-        "onnxruntime-common"
-      ],
-      "confirmedViaPath": [],
-      "citedPathsTried": 6,
-      "accessedButNotPredicted": [],
-      "unprovidedPeers": [],
-      "byOtherIssuers": [],
-      "specifiersTried": 7
-    },
-    {
-      "package": "@lerna/create",
-      "version": "9.0.5",
-      "expected": [
-        "ci-info",
-        "libnpmaccess"
-      ],
-      "verdict": "confirmed",
-      "confirmed": [
-        "ci-info",
-        "libnpmaccess"
-      ],
-      "confirmedViaPath": [],
-      "citedPathsTried": 2,
-      "accessedButNotPredicted": [],
-      "unprovidedPeers": [],
-      "byOtherIssuers": [],
-      "specifiersTried": 3
     },
     {
       "package": "@lhci/cli",
@@ -662,23 +535,6 @@
       "specifiersTried": 5
     },
     {
-      "package": "@remotion/zod-types",
-      "version": "4.0.551",
-      "expected": [
-        "zod"
-      ],
-      "verdict": "confirmed",
-      "confirmed": [
-        "zod"
-      ],
-      "confirmedViaPath": [],
-      "citedPathsTried": 7,
-      "accessedButNotPredicted": [],
-      "unprovidedPeers": [],
-      "byOtherIssuers": [],
-      "specifiersTried": 8
-    },
-    {
       "package": "@replit/codemirror-css-color-picker",
       "version": "6.3.0",
       "expected": [
@@ -745,8 +601,14 @@
       "expected": [
         "@astrojs/cloudflare"
       ],
-      "verdict": "installFailed",
-      "detail": "\u001b[94m➤\u001b[39m YN0000: · Yarn 4.18.0\n\u001b[94m➤\u001b[39m \u001b[90mYN0000\u001b[39m: ┌ Resolution step\n::group::Resolution step\n\u001b[91m➤\u001b[39m YN0016: │ \u001b[38;5;173mastro\u001b[39m\u001b[38;5;37m@\u001b[39m\u001b[38;5;37mnpm:7.5.3\u001b[39m: All versions satisfying \"7.5.3\" are quarantined\n::endgroup::\n\u001b[91m➤\u001b[39m YN0016: \u001b[38;5;173mastro\u001b[39m\u001b[38;5"
+      "verdict": "notOnImport",
+      "confirmed": [],
+      "confirmedViaPath": [],
+      "citedPathsTried": 1,
+      "accessedButNotPredicted": [],
+      "unprovidedPeers": [],
+      "byOtherIssuers": [],
+      "specifiersTried": 27
     },
     {
       "package": "bwip-js",
@@ -872,20 +734,12 @@
     },
     {
       "package": "expo-auth-session",
-      "version": "58.0.20",
+      "version": "58.0.21",
       "expected": [
         "expo-modules-core"
       ],
-      "verdict": "notOnImport",
-      "confirmed": [],
-      "confirmedViaPath": [],
-      "citedPathsTried": 7,
-      "accessedButNotPredicted": [],
-      "unprovidedPeers": [
-        "react"
-      ],
-      "byOtherIssuers": [],
-      "specifiersTried": 14
+      "verdict": "installFailed",
+      "detail": "\u001b[94m➤\u001b[39m YN0000: · Yarn 4.18.0\n\u001b[94m➤\u001b[39m \u001b[90mYN0000\u001b[39m: ┌ Resolution step\n::group::Resolution step\n\u001b[91m➤\u001b[39m YN0016: │ \u001b[38;5;173mexpo-auth-session\u001b[39m\u001b[38;5;37m@\u001b[39m\u001b[38;5;37mnpm:58.0.21\u001b[39m: All versions satisfying \"58.0.21\" are quarantined\n::endgroup::\n\u001b[91m➤\u001b[39m YN0016: \u001b[38;5;173m"
     },
     {
       "package": "expo-clipboard",
@@ -969,20 +823,12 @@
     },
     {
       "package": "expo-sqlite",
-      "version": "58.0.19",
+      "version": "58.0.20",
       "expected": [
         "expo-asset"
       ],
-      "verdict": "notOnImport",
-      "confirmed": [],
-      "confirmedViaPath": [],
-      "citedPathsTried": 2,
-      "accessedButNotPredicted": [],
-      "unprovidedPeers": [
-        "expo"
-      ],
-      "byOtherIssuers": [],
-      "specifiersTried": 7
+      "verdict": "installFailed",
+      "detail": "\u001b[94m➤\u001b[39m YN0000: · Yarn 4.18.0\n\u001b[94m➤\u001b[39m \u001b[90mYN0000\u001b[39m: ┌ Resolution step\n::group::Resolution step\n\u001b[91m➤\u001b[39m YN0016: │ \u001b[38;5;173mexpo-sqlite\u001b[39m\u001b[38;5;37m@\u001b[39m\u001b[38;5;37mnpm:58.0.20\u001b[39m: All versions satisfying \"58.0.20\" are quarantined\n::endgroup::\n\u001b[91m➤\u001b[39m YN0016: \u001b[38;5;173mexpo-s"
     },
     {
       "package": "expo-store-review",
@@ -1001,33 +847,21 @@
     },
     {
       "package": "expo-task-manager",
-      "version": "58.0.16",
+      "version": "58.0.17",
       "expected": [
         "expo-modules-core"
       ],
-      "verdict": "notOnImport",
-      "confirmed": [],
-      "confirmedViaPath": [],
-      "citedPathsTried": 2,
-      "accessedButNotPredicted": [],
-      "unprovidedPeers": [],
-      "byOtherIssuers": [],
-      "specifiersTried": 3
+      "verdict": "installFailed",
+      "detail": "\u001b[94m➤\u001b[39m YN0000: · Yarn 4.18.0\n\u001b[94m➤\u001b[39m \u001b[90mYN0000\u001b[39m: ┌ Resolution step\n::group::Resolution step\n\u001b[91m➤\u001b[39m YN0016: │ \u001b[38;5;173mexpo-task-manager\u001b[39m\u001b[38;5;37m@\u001b[39m\u001b[38;5;37mnpm:58.0.17\u001b[39m: All versions satisfying \"58.0.17\" are quarantined\n::endgroup::\n\u001b[91m➤\u001b[39m YN0016: \u001b[38;5;173m"
     },
     {
       "package": "expo-updates",
-      "version": "58.0.24",
+      "version": "58.0.25",
       "expected": [
         "expo-modules-core"
       ],
-      "verdict": "notOnImport",
-      "confirmed": [],
-      "confirmedViaPath": [],
-      "citedPathsTried": 7,
-      "accessedButNotPredicted": [],
-      "unprovidedPeers": [],
-      "byOtherIssuers": [],
-      "specifiersTried": 9
+      "verdict": "installFailed",
+      "detail": "\u001b[94m➤\u001b[39m YN0000: · Yarn 4.18.0\n\u001b[94m➤\u001b[39m \u001b[90mYN0000\u001b[39m: ┌ Resolution step\n::group::Resolution step\n\u001b[91m➤\u001b[39m YN0016: │ \u001b[38;5;173mexpo-updates\u001b[39m\u001b[38;5;37m@\u001b[39m\u001b[38;5;37mnpm:58.0.25\u001b[39m: All versions satisfying \"58.0.25\" are quarantined\n::endgroup::\n\u001b[91m➤\u001b[39m YN0016: \u001b[38;5;173mexpo-"
     },
     {
       "package": "expo-video",
@@ -1138,30 +972,6 @@
       "specifiersTried": 3
     },
     {
-      "package": "mutation-testing-elements",
-      "version": "3.9.0",
-      "expected": [
-        "lit",
-        "lit-html",
-        "mutation-testing-metrics",
-        "mutation-testing-report-schema",
-        "prism-svelte",
-        "prismjs",
-        "rxjs"
-      ],
-      "verdict": "confirmed",
-      "confirmed": [
-        "lit",
-        "lit-html"
-      ],
-      "confirmedViaPath": [],
-      "citedPathsTried": 17,
-      "accessedButNotPredicted": [],
-      "unprovidedPeers": [],
-      "byOtherIssuers": [],
-      "specifiersTried": 18
-    },
-    {
       "package": "next",
       "version": "16.5.3",
       "expected": [
@@ -1209,8 +1019,16 @@
         "@oxc-transform-react/binding-wasm32-wasi",
         "@oxc-transform-react/binding-wasm32-wasip1"
       ],
-      "verdict": "installFailed",
-      "detail": "\u001b[94m➤\u001b[39m YN0000: · Yarn 4.18.0\n\u001b[94m➤\u001b[39m \u001b[90mYN0000\u001b[39m: ┌ Resolution step\n::group::Resolution step\n\u001b[91m➤\u001b[39m YN0016: │ \u001b[38;5;173moxc-transform-react\u001b[39m\u001b[38;5;37m@\u001b[39m\u001b[38;5;37mnpm:0.164.0\u001b[39m: All versions satisfying \"0.164.0\" are quarantined\n::endgroup::\n\u001b[91m➤\u001b[39m YN0016: \u001b[38;5;17"
+      "verdict": "confirmedViaPath",
+      "confirmed": [],
+      "confirmedViaPath": [
+        "@oxc-transform-react/binding-wasm32-wasip1"
+      ],
+      "citedPathsTried": 4,
+      "accessedButNotPredicted": [],
+      "unprovidedPeers": [],
+      "byOtherIssuers": [],
+      "specifiersTried": 11
     },
     {
       "package": "oxfmt",
@@ -1223,8 +1041,14 @@
         "@zackad/prettier-plugin-twig",
         "prettier-plugin-marko"
       ],
-      "verdict": "installFailed",
-      "detail": "\u001b[94m➤\u001b[39m YN0000: · Yarn 4.18.0\n\u001b[94m➤\u001b[39m \u001b[90mYN0000\u001b[39m: ┌ Resolution step\n::group::Resolution step\n\u001b[91m➤\u001b[39m YN0016: │ \u001b[38;5;173moxfmt\u001b[39m\u001b[38;5;37m@\u001b[39m\u001b[38;5;37mnpm:0.84.0\u001b[39m: All versions satisfying \"0.84.0\" are quarantined\n::endgroup::\n\u001b[91m➤\u001b[39m YN0016: \u001b[38;5;173moxfmt\u001b[39m\u001b[38"
+      "verdict": "notOnImport",
+      "confirmed": [],
+      "confirmedViaPath": [],
+      "citedPathsTried": 1,
+      "accessedButNotPredicted": [],
+      "unprovidedPeers": [],
+      "byOtherIssuers": [],
+      "specifiersTried": 2
     },
     {
       "package": "prettier-plugin-organize-imports",
@@ -1244,25 +1068,6 @@
       ],
       "byOtherIssuers": [],
       "specifiersTried": 2
-    },
-    {
-      "package": "react-csv",
-      "version": "2.2.2",
-      "expected": [
-        "prop-types",
-        "react"
-      ],
-      "verdict": "confirmed",
-      "confirmed": [
-        "react",
-        "prop-types"
-      ],
-      "confirmedViaPath": [],
-      "citedPathsTried": 6,
-      "accessedButNotPredicted": [],
-      "unprovidedPeers": [],
-      "byOtherIssuers": [],
-      "specifiersTried": 7
     },
     {
       "package": "react-native",
@@ -1416,7 +1221,7 @@
         "yamlparser"
       ],
       "verdict": "inconclusive",
-      "detail": "(node:8243) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.\n(Use `node --trace-deprecation ...` to show where the warning was created)\n/tmp/probe-NL7A8M/.pnp.cjs:5750\n      throw EROFS(`open '${p}'`);\n      ^\n\nError: EROFS: read-only file"
+      "detail": "(node:7026) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.\n(Use `node --trace-deprecation ...` to show where the warning was created)\n/tmp/probe-sgEpn7/.pnp.cjs:5750\n      throw EROFS(`open '${p}'`);\n      ^\n\nError: EROFS: read-only file"
     },
     {
       "package": "vega-canvas",

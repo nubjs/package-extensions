@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "corpus": {
     "ranking": "npm-high-impact topDownload",
     "size": 10000,
-    "scannedOk": 9975,
-    "failed": 25,
+    "scannedOk": 9976,
+    "failed": 24,
     "kept": 121
   },
   "sources": {
@@ -47,7 +47,7 @@
     "droppedUnpublishedTargets": 339,
     "droppedBundlerLiterals": 0,
     "droppedUnresolvedTargets": 2,
-    "withheldDeepPath": 273
+    "withheldDeepPath": 271
   },
   "withheldDeepPath": [
     {
@@ -2235,16 +2235,6 @@
       ]
     },
     {
-      "package": "jest-expo",
-      "target": "expo-modules-core",
-      "specifiers": [
-        "expo-modules-core/src/polyfill/dangerous-internal"
-      ],
-      "files": [
-        "src/preset/setup.js"
-      ]
-    },
-    {
       "package": "jest-styled-components",
       "target": "vitest",
       "specifiers": [
@@ -2708,16 +2698,6 @@
       ],
       "files": [
         "plugin-oxc/babel.js"
-      ]
-    },
-    {
-      "package": "recast",
-      "target": "acorn",
-      "specifiers": [
-        "acorn"
-      ],
-      "files": [
-        "parsers/acorn.js"
       ]
     },
     {
@@ -14833,7 +14813,7 @@
     },
     {
       "package": "@anthropic-ai/bedrock-sdk",
-      "measuredVersion": "1.4.1",
+      "measuredVersion": "1.4.2",
       "targets": [
         {
           "target": "node-fetch",
@@ -14881,7 +14861,7 @@
     },
     {
       "package": "@anthropic-ai/sdk",
-      "measuredVersion": "1.24.0",
+      "measuredVersion": "1.25.0",
       "targets": [
         {
           "target": "node-fetch",
@@ -16820,7 +16800,7 @@
     },
     {
       "package": "@expo/cli",
-      "measuredVersion": "58.1.26",
+      "measuredVersion": "58.1.27",
       "targets": [
         {
           "target": "@expo/fingerprint",
@@ -16959,7 +16939,7 @@
     },
     {
       "package": "@expo/metro-config",
-      "measuredVersion": "58.0.28",
+      "measuredVersion": "58.0.29",
       "targets": [
         {
           "target": "babel-preset-expo",
@@ -22732,7 +22712,7 @@
     },
     {
       "package": "@pulumi/pulumi",
-      "measuredVersion": "3.282.0",
+      "measuredVersion": "3.283.0",
       "targets": [
         {
           "target": "@microsoft/typescript-etw",
@@ -26756,7 +26736,7 @@
     },
     {
       "package": "@vercel/go",
-      "measuredVersion": "41.0.0",
+      "measuredVersion": "42.0.0",
       "targets": [
         {
           "target": "execa",
@@ -26854,7 +26834,7 @@
     },
     {
       "package": "@vercel/static-build",
-      "measuredVersion": "40.0.0",
+      "measuredVersion": "41.0.0",
       "targets": [
         {
           "target": "encoding",
@@ -29154,7 +29134,7 @@
     },
     {
       "package": "aws-cdk",
-      "measuredVersion": "2.1151.0",
+      "measuredVersion": "2.1152.0",
       "targets": [
         {
           "target": "@aws-cdk/cloud-assembly-api",
@@ -29265,7 +29245,7 @@
     },
     {
       "package": "babel-preset-expo",
-      "measuredVersion": "58.0.31",
+      "measuredVersion": "58.0.32",
       "targets": [
         {
           "target": "@babel/core",
@@ -29836,7 +29816,7 @@
     },
     {
       "package": "cypress",
-      "measuredVersion": "16.6.0",
+      "measuredVersion": "16.7.0",
       "targets": [
         {
           "target": "@angular/common",
@@ -31105,7 +31085,7 @@
     },
     {
       "package": "expo-auth-session",
-      "measuredVersion": "58.0.20",
+      "measuredVersion": "58.0.21",
       "targets": [
         {
           "target": "expo-modules-core",
@@ -31383,7 +31363,7 @@
     },
     {
       "package": "expo-linking",
-      "measuredVersion": "58.0.17",
+      "measuredVersion": "58.0.18",
       "targets": [
         {
           "target": "expo-modules-core",
@@ -31453,7 +31433,7 @@
     },
     {
       "package": "expo-modules-autolinking",
-      "measuredVersion": "58.1.0",
+      "measuredVersion": "58.1.1",
       "targets": [
         {
           "target": "expo-modules-macros",
@@ -31497,7 +31477,7 @@
     },
     {
       "package": "expo-router",
-      "measuredVersion": "58.1.1",
+      "measuredVersion": "58.1.2",
       "targets": [
         {
           "target": "react-native-tab-view",
@@ -31518,7 +31498,7 @@
     },
     {
       "package": "expo-splash-screen",
-      "measuredVersion": "58.0.15",
+      "measuredVersion": "58.0.16",
       "targets": [
         {
           "target": "expo-modules-core",
@@ -31538,7 +31518,7 @@
     },
     {
       "package": "expo-sqlite",
-      "measuredVersion": "58.0.19",
+      "measuredVersion": "58.0.20",
       "targets": [
         {
           "target": "expo-asset",
@@ -31580,7 +31560,7 @@
     },
     {
       "package": "expo-task-manager",
-      "measuredVersion": "58.0.16",
+      "measuredVersion": "58.0.17",
       "targets": [
         {
           "target": "expo-modules-core",
@@ -31601,7 +31581,7 @@
     },
     {
       "package": "expo-updates",
-      "measuredVersion": "58.0.24",
+      "measuredVersion": "58.0.25",
       "targets": [
         {
           "target": "expo-modules-core",
@@ -32583,7 +32563,7 @@
     },
     {
       "package": "jest-expo",
-      "measuredVersion": "58.0.17",
+      "measuredVersion": "58.0.18",
       "targets": [
         {
           "target": "babel-preset-expo",
@@ -35974,7 +35954,7 @@
     },
     {
       "package": "recast",
-      "measuredVersion": "0.24.4",
+      "measuredVersion": "0.24.5",
       "targets": [
         {
           "target": "babylon",
@@ -38371,7 +38351,7 @@
     },
     {
       "package": "vuetify",
-      "measuredVersion": "4.4.1",
+      "measuredVersion": "4.4.2",
       "targets": [
         {
           "target": "vue-router",
@@ -38732,7 +38712,7 @@
     },
     {
       "package": "@expo/metro-config",
-      "measuredVersion": "58.0.28",
+      "measuredVersion": "58.0.29",
       "target": "metro-runtime",
       "specifiers": [
         "metro-runtime/modules/empty-module"
@@ -39085,7 +39065,7 @@
     },
     {
       "package": "expo-auth-session",
-      "measuredVersion": "58.0.20",
+      "measuredVersion": "58.0.21",
       "target": "expo-modules-core",
       "specifiers": [
         "expo-modules-core"
@@ -39141,7 +39121,7 @@
     },
     {
       "package": "expo-sqlite",
-      "measuredVersion": "58.0.19",
+      "measuredVersion": "58.0.20",
       "target": "expo-asset",
       "specifiers": [
         "expo-asset"
@@ -39157,7 +39137,7 @@
     },
     {
       "package": "expo-task-manager",
-      "measuredVersion": "58.0.16",
+      "measuredVersion": "58.0.17",
       "target": "expo-modules-core",
       "specifiers": [
         "expo-modules-core"
@@ -39165,7 +39145,7 @@
     },
     {
       "package": "expo-updates",
-      "measuredVersion": "58.0.24",
+      "measuredVersion": "58.0.25",
       "target": "expo-modules-core",
       "specifiers": [
         "expo-modules-core"
