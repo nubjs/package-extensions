@@ -22,9 +22,9 @@
    "mergedIntoExistingKeys": 4
   },
   "manual": {
-   "entries": 0,
-   "packages": 0,
-   "addedAsNewKeys": 0,
+   "entries": 1,
+   "packages": 1,
+   "addedAsNewKeys": 1,
    "mergedIntoExistingKeys": 0
   },
   "fixed": {
@@ -34,7 +34,7 @@
  },
  "totals": {
   "packages": 899,
-  "selectors": 922,
+  "selectors": 923,
   "entries": 1293,
   "byClass": {
    "runtime": 203,
@@ -3419,7 +3419,9 @@
   "ws@<7.2.1",
   "xo@*"
  ],
- "manualKeys": [],
+ "manualKeys": [
+  "@whiskeysockets/baileys@>=7.0.0-rc <7.0.0"
+ ],
  "packageExtensions": {
   "@a2ui/web_core@*": {
    "peerDependencies": {
@@ -14262,6 +14264,11 @@
     "typescript": {
      "optional": true
     }
+   }
+  },
+  "@whiskeysockets/baileys@>=7.0.0-rc <7.0.0": {
+   "dependencies": {
+    "long": "*"
    }
   }
  },

@@ -192,6 +192,8 @@ The range starts after the last release without the import and ends at the one t
 
 These rules never leave the dataset. Many projects stay on an older version long after the fix, and a rule nobody needs costs one line. An optional peer isn't kept, because it installs nothing.
 
+pnpm doesn't match a range with a prerelease, and that includes `@*`. When many projects install one, it gets a [curated entry](#curated-extensions) with a range that names it, such as `@whiskeysockets/baileys@>=7.0.0-rc <7.0.0`.
+
 ## Agreement with Yarn's database
 
 Yarn's is the only comparable artifact, so it is the closest thing to ground truth available. Counting shared entries is the wrong way to read it: most Yarn entries are bounded *above* by the release that fixed them, so a scan of current versions should miss them, and missing them is the two databases agreeing.
