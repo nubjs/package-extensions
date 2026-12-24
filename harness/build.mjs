@@ -472,8 +472,8 @@ const doc = {
     },
     fixed: {
       entries: fixed.length,
-      packagesOutsideScan: [...new Set(Object.keys(packageExtensions).map(packageName))].filter(
-        (name) => !scanPackages.has(name) && !yarnPackages.has(name) && !manualPackages.has(name)
+      packagesOutsideScan: [...new Set(fixed.filter((f) => f.ranges.length).map((f) => f.package))].filter(
+        (name) => !scanPackages.has(name) && !yarnPackages.has(name)
       ).length,
     },
   },
