@@ -334,6 +334,7 @@
   "@nx/nx-android-arm64": false,
   "@nx/nx-darwin-universal": false,
   "@nx/nx-freebsd-arm64": false,
+  "@nx/nx-freebsd-ppc64": false,
   "@nx/nx-linux-arm-musleabihf": false,
   "@nx/nx-linux-loong64-gnu": false,
   "@nx/nx-linux-loong64-musl": false,

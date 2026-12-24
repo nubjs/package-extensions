@@ -1,5 +1,5 @@
-# Generated 2026-12-23 from the 10000 most-downloaded npm packages.
-# 901 packages, 1306 undeclared dependencies.
+# Generated 2026-12-24 from the 10000 most-downloaded npm packages.
+# 899 packages, 1293 undeclared dependencies.
 # Source, method and per-entry evidence: https://github.com/nubjs/package-extensions
 # Do not hand-edit — this block is regenerated.
 
@@ -1680,7 +1680,6 @@ packageExtensions:
       browserslist: "*"
       cypress: "*"
       karma: "*"
-      typescript: "*"
       webpack: "*"
     peerDependenciesMeta:
       "@angular-devkit/architect":
@@ -1694,8 +1693,6 @@ packageExtensions:
       cypress:
         optional: true
       karma:
-        optional: true
-      typescript:
         optional: true
       webpack:
         optional: true
@@ -1723,26 +1720,6 @@ packageExtensions:
         optional: true
       typescript:
         optional: true
-  "@nx/eslint-plugin@*":
-    peerDependencies:
-      angular-eslint: "*"
-      eslint-plugin-import-x: "*"
-      eslint-plugin-jsx-a11y: "*"
-      eslint-plugin-react: "*"
-      eslint-plugin-react-hooks: "*"
-    peerDependenciesMeta:
-      angular-eslint:
-        optional: true
-      eslint-plugin-import-x:
-        optional: true
-      eslint-plugin-jsx-a11y:
-        optional: true
-      eslint-plugin-react:
-        optional: true
-      eslint-plugin-react-hooks:
-        optional: true
-    dependencies:
-      eslint-plugin-import: "*"
   "@nx/jest@*":
     peerDependencies:
       "@jest/core": "*"
@@ -1872,6 +1849,12 @@ packageExtensions:
     peerDependenciesMeta:
       yargs:
         optional: true
+  "@nx/storybook@*":
+    peerDependencies:
+      "@nx/vitest": "*"
+    peerDependenciesMeta:
+      "@nx/vitest":
+        optional: true
   "@nx/vite@*":
     peerDependencies:
       "@nx/eslint": "*"
@@ -1887,11 +1870,8 @@ packageExtensions:
   "@nx/webpack@*":
     peerDependencies:
       swc-loader: "*"
-      typescript: "*"
     peerDependenciesMeta:
       swc-loader:
-        optional: true
-      typescript:
         optional: true
   "@nx/workspace@*":
     peerDependencies:
@@ -2970,18 +2950,6 @@ packageExtensions:
     peerDependenciesMeta:
       vite:
         optional: true
-  "@tanstack/router-devtools-core@*":
-    peerDependencies:
-      "@solidjs/web": "*"
-    peerDependenciesMeta:
-      "@solidjs/web":
-        optional: true
-  "@tanstack/router-plugin@*":
-    peerDependencies:
-      "@tanstack/virtual-file-routes": "*"
-    peerDependenciesMeta:
-      "@tanstack/virtual-file-routes":
-        optional: true
   "@tanstack/router-utils@*":
     peerDependencies:
       vite: "*"
@@ -3203,21 +3171,6 @@ packageExtensions:
       pnpapi: "*"
     peerDependenciesMeta:
       pnpapi:
-        optional: true
-  "@vue-macros/common@*":
-    peerDependencies:
-      "@babel/types": "*"
-      "@vitejs/plugin-vue": "*"
-      rollup: "*"
-      vite: "*"
-    peerDependenciesMeta:
-      "@babel/types":
-        optional: true
-      "@vitejs/plugin-vue":
-        optional: true
-      rollup:
-        optional: true
-      vite:
         optional: true
   "@vue/compiler-core@*":
     peerDependencies:
@@ -6137,6 +6090,9 @@ packageExtensions:
   "@nx/eslint-plugin@>19.7.5 <24.1.0":
     dependencies:
       "@eslint/js": "*"
+  "@nx/eslint-plugin@>19.7.5 <24.2.0":
+    dependencies:
+      eslint-plugin-import: "*"
   "@whiskeysockets/baileys@>6.7.18 <6.17.16":
     dependencies:
       long: "*"

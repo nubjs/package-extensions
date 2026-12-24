@@ -1,16 +1,16 @@
 {
-  "generated": "2026-12-23",
+  "generated": "2026-12-24",
   "corpus": {
     "ranking": "npm-high-impact topDownload",
     "size": 10000,
     "scannedOk": 9976,
     "failed": 24,
-    "kept": 121
+    "kept": 122
   },
   "sources": {
     "scan": {
-      "entries": 1306,
-      "packages": 762
+      "entries": 1293,
+      "packages": 759
     },
     "yarn": {
       "package": "@yarnpkg/extensions",
@@ -28,30 +28,30 @@
       "mergedIntoExistingKeys": 0
     },
     "fixed": {
-      "entries": 10,
-      "packagesOutsideScan": 5
+      "entries": 11,
+      "packagesOutsideScan": 6
     }
   },
   "totals": {
-    "packages": 901,
-    "selectors": 924,
-    "entries": 1306,
+    "packages": 899,
+    "selectors": 922,
+    "entries": 1293,
     "byClass": {
-      "runtime": 204,
-      "adapter": 147,
-      "types": 616,
+      "runtime": 203,
+      "adapter": 146,
+      "types": 609,
       "deep-path": 0,
-      "guarded": 339
+      "guarded": 335
     },
     "byField": {
-      "dependency": 29,
-      "peer": 1277
+      "dependency": 28,
+      "peer": 1265
     },
-    "candidatesForReview": 91,
-    "droppedUnpublishedTargets": 339,
+    "candidatesForReview": 90,
+    "droppedUnpublishedTargets": 340,
     "droppedBundlerLiterals": 0,
     "droppedUnresolvedTargets": 2,
-    "withheldDeepPath": 271
+    "withheldDeepPath": 272
   },
   "withheldDeepPath": [
     {
@@ -1669,6 +1669,16 @@
       "files": [
         "lib/eject-assets/generators/mock/render.ts",
         "lib/eject-assets/generators/mock/sample.ts"
+      ]
+    },
+    {
+      "package": "@sentry/react-native",
+      "target": "react-native-webview",
+      "specifiers": [
+        "react-native-webview"
+      ],
+      "files": [
+        "dist/js/tracing/reactNativeWebViewShim.js"
       ]
     },
     {
@@ -6070,7 +6080,6 @@
         "browserslist": "*",
         "cypress": "*",
         "karma": "*",
-        "typescript": "*",
         "webpack": "*"
       },
       "peerDependenciesMeta": {
@@ -6090,9 +6099,6 @@
           "optional": true
         },
         "karma": {
-          "optional": true
-        },
-        "typescript": {
           "optional": true
         },
         "webpack": {
@@ -6134,35 +6140,6 @@
         "typescript": {
           "optional": true
         }
-      }
-    },
-    "@nx/eslint-plugin@*": {
-      "peerDependencies": {
-        "angular-eslint": "*",
-        "eslint-plugin-import-x": "*",
-        "eslint-plugin-jsx-a11y": "*",
-        "eslint-plugin-react": "*",
-        "eslint-plugin-react-hooks": "*"
-      },
-      "peerDependenciesMeta": {
-        "angular-eslint": {
-          "optional": true
-        },
-        "eslint-plugin-import-x": {
-          "optional": true
-        },
-        "eslint-plugin-jsx-a11y": {
-          "optional": true
-        },
-        "eslint-plugin-react": {
-          "optional": true
-        },
-        "eslint-plugin-react-hooks": {
-          "optional": true
-        }
-      },
-      "dependencies": {
-        "eslint-plugin-import": "*"
       }
     },
     "@nx/jest@*": {
@@ -6352,6 +6329,16 @@
         }
       }
     },
+    "@nx/storybook@*": {
+      "peerDependencies": {
+        "@nx/vitest": "*"
+      },
+      "peerDependenciesMeta": {
+        "@nx/vitest": {
+          "optional": true
+        }
+      }
+    },
     "@nx/vite@*": {
       "peerDependencies": {
         "@nx/eslint": "*"
@@ -6374,14 +6361,10 @@
     },
     "@nx/webpack@*": {
       "peerDependencies": {
-        "swc-loader": "*",
-        "typescript": "*"
+        "swc-loader": "*"
       },
       "peerDependenciesMeta": {
         "swc-loader": {
-          "optional": true
-        },
-        "typescript": {
           "optional": true
         }
       }
@@ -8080,26 +8063,6 @@
         }
       }
     },
-    "@tanstack/router-devtools-core@*": {
-      "peerDependencies": {
-        "@solidjs/web": "*"
-      },
-      "peerDependenciesMeta": {
-        "@solidjs/web": {
-          "optional": true
-        }
-      }
-    },
-    "@tanstack/router-plugin@*": {
-      "peerDependencies": {
-        "@tanstack/virtual-file-routes": "*"
-      },
-      "peerDependenciesMeta": {
-        "@tanstack/virtual-file-routes": {
-          "optional": true
-        }
-      }
-    },
     "@tanstack/router-utils@*": {
       "peerDependencies": {
         "vite": "*"
@@ -8452,28 +8415,6 @@
       },
       "peerDependenciesMeta": {
         "pnpapi": {
-          "optional": true
-        }
-      }
-    },
-    "@vue-macros/common@*": {
-      "peerDependencies": {
-        "@babel/types": "*",
-        "@vitejs/plugin-vue": "*",
-        "rollup": "*",
-        "vite": "*"
-      },
-      "peerDependenciesMeta": {
-        "@babel/types": {
-          "optional": true
-        },
-        "@vitejs/plugin-vue": {
-          "optional": true
-        },
-        "rollup": {
-          "optional": true
-        },
-        "vite": {
           "optional": true
         }
       }
@@ -13090,6 +13031,11 @@
         "@eslint/js": "*"
       }
     },
+    "@nx/eslint-plugin@>19.7.5 <24.2.0": {
+      "dependencies": {
+        "eslint-plugin-import": "*"
+      }
+    },
     "@whiskeysockets/baileys@>6.7.18 <6.17.16": {
       "dependencies": {
         "long": "*"
@@ -14322,7 +14268,7 @@
   "findings": [
     {
       "package": "@a2ui/web_core",
-      "measuredVersion": "0.19.0",
+      "measuredVersion": "0.19.1",
       "targets": [
         {
           "target": "lit-html",
@@ -14627,7 +14573,7 @@
     },
     {
       "package": "@angular/cdk",
-      "measuredVersion": "22.3.4",
+      "measuredVersion": "22.3.5",
       "targets": [
         {
           "target": "@angular-devkit/core",
@@ -15458,7 +15404,7 @@
     },
     {
       "package": "@aws-lambda-powertools/commons",
-      "measuredVersion": "2.37.0",
+      "measuredVersion": "2.38.0",
       "targets": [
         {
           "target": "aws-lambda",
@@ -15479,7 +15425,7 @@
     },
     {
       "package": "@aws-lambda-powertools/logger",
-      "measuredVersion": "2.37.0",
+      "measuredVersion": "2.38.0",
       "targets": [
         {
           "target": "aws-lambda",
@@ -15652,7 +15598,7 @@
     },
     {
       "package": "@better-auth/expo",
-      "measuredVersion": "1.7.31",
+      "measuredVersion": "1.7.32",
       "targets": [
         {
           "target": "react-native",
@@ -16016,7 +15962,7 @@
     },
     {
       "package": "@datadog/flagging-core",
-      "measuredVersion": "3.7.1",
+      "measuredVersion": "3.8.0",
       "targets": [
         {
           "target": "@openfeature/core",
@@ -16037,7 +15983,7 @@
             "cjs/configuration/flagEvaluationEvent.types.d.ts",
             "cjs/configuration/precompute-configuration.d.ts"
           ],
-          "fileCount": 20
+          "fileCount": 21
         }
       ]
     },
@@ -16417,7 +16363,7 @@
     },
     {
       "package": "@effect/platform-bun",
-      "measuredVersion": "4.2.1",
+      "measuredVersion": "4.2.2",
       "targets": [
         {
           "target": "bun",
@@ -16657,7 +16603,7 @@
     },
     {
       "package": "@eslint-react/shared",
-      "measuredVersion": "5.30.9",
+      "measuredVersion": "5.30.10",
       "targets": [
         {
           "target": "react",
@@ -20868,7 +20814,7 @@
     },
     {
       "package": "@nx/angular",
-      "measuredVersion": "24.1.1",
+      "measuredVersion": "24.2.1",
       "targets": [
         {
           "target": "@angular-devkit/architect",
@@ -20957,21 +20903,6 @@
           "fileCount": 1
         },
         {
-          "target": "typescript",
-          "class": "adapter",
-          "field": "peer",
-          "candidate": false,
-          "reason": "adapter class — the consumer picked and installed the backend",
-          "specifiers": [
-            "typescript"
-          ],
-          "files": [
-            "dist/src/executors/utilities/typescript.js",
-            "dist/src/generators/setup-ssr/lib/set-router-initial-navigation.js"
-          ],
-          "fileCount": 2
-        },
-        {
           "target": "webpack",
           "class": "adapter",
           "field": "peer",
@@ -20990,7 +20921,7 @@
     },
     {
       "package": "@nx/cypress",
-      "measuredVersion": "24.1.1",
+      "measuredVersion": "24.2.1",
       "targets": [
         {
           "target": "typescript",
@@ -21010,7 +20941,7 @@
     },
     {
       "package": "@nx/devkit",
-      "measuredVersion": "24.1.1",
+      "measuredVersion": "24.2.1",
       "targets": [
         {
           "target": "@angular-devkit/architect",
@@ -21070,114 +21001,26 @@
         },
         {
           "target": "typescript",
-          "class": "types",
-          "field": "peer",
-          "candidate": false,
-          "reason": "types class — no runtime edge, only a declaration-file reference",
-          "specifiers": [
-            "typescript"
-          ],
-          "files": [
-            "dist/src/generators/to-js.d.ts"
-          ],
-          "fileCount": 1
-        }
-      ]
-    },
-    {
-      "package": "@nx/eslint-plugin",
-      "measuredVersion": "24.1.1",
-      "targets": [
-        {
-          "target": "angular-eslint",
           "class": "runtime",
           "field": "peer",
           "candidate": false,
-          "reason": "required only from dist/src/flat-configs/angular.js and angular-template.js, which a non-Angular consumer never loads. The consumer who needs it picked Angular and already has it.",
+          "reason": "target is a framework or tool a consumer installs itself",
           "specifiers": [
-            "angular-eslint"
+            "typescript",
+            "typescript/package.json"
           ],
           "files": [
-            "dist/src/flat-configs/angular-template.js",
-            "dist/src/flat-configs/angular.js"
+            "dist/src/utils/ensure-typescript.d.ts",
+            "dist/src/utils/ensure-typescript.js",
+            "dist/src/utils/tsquery.d.ts"
           ],
-          "fileCount": 2
-        },
-        {
-          "target": "eslint-plugin-import",
-          "class": "guarded",
-          "field": "dependency",
-          "candidate": false,
-          "reason": "probe 23.2.0: importing the package under Yarn PnP with pnpFallbackMode none throws \"tried to access eslint-plugin-import\"",
-          "specifiers": [
-            "eslint-plugin-import"
-          ],
-          "files": [
-            "dist/src/flat-configs/react-base.js"
-          ],
-          "fileCount": 1
-        },
-        {
-          "target": "eslint-plugin-import-x",
-          "class": "guarded",
-          "field": "peer",
-          "candidate": false,
-          "reason": "guarded class — the package handles absence, so nothing may be installed for it",
-          "specifiers": [
-            "eslint-plugin-import-x"
-          ],
-          "files": [
-            "dist/src/flat-configs/react-base.js"
-          ],
-          "fileCount": 1
-        },
-        {
-          "target": "eslint-plugin-jsx-a11y",
-          "class": "guarded",
-          "field": "peer",
-          "candidate": false,
-          "reason": "guarded class — the package handles absence, so nothing may be installed for it",
-          "specifiers": [
-            "eslint-plugin-jsx-a11y"
-          ],
-          "files": [
-            "dist/src/flat-configs/react-jsx.js"
-          ],
-          "fileCount": 1
-        },
-        {
-          "target": "eslint-plugin-react",
-          "class": "guarded",
-          "field": "peer",
-          "candidate": false,
-          "reason": "guarded class — the package handles absence, so nothing may be installed for it",
-          "specifiers": [
-            "eslint-plugin-react"
-          ],
-          "files": [
-            "dist/src/flat-configs/react-jsx.js"
-          ],
-          "fileCount": 1
-        },
-        {
-          "target": "eslint-plugin-react-hooks",
-          "class": "runtime",
-          "field": "peer",
-          "candidate": true,
-          "reason": "unguarded on the main entry graph — a dependency once reviewed",
-          "specifiers": [
-            "eslint-plugin-react-hooks"
-          ],
-          "files": [
-            "dist/src/flat-configs/react-jsx.js"
-          ],
-          "fileCount": 1
+          "fileCount": 3
         }
       ]
     },
     {
       "package": "@nx/jest",
-      "measuredVersion": "24.1.1",
+      "measuredVersion": "24.2.1",
       "targets": [
         {
           "target": "@jest/core",
@@ -21211,7 +21054,7 @@
     },
     {
       "package": "@nx/js",
-      "measuredVersion": "24.1.1",
+      "measuredVersion": "24.2.1",
       "targets": [
         {
           "target": "@nx/eslint",
@@ -21307,7 +21150,7 @@
     },
     {
       "package": "@nx/node",
-      "measuredVersion": "24.1.1",
+      "measuredVersion": "24.2.1",
       "targets": [
         {
           "target": "@nx/rolldown",
@@ -21356,7 +21199,7 @@
     },
     {
       "package": "@nx/plugin",
-      "measuredVersion": "24.1.1",
+      "measuredVersion": "24.2.1",
       "targets": [
         {
           "target": "nx",
@@ -21376,7 +21219,7 @@
     },
     {
       "package": "@nx/react",
-      "measuredVersion": "24.1.1",
+      "measuredVersion": "24.2.1",
       "targets": [
         {
           "target": "@nx/cypress",
@@ -21696,7 +21539,7 @@
     },
     {
       "package": "@nx/rollup",
-      "measuredVersion": "24.1.1",
+      "measuredVersion": "24.2.1",
       "targets": [
         {
           "target": "@swc/core",
@@ -21730,7 +21573,7 @@
     },
     {
       "package": "@nx/rspack",
-      "measuredVersion": "24.1.1",
+      "measuredVersion": "24.2.1",
       "targets": [
         {
           "target": "yargs",
@@ -21749,8 +21592,28 @@
       ]
     },
     {
+      "package": "@nx/storybook",
+      "measuredVersion": "24.2.1",
+      "targets": [
+        {
+          "target": "@nx/vitest",
+          "class": "runtime",
+          "field": "peer",
+          "candidate": false,
+          "reason": "target is a framework or tool a consumer installs itself",
+          "specifiers": [
+            "@nx/vitest/internal"
+          ],
+          "files": [
+            "dist/src/utils/vitest-addon.js"
+          ],
+          "fileCount": 1
+        }
+      ]
+    },
+    {
       "package": "@nx/vite",
-      "measuredVersion": "24.1.1",
+      "measuredVersion": "24.2.1",
       "targets": [
         {
           "target": "@nx/eslint",
@@ -21770,7 +21633,7 @@
     },
     {
       "package": "@nx/web",
-      "measuredVersion": "24.1.1",
+      "measuredVersion": "24.2.1",
       "targets": [
         {
           "target": "@nx/vitest",
@@ -21790,7 +21653,7 @@
     },
     {
       "package": "@nx/webpack",
-      "measuredVersion": "24.1.1",
+      "measuredVersion": "24.2.1",
       "targets": [
         {
           "target": "swc-loader",
@@ -21805,26 +21668,12 @@
             "dist/src/plugins/nx-webpack-plugin/lib/compiler-loaders.js"
           ],
           "fileCount": 1
-        },
-        {
-          "target": "typescript",
-          "class": "runtime",
-          "field": "peer",
-          "candidate": false,
-          "reason": "target is a framework or tool a consumer installs itself",
-          "specifiers": [
-            "typescript"
-          ],
-          "files": [
-            "dist/src/generators/convert-config-to-webpack-plugin/lib/extract-webpack-options.js"
-          ],
-          "fileCount": 1
         }
       ]
     },
     {
       "package": "@nx/workspace",
-      "measuredVersion": "24.1.1",
+      "measuredVersion": "24.2.1",
       "targets": [
         {
           "target": "@angular-devkit/schematics",
@@ -21983,7 +21832,7 @@
     },
     {
       "package": "@oclif/core",
-      "measuredVersion": "5.1.18",
+      "measuredVersion": "5.1.20",
       "targets": [
         {
           "target": "pnpapi",
@@ -23123,7 +22972,7 @@
     },
     {
       "package": "@react-native-community/slider",
-      "measuredVersion": "5.2.2",
+      "measuredVersion": "5.2.3",
       "targets": [
         {
           "target": "@babel/runtime",
@@ -23140,10 +22989,11 @@
           "files": [
             "dist/RNCSliderNativeComponent.web.js",
             "dist/Slider.js",
+            "dist/SliderNativeComponent.web.js",
             "dist/components/StepNumber.js",
             "dist/components/TrackMark.js"
           ],
-          "fileCount": 4
+          "fileCount": 5
         },
         {
           "target": "react",
@@ -23158,14 +23008,14 @@
           "files": [
             "dist/RNCSliderNativeComponent.web.js",
             "dist/Slider.js",
+            "dist/SliderNativeComponent.web.js",
             "dist/components/StepNumber.js",
             "dist/components/StepsIndicator.js",
             "dist/components/TrackMark.js",
             "src/RNCSliderNativeComponent.web.tsx",
-            "src/Slider.tsx",
-            "src/components/StepNumber.tsx"
+            "src/Slider.tsx"
           ],
-          "fileCount": 11
+          "fileCount": 12
         },
         {
           "target": "react-native",
@@ -23178,19 +23028,20 @@
             "react-native/Libraries/NativeComponent/NativeComponentRegistry",
             "react-native/Libraries/NativeComponent/ViewConfigIgnore",
             "react-native/Libraries/Image/resolveAssetSource",
-            "react-native/Libraries/StyleSheet/processColor"
+            "react-native/Libraries/StyleSheet/processColor",
+            "react-native/Libraries/Components/View/ReactNativeStyleAttributes"
           ],
           "files": [
             "dist/RNCSliderNativeComponent.js",
             "dist/RNCSliderNativeComponent.web.js",
             "dist/Slider.js",
+            "dist/SliderNativeComponent.js",
+            "dist/SliderNativeComponent.web.js",
             "dist/components/StepNumber.js",
             "dist/components/StepsIndicator.js",
-            "dist/components/TrackMark.js",
-            "dist/utils/constants.js",
-            "dist/utils/styles.js"
+            "dist/components/TrackMark.js"
           ],
-          "fileCount": 17
+          "fileCount": 19
         }
       ]
     },
@@ -24445,7 +24296,7 @@
     },
     {
       "package": "@sentry/expo-upload-sourcemaps",
-      "measuredVersion": "8.40.2",
+      "measuredVersion": "8.41.0",
       "targets": [
         {
           "target": "@sentry/cli-sqlite-wasm",
@@ -25016,7 +24867,7 @@
     },
     {
       "package": "@stencil/core",
-      "measuredVersion": "4.45.7",
+      "measuredVersion": "4.45.8",
       "targets": [
         {
           "target": "@jest/core",
@@ -25803,7 +25654,7 @@
     },
     {
       "package": "@swagger-api/apidom-reference",
-      "measuredVersion": "1.15.0",
+      "measuredVersion": "1.16.0",
       "targets": [
         {
           "target": "@swagger-api/apidom-ns-asyncapi-3",
@@ -26002,7 +25853,7 @@
     },
     {
       "package": "@tanstack/react-start-rsc",
-      "measuredVersion": "0.1.70",
+      "measuredVersion": "0.1.72",
       "targets": [
         {
           "target": "vite",
@@ -26021,56 +25872,8 @@
       ]
     },
     {
-      "package": "@tanstack/router-devtools-core",
-      "measuredVersion": "1.168.5",
-      "targets": [
-        {
-          "target": "@solidjs/web",
-          "class": "types",
-          "field": "peer",
-          "candidate": false,
-          "reason": "types class — no runtime edge, only a declaration-file reference",
-          "specifiers": [
-            "@solidjs/web"
-          ],
-          "files": [
-            "dist/cjs/TanStackRouterDevtoolsPanelCore.d.cts",
-            "dist/esm/TanStackRouterDevtoolsPanelCore.d.ts"
-          ],
-          "fileCount": 2
-        }
-      ]
-    },
-    {
-      "package": "@tanstack/router-plugin",
-      "measuredVersion": "1.170.1",
-      "targets": [
-        {
-          "target": "@tanstack/virtual-file-routes",
-          "class": "types",
-          "field": "peer",
-          "candidate": false,
-          "reason": "types class — no runtime edge, only a declaration-file reference",
-          "specifiers": [
-            "@tanstack/virtual-file-routes"
-          ],
-          "files": [
-            "dist/cjs/core/config.d.cts",
-            "dist/cjs/rspack.d.cts",
-            "dist/cjs/vite.d.cts",
-            "dist/cjs/webpack.d.cts",
-            "dist/esm/core/config.d.ts",
-            "dist/esm/rspack.d.ts",
-            "dist/esm/vite.d.ts",
-            "dist/esm/webpack.d.ts"
-          ],
-          "fileCount": 8
-        }
-      ]
-    },
-    {
       "package": "@tanstack/router-utils",
-      "measuredVersion": "1.163.0",
+      "measuredVersion": "1.163.1",
       "targets": [
         {
           "target": "vite",
@@ -26788,7 +26591,7 @@
     },
     {
       "package": "@vercel/go",
-      "measuredVersion": "42.0.0",
+      "measuredVersion": "42.0.1",
       "targets": [
         {
           "target": "execa",
@@ -26886,7 +26689,7 @@
     },
     {
       "package": "@vercel/static-build",
-      "measuredVersion": "41.0.0",
+      "measuredVersion": "41.1.0",
       "targets": [
         {
           "target": "encoding",
@@ -27176,7 +26979,7 @@
     },
     {
       "package": "@voidzero-dev/vite-plus-core",
-      "measuredVersion": "8.4.4001",
+      "measuredVersion": "8.4.5000",
       "targets": [
         {
           "target": "pnpapi",
@@ -27189,68 +26992,6 @@
           ],
           "files": [
             "dist/vite/node/chunks/node.js"
-          ],
-          "fileCount": 1
-        }
-      ]
-    },
-    {
-      "package": "@vue-macros/common",
-      "measuredVersion": "3.1.4",
-      "targets": [
-        {
-          "target": "@babel/types",
-          "class": "types",
-          "field": "peer",
-          "candidate": false,
-          "reason": "types class — no runtime edge, only a declaration-file reference",
-          "specifiers": [
-            "@babel/types"
-          ],
-          "files": [
-            "dist/index.d.ts"
-          ],
-          "fileCount": 1
-        },
-        {
-          "target": "@vitejs/plugin-vue",
-          "class": "types",
-          "field": "peer",
-          "candidate": false,
-          "reason": "types class — no runtime edge, only a declaration-file reference",
-          "specifiers": [
-            "@vitejs/plugin-vue"
-          ],
-          "files": [
-            "dist/index.d.ts"
-          ],
-          "fileCount": 1
-        },
-        {
-          "target": "rollup",
-          "class": "types",
-          "field": "peer",
-          "candidate": false,
-          "reason": "types class — no runtime edge, only a declaration-file reference",
-          "specifiers": [
-            "rollup"
-          ],
-          "files": [
-            "dist/index.d.ts"
-          ],
-          "fileCount": 1
-        },
-        {
-          "target": "vite",
-          "class": "types",
-          "field": "peer",
-          "candidate": false,
-          "reason": "types class — no runtime edge, only a declaration-file reference",
-          "specifiers": [
-            "vite"
-          ],
-          "files": [
-            "dist/index.d.ts"
           ],
           "fileCount": 1
         }
@@ -28989,7 +28730,7 @@
     },
     {
       "package": "appium-adb",
-      "measuredVersion": "18.0.6",
+      "measuredVersion": "18.0.7",
       "targets": [
         {
           "target": "@appium/types",
@@ -29473,7 +29214,7 @@
     },
     {
       "package": "bullmq",
-      "measuredVersion": "6.9.0",
+      "measuredVersion": "6.9.1",
       "targets": [
         {
           "target": "@valkey/valkey-glide",
@@ -30171,7 +29912,7 @@
     },
     {
       "package": "discord.js",
-      "measuredVersion": "14.28.1",
+      "measuredVersion": "14.29.0",
       "targets": [
         {
           "target": "zlib-sync",
@@ -30483,7 +30224,7 @@
     },
     {
       "package": "dsh-mobile-plugin",
-      "measuredVersion": "0.5.209",
+      "measuredVersion": "0.5.216",
       "targets": [
         {
           "target": "@deepseek-ai/dsh-app-boot",
@@ -30796,7 +30537,7 @@
     },
     {
       "package": "eslint-plugin-jsdoc",
-      "measuredVersion": "65.9.2",
+      "measuredVersion": "65.9.3",
       "targets": [
         {
           "target": "@eslint/core",
@@ -33082,7 +32823,7 @@
     },
     {
       "package": "knip",
-      "measuredVersion": "6.57.0",
+      "measuredVersion": "6.58.0",
       "targets": [
         {
           "target": "vue",
@@ -33308,7 +33049,7 @@
     },
     {
       "package": "lovable-tagger",
-      "measuredVersion": "1.3.9",
+      "measuredVersion": "1.3.10",
       "targets": [
         {
           "target": "@tailwindcss/node",
@@ -33969,7 +33710,7 @@
     },
     {
       "package": "next-intl",
-      "measuredVersion": "4.17.4",
+      "measuredVersion": "4.17.5",
       "targets": [
         {
           "target": "webpack",
@@ -34009,7 +33750,7 @@
     },
     {
       "package": "nitro",
-      "measuredVersion": "3.0.261221-rc",
+      "measuredVersion": "3.0.26122300",
       "targets": [
         {
           "target": "db0",
@@ -34274,7 +34015,7 @@
     },
     {
       "package": "nx",
-      "measuredVersion": "24.1.1",
+      "measuredVersion": "24.2.1",
       "targets": [
         {
           "target": "@angular-devkit/build-angular",
@@ -34522,7 +34263,7 @@
     },
     {
       "package": "oxc-resolver",
-      "measuredVersion": "11.25.0",
+      "measuredVersion": "11.25.1",
       "targets": [
         {
           "target": "@oxc-resolver/binding-win32-ia32-msvc",
@@ -35000,7 +34741,7 @@
     },
     {
       "package": "posthog-react-native",
-      "measuredVersion": "5.6.0",
+      "measuredVersion": "5.6.1",
       "targets": [
         {
           "target": "@expo/config",
@@ -35558,7 +35299,7 @@
     },
     {
       "package": "react-native-gesture-handler",
-      "measuredVersion": "3.5.1",
+      "measuredVersion": "3.5.2",
       "targets": [
         {
           "target": "react-native-reanimated",
@@ -35651,7 +35392,7 @@
     },
     {
       "package": "react-native-qrcode-svg",
-      "measuredVersion": "6.3.59",
+      "measuredVersion": "6.3.60",
       "targets": [
         {
           "target": "@expo/metro-config",
@@ -35699,7 +35440,7 @@
     },
     {
       "package": "react-native-reanimated",
-      "measuredVersion": "4.8.1",
+      "measuredVersion": "4.9.0",
       "targets": [
         {
           "target": "react-native-svg",
@@ -35866,7 +35607,7 @@
     },
     {
       "package": "react-native-webview",
-      "measuredVersion": "14.0.1",
+      "measuredVersion": "17.2.0",
       "targets": [
         {
           "target": "@babel/runtime",
@@ -35877,33 +35618,25 @@
           "specifiers": [
             "@babel/runtime/helpers/interopRequireDefault",
             "@babel/runtime/helpers/asyncToGenerator",
-            "@babel/runtime/helpers/defineProperty",
-            "@babel/runtime/helpers/slicedToArray",
             "@babel/runtime/helpers/objectWithoutProperties",
-            "@babel/runtime/helpers/toConsumableArray",
-            "@babel/runtime/helpers/createClass",
-            "@babel/runtime/helpers/classCallCheck",
-            "@babel/runtime/helpers/possibleConstructorReturn",
-            "@babel/runtime/helpers/getPrototypeOf",
-            "@babel/runtime/helpers/inherits"
+            "@babel/runtime/helpers/slicedToArray"
           ],
           "files": [
-            "lib/RNCWebViewNativeComponent.js",
             "lib/WebView.android.js",
             "lib/WebView.ios.js",
             "lib/WebView.js",
             "lib/WebView.macos.js",
             "lib/WebView.windows.js",
             "lib/WebViewShared.js",
-            "lib/WebViewTypes.js"
+            "lib/index.js"
           ],
-          "fileCount": 9
+          "fileCount": 7
         }
       ]
     },
     {
       "package": "react-native-worklets",
-      "measuredVersion": "0.14.3",
+      "measuredVersion": "0.15.0",
       "targets": [
         {
           "target": "@babel/plugin-transform-react-jsx",
@@ -36281,7 +36014,7 @@
     },
     {
       "package": "resend",
-      "measuredVersion": "6.51.0",
+      "measuredVersion": "6.51.2",
       "targets": [
         {
           "target": "react",
@@ -36381,7 +36114,7 @@
     },
     {
       "package": "rrdom",
-      "measuredVersion": "2.4.1",
+      "measuredVersion": "2.4.2",
       "targets": [
         {
           "target": "@rrweb/types",
@@ -36401,7 +36134,7 @@
     },
     {
       "package": "rrweb-snapshot",
-      "measuredVersion": "2.4.1",
+      "measuredVersion": "2.4.2",
       "targets": [
         {
           "target": "@rrweb/types",
@@ -37110,7 +36843,7 @@
     },
     {
       "package": "systeminformation",
-      "measuredVersion": "6.2.1",
+      "measuredVersion": "6.3.1",
       "targets": [
         {
           "target": "macos-smc",
@@ -37899,7 +37632,7 @@
     },
     {
       "package": "vite",
-      "measuredVersion": "8.4.5",
+      "measuredVersion": "8.4.6",
       "targets": [
         {
           "target": "pnpapi",
@@ -38129,7 +37862,7 @@
     },
     {
       "package": "vite-plus",
-      "measuredVersion": "1.11.1",
+      "measuredVersion": "1.12.0",
       "targets": [
         {
           "target": "@voidzero-dev/vite-plus-freebsd-x64",
@@ -38691,6 +38424,14 @@
       "reason": "probe 23.2.0: importing the package under Yarn PnP with pnpFallbackMode none throws \"tried to access @eslint/js\""
     },
     {
+      "package": "@nx/eslint-plugin",
+      "target": "eslint-plugin-import",
+      "ranges": [
+        ">19.7.5 <24.2.0"
+      ],
+      "reason": "probe 23.2.0: importing the package under Yarn PnP with pnpFallbackMode none throws \"tried to access eslint-plugin-import\""
+    },
+    {
       "package": "@whiskeysockets/baileys",
       "target": "long",
       "ranges": [
@@ -38939,23 +38680,15 @@
     },
     {
       "package": "@nx/devkit",
-      "measuredVersion": "24.1.1",
+      "measuredVersion": "24.2.1",
       "target": "@angular-devkit/architect",
       "specifiers": [
         "@angular-devkit/architect"
       ]
     },
     {
-      "package": "@nx/eslint-plugin",
-      "measuredVersion": "24.1.1",
-      "target": "eslint-plugin-react-hooks",
-      "specifiers": [
-        "eslint-plugin-react-hooks"
-      ]
-    },
-    {
       "package": "@nx/webpack",
-      "measuredVersion": "24.1.1",
+      "measuredVersion": "24.2.1",
       "target": "swc-loader",
       "specifiers": [
         "swc-loader"
@@ -39060,7 +38793,7 @@
     },
     {
       "package": "@swagger-api/apidom-reference",
-      "measuredVersion": "1.15.0",
+      "measuredVersion": "1.16.0",
       "target": "@swagger-api/apidom-ns-asyncapi-3",
       "specifiers": [
         "@swagger-api/apidom-ns-asyncapi-3"
@@ -39168,7 +38901,7 @@
     },
     {
       "package": "dsh-mobile-plugin",
-      "measuredVersion": "0.5.209",
+      "measuredVersion": "0.5.216",
       "target": "@deepseek-ai/dsh-app-boot",
       "specifiers": [
         "@deepseek-ai/dsh-app-boot"
@@ -39176,7 +38909,7 @@
     },
     {
       "package": "dsh-mobile-plugin",
-      "measuredVersion": "0.5.209",
+      "measuredVersion": "0.5.216",
       "target": "@deepseek-ai/dsh-cmdline",
       "specifiers": [
         "@deepseek-ai/dsh-cmdline"
@@ -39448,7 +39181,7 @@
     },
     {
       "package": "react-native-gesture-handler",
-      "measuredVersion": "3.5.1",
+      "measuredVersion": "3.5.2",
       "target": "react-native-reanimated",
       "specifiers": [
         "react-native-reanimated",
@@ -39458,7 +39191,7 @@
     },
     {
       "package": "react-native-gesture-handler",
-      "measuredVersion": "3.5.1",
+      "measuredVersion": "3.5.2",
       "target": "react-native-worklets",
       "specifiers": [
         "react-native-worklets"
@@ -39466,7 +39199,7 @@
     },
     {
       "package": "react-native-reanimated",
-      "measuredVersion": "4.8.1",
+      "measuredVersion": "4.9.0",
       "target": "react-native-web",
       "specifiers": [
         "react-native-web"
@@ -39784,6 +39517,7 @@
       "nx -> @nx/nx-android-arm64",
       "nx -> @nx/nx-darwin-universal",
       "nx -> @nx/nx-freebsd-arm64",
+      "nx -> @nx/nx-freebsd-ppc64",
       "nx -> @nx/nx-linux-arm-musleabihf",
       "nx -> @nx/nx-linux-loong64-gnu",
       "nx -> @nx/nx-linux-loong64-musl",

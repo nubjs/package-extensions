@@ -123,7 +123,8 @@
   "verdaccio-htpasswd",
   "vm2",
   "vuetify",
-  "yeoman-environment"
+  "yeoman-environment",
+  "@whiskeysockets/baileys"
  ],
  "packages": [
   "semver",

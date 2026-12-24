@@ -2660,7 +2660,6 @@
           "browserslist": "*",
           "cypress": "*",
           "karma": "*",
-          "typescript": "*",
           "webpack": "*"
         },
         "peerDependenciesMeta": {
@@ -2680,9 +2679,6 @@
             "optional": true
           },
           "karma": {
-            "optional": true
-          },
-          "typescript": {
             "optional": true
           },
           "webpack": {
@@ -2724,35 +2720,6 @@
           "typescript": {
             "optional": true
           }
-        }
-      },
-      "@nx/eslint-plugin@*": {
-        "peerDependencies": {
-          "angular-eslint": "*",
-          "eslint-plugin-import-x": "*",
-          "eslint-plugin-jsx-a11y": "*",
-          "eslint-plugin-react": "*",
-          "eslint-plugin-react-hooks": "*"
-        },
-        "peerDependenciesMeta": {
-          "angular-eslint": {
-            "optional": true
-          },
-          "eslint-plugin-import-x": {
-            "optional": true
-          },
-          "eslint-plugin-jsx-a11y": {
-            "optional": true
-          },
-          "eslint-plugin-react": {
-            "optional": true
-          },
-          "eslint-plugin-react-hooks": {
-            "optional": true
-          }
-        },
-        "dependencies": {
-          "eslint-plugin-import": "*"
         }
       },
       "@nx/jest@*": {
@@ -2942,6 +2909,16 @@
           }
         }
       },
+      "@nx/storybook@*": {
+        "peerDependencies": {
+          "@nx/vitest": "*"
+        },
+        "peerDependenciesMeta": {
+          "@nx/vitest": {
+            "optional": true
+          }
+        }
+      },
       "@nx/vite@*": {
         "peerDependencies": {
           "@nx/eslint": "*"
@@ -2964,14 +2941,10 @@
       },
       "@nx/webpack@*": {
         "peerDependencies": {
-          "swc-loader": "*",
-          "typescript": "*"
+          "swc-loader": "*"
         },
         "peerDependenciesMeta": {
           "swc-loader": {
-            "optional": true
-          },
-          "typescript": {
             "optional": true
           }
         }
@@ -4670,26 +4643,6 @@
           }
         }
       },
-      "@tanstack/router-devtools-core@*": {
-        "peerDependencies": {
-          "@solidjs/web": "*"
-        },
-        "peerDependenciesMeta": {
-          "@solidjs/web": {
-            "optional": true
-          }
-        }
-      },
-      "@tanstack/router-plugin@*": {
-        "peerDependencies": {
-          "@tanstack/virtual-file-routes": "*"
-        },
-        "peerDependenciesMeta": {
-          "@tanstack/virtual-file-routes": {
-            "optional": true
-          }
-        }
-      },
       "@tanstack/router-utils@*": {
         "peerDependencies": {
           "vite": "*"
@@ -5042,28 +4995,6 @@
         },
         "peerDependenciesMeta": {
           "pnpapi": {
-            "optional": true
-          }
-        }
-      },
-      "@vue-macros/common@*": {
-        "peerDependencies": {
-          "@babel/types": "*",
-          "@vitejs/plugin-vue": "*",
-          "rollup": "*",
-          "vite": "*"
-        },
-        "peerDependenciesMeta": {
-          "@babel/types": {
-            "optional": true
-          },
-          "@vitejs/plugin-vue": {
-            "optional": true
-          },
-          "rollup": {
-            "optional": true
-          },
-          "vite": {
             "optional": true
           }
         }
@@ -9678,6 +9609,11 @@
       "@nx/eslint-plugin@>19.7.5 <24.1.0": {
         "dependencies": {
           "@eslint/js": "*"
+        }
+      },
+      "@nx/eslint-plugin@>19.7.5 <24.2.0": {
+        "dependencies": {
+          "eslint-plugin-import": "*"
         }
       },
       "@whiskeysockets/baileys@>6.7.18 <6.17.16": {

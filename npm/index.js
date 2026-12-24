@@ -1,5 +1,5 @@
-// @nubjs/extensions 1.0.72 — generated 2026-12-23, do not edit.
-// 901 packages, 1306 undeclared dependencies found by scanning
+// @nubjs/extensions 1.0.72 — generated 2026-12-24, do not edit.
+// 899 packages, 1293 undeclared dependencies found by scanning
 // the 10000 most-downloaded npm packages, plus every rule from
 // @yarnpkg/extensions@2.0.7.
 // https://github.com/nubjs/package-extensions
@@ -3330,7 +3330,6 @@ exports.packageExtensions = [
     "browserslist": "*",
     "cypress": "*",
     "karma": "*",
-    "typescript": "*",
     "webpack": "*"
    },
    "peerDependenciesMeta": {
@@ -3350,9 +3349,6 @@ exports.packageExtensions = [
      "optional": true
     },
     "karma": {
-     "optional": true
-    },
-    "typescript": {
      "optional": true
     },
     "webpack": {
@@ -3400,38 +3396,6 @@ exports.packageExtensions = [
     "typescript": {
      "optional": true
     }
-   }
-  }
- ],
- [
-  "@nx/eslint-plugin@*",
-  {
-   "peerDependencies": {
-    "angular-eslint": "*",
-    "eslint-plugin-import-x": "*",
-    "eslint-plugin-jsx-a11y": "*",
-    "eslint-plugin-react": "*",
-    "eslint-plugin-react-hooks": "*"
-   },
-   "peerDependenciesMeta": {
-    "angular-eslint": {
-     "optional": true
-    },
-    "eslint-plugin-import-x": {
-     "optional": true
-    },
-    "eslint-plugin-jsx-a11y": {
-     "optional": true
-    },
-    "eslint-plugin-react": {
-     "optional": true
-    },
-    "eslint-plugin-react-hooks": {
-     "optional": true
-    }
-   },
-   "dependencies": {
-    "eslint-plugin-import": "*"
    }
   }
  ],
@@ -3647,6 +3611,19 @@ exports.packageExtensions = [
   }
  ],
  [
+  "@nx/storybook@*",
+  {
+   "peerDependencies": {
+    "@nx/vitest": "*"
+   },
+   "peerDependenciesMeta": {
+    "@nx/vitest": {
+     "optional": true
+    }
+   }
+  }
+ ],
+ [
   "@nx/vite@*",
   {
    "peerDependencies": {
@@ -3676,14 +3653,10 @@ exports.packageExtensions = [
   "@nx/webpack@*",
   {
    "peerDependencies": {
-    "swc-loader": "*",
-    "typescript": "*"
+    "swc-loader": "*"
    },
    "peerDependenciesMeta": {
     "swc-loader": {
-     "optional": true
-    },
-    "typescript": {
      "optional": true
     }
    }
@@ -5771,32 +5744,6 @@ exports.packageExtensions = [
   }
  ],
  [
-  "@tanstack/router-devtools-core@*",
-  {
-   "peerDependencies": {
-    "@solidjs/web": "*"
-   },
-   "peerDependenciesMeta": {
-    "@solidjs/web": {
-     "optional": true
-    }
-   }
-  }
- ],
- [
-  "@tanstack/router-plugin@*",
-  {
-   "peerDependencies": {
-    "@tanstack/virtual-file-routes": "*"
-   },
-   "peerDependenciesMeta": {
-    "@tanstack/virtual-file-routes": {
-     "optional": true
-    }
-   }
-  }
- ],
- [
   "@tanstack/router-utils@*",
   {
    "peerDependencies": {
@@ -6237,31 +6184,6 @@ exports.packageExtensions = [
    },
    "peerDependenciesMeta": {
     "pnpapi": {
-     "optional": true
-    }
-   }
-  }
- ],
- [
-  "@vue-macros/common@*",
-  {
-   "peerDependencies": {
-    "@babel/types": "*",
-    "@vitejs/plugin-vue": "*",
-    "rollup": "*",
-    "vite": "*"
-   },
-   "peerDependenciesMeta": {
-    "@babel/types": {
-     "optional": true
-    },
-    "@vitejs/plugin-vue": {
-     "optional": true
-    },
-    "rollup": {
-     "optional": true
-    },
-    "vite": {
      "optional": true
     }
    }
@@ -11971,6 +11893,14 @@ exports.packageExtensions = [
   {
    "dependencies": {
     "@eslint/js": "*"
+   }
+  }
+ ],
+ [
+  "@nx/eslint-plugin@>19.7.5 <24.2.0",
+  {
+   "dependencies": {
+    "eslint-plugin-import": "*"
    }
   }
  ],
