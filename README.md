@@ -23,7 +23,7 @@ packageExtensions:
         optional: true
 ```
 
-**901 package names.** The scan covers 9,976 of the top 10,000, plus every package that already has an entry, and finds 762 with an undeclared dependency across 1,306 edges. The Yarn seed contributes 142 package names, including 134 not found by the scan. Another 5 only have a rule for their older versions.
+**899 package names.** The scan covers 9,976 of the top 10,000, plus every package that already has an entry, and finds 759 with an undeclared dependency across 1,293 edges. The Yarn seed contributes 142 package names, including 134 not found by the scan. Another 6 only have a rule for their older versions.
 
 ## Installing
 
@@ -104,12 +104,12 @@ Each finding is classed by where the import sits. The class decides which manife
 
 | Class | Count | Shape | Field |
 | --- | --- | --- | --- |
-| `types` | 616 | Only a `.d.ts` references it. No runtime edge at all. | optional peer |
-| `guarded` | 339 | Every occurrence sits inside a try/catch or a conditional branch. | optional peer |
-| `runtime` | 204 | The main entry graph imports it, unguarded. | optional peer, or `dependencies` once reviewed |
-| `adapter` | 147 | A non-`.` exports subpath imports a backend the consumer chose. | optional peer |
+| `types` | 609 | Only a `.d.ts` references it. No runtime edge at all. | optional peer |
+| `guarded` | 335 | Every occurrence sits inside a try/catch or a conditional branch. | optional peer |
+| `runtime` | 203 | The main entry graph imports it, unguarded. | optional peer, or `dependencies` once reviewed |
+| `adapter` | 146 | A non-`.` exports subpath imports a backend the consumer chose. | optional peer |
 
-Two of these are easy to misread. A `types` finding breaks a type-check and nothing else, so it is never treated as a missing runtime dependency — it is also the largest class, and folding it into `runtime` would have put 616 declaration-file imports into the review queue. A `guarded` import misleads in the other direction: the package survives absence by design, but under a strict layout the guard swallows a resolution error that fires even when the consumer *has* the package, so the feature silently stays off.
+Two of these are easy to misread. A `types` finding breaks a type-check and nothing else, so it is never treated as a missing runtime dependency — it is also the largest class, and folding it into `runtime` would have put 609 declaration-file imports into the review queue. A `guarded` import misleads in the other direction: the package survives absence by design, but under a strict layout the guard swallows a resolution error that fires even when the consumer *has* the package, so the feature silently stays off.
 
 ## Why the field differs, measured
 
@@ -146,7 +146,7 @@ Which of the two a finding needs is not decidable from the finding. Generating `
 
 The last one is the sharpest. RequireJS's published bundle calls `define('lang', …)` and requires the id back, so the specifier is indistinguishable from a package reference — and an unrelated package named `lang` really is published, so even a registry check passes it. Installing it would put a stranger's code into every consumer's tree.
 
-So every finding ships as an optional peer, which is inert when the consumer lacks the target but never wrong. A `dependencies` entry comes only from [`harness/overrides.json`](harness/overrides.json), where each one records the evidence behind it. The 91 findings the policy would otherwise promote are listed under `candidates`, which is the review queue. Read one with the source in front of you:
+So every finding ships as an optional peer, which is inert when the consumer lacks the target but never wrong. A `dependencies` entry comes only from [`harness/overrides.json`](harness/overrides.json), where each one records the evidence behind it. The 90 findings the policy would otherwise promote are listed under `candidates`, which is the review queue. Read one with the source in front of you:
 
 ```sh
 node harness/inspect.mjs @firebase/database @firebase/app
@@ -216,7 +216,7 @@ A miss is a statement about the detector, not about the dataset. Every Yarn rule
 The causes are known static-analysis limits rather than noise:
 
 - **Dynamic specifiers.** `eslint-module-utils` loads its resolvers as `` tryRequire(`eslint-import-resolver-${name}`) ``, and `postcss-syntax` loads syntaxes the same way. Only a string literal is recorded, so an interpolated name is invisible. This one stays unsolved on purpose: the static prefix is all that survives, and enumerating the registry for packages matching `postcss-` would admit thousands of unrelated names. Over-inclusion breaks installs, so curation is the only sound answer — which is what Yarn did, and what this dataset inherits by carrying those entries.
-- **Legacy deep-path entry points — fixed, and then withheld.** `redux-persist` has no `exports` map, and `lib/index.js` never references `lib/integration/react.js`, so the walk from `main` never reached the `require("react")` that consumers hit by importing `redux-persist/integration/react`. The detector now seeds every published file when a package ships no `exports` map, which found that case and many others. Those 271 are recorded under `withheldDeepPath` and **not emitted**, because the same seeding parses published source: a package built with a tsconfig `baseUrl` imports its own modules by bare-looking specifiers, so `pusher-js` appears to need `core` and `isomorphic`, which are directories inside it. Telling those apart needs the offender's own file list, which belongs in the detector rather than here.
+- **Legacy deep-path entry points — fixed, and then withheld.** `redux-persist` has no `exports` map, and `lib/index.js` never references `lib/integration/react.js`, so the walk from `main` never reached the `require("react")` that consumers hit by importing `redux-persist/integration/react`. The detector now seeds every published file when a package ships no `exports` map, which found that case and many others. Those 272 are recorded under `withheldDeepPath` and **not emitted**, because the same seeding parses published source: a package built with a tsconfig `baseUrl` imports its own modules by bare-looking specifiers, so `pusher-js` appears to need `core` and `isomorphic`, which are directories inside it. Telling those apart needs the offender's own file list, which belongs in the detector rather than here.
 - **Type-only erasure.** Imports that erase before runtime are dropped by design, which is right for a runtime question and wrong for a type-check.
 
 Regenerate the comparison with `node harness/compare-yarn.mjs --scan records/<run>/scan.json`.
@@ -279,7 +279,7 @@ A generated dataset is worth trusting or it is not, and `verify.mjs` is where th
 - **An AMD module id is indistinguishable from a package.** A bundle that calls `define('name', …)` and requires the id back produces a finding for a package it never meant. Those stay optional peers, where they are inert.
 - **Default settings hide most of this.** Yarn's `enableTopLevelFallback` lets the root project's own dependencies satisfy any package's phantom import, and pnpm hoists into `node_modules/.pnpm/node_modules` unless told not to. The entries here matter under `pnpFallbackMode: none`, under pnpm with `hoist: false`, in a pnpm workspace member, and under any resolver that canonicalizes paths into a shared store.
 - **The corpus stops at 10,000 packages.** A dependency of a scanned package is not itself scanned unless it also ranks, so a phantom one level down is missed. The install probe sees some of these anyway, because importing a package loads its whole graph: `@swaggerexpert/json-pointer` requires `@swagger-api/apidom-core` while declaring only `apg-lite`, and it surfaced solely because a scanned package pulls it in. Those are recorded under `byOtherIssuers` in [`docs/probe-results.json`](docs/probe-results.json) and do not become entries, since nothing has run them through the classifier.
-- **A whole tier is withheld.** Node's legacy resolution lets a consumer import any published file by path, and seeding those files finds real entry points — `redux-persist/lib/integration/react` is why the pass exists. It also finds template payloads a generator copies out, browser bundles served over HTTP, and specifiers only a bundler resolves. Those 271 edges are recorded under `withheldDeepPath` and emitted nowhere; [`docs/deep-path-tier.md`](docs/deep-path-tier.md) walks the seven classes and shows why a filename rule does not separate them.
+- **A whole tier is withheld.** Node's legacy resolution lets a consumer import any published file by path, and seeding those files finds real entry points — `redux-persist/lib/integration/react` is why the pass exists. It also finds template payloads a generator copies out, browser bundles served over HTTP, and specifiers only a bundler resolves. Those 272 edges are recorded under `withheldDeepPath` and emitted nowhere; [`docs/deep-path-tier.md`](docs/deep-path-tier.md) walks the seven classes and shows why a filename rule does not separate them.
 - **Nothing here is a bug report.** An undeclared dependency that resolves under a flat layout is not a defect in the package, and most of these entries describe code that works correctly everywhere its author tested it. Where an entry belongs upstream, the fix is a pull request to that package.
 
 ## Related
