@@ -23,7 +23,7 @@ packageExtensions:
         optional: true
 ```
 
-**899 package names.** The scan covers 9,976 of the top 10,000, plus every package that already has an entry, and finds 759 with an undeclared dependency across 1,293 edges. The Yarn seed contributes 142 package names, including 134 not found by the scan. Another 6 only have a rule for their older versions.
+**900 package names.** The scan covers 9,976 of the top 10,000, plus every package that already has an entry, and finds 760 with an undeclared dependency across 1,294 edges. The Yarn seed contributes 142 package names, including 134 not found by the scan. Another 6 only have a rule for their older versions.
 
 ## Installing
 
@@ -107,7 +107,7 @@ Each finding is classed by where the import sits. The class decides which manife
 | `types` | 609 | Only a `.d.ts` references it. No runtime edge at all. | optional peer |
 | `guarded` | 335 | Every occurrence sits inside a try/catch or a conditional branch. | optional peer |
 | `runtime` | 203 | The main entry graph imports it, unguarded. | optional peer, or `dependencies` once reviewed |
-| `adapter` | 146 | A non-`.` exports subpath imports a backend the consumer chose. | optional peer |
+| `adapter` | 147 | A non-`.` exports subpath imports a backend the consumer chose. | optional peer |
 
 Two of these are easy to misread. A `types` finding breaks a type-check and nothing else, so it is never treated as a missing runtime dependency — it is also the largest class, and folding it into `runtime` would have put 609 declaration-file imports into the review queue. A `guarded` import misleads in the other direction: the package survives absence by design, but under a strict layout the guard swallows a resolution error that fires even when the consumer *has* the package, so the feature silently stays off.
 
