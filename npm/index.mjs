@@ -1,5 +1,5 @@
-// @nubjs/extensions 1.0.73 — generated 2026-12-24, do not edit.
-// 899 packages, 1293 undeclared dependencies found by scanning
+// @nubjs/extensions 1.0.73 — generated 2026-12-25, do not edit.
+// 900 packages, 1294 undeclared dependencies found by scanning
 // the 10000 most-downloaded npm packages, plus every rule from
 // @yarnpkg/extensions@2.0.7.
 // https://github.com/nubjs/package-extensions
@@ -10164,6 +10164,19 @@ export const packageExtensions = [
    },
    "peerDependenciesMeta": {
     "geojson": {
+     "optional": true
+    }
+   }
+  }
+ ],
+ [
+  "react-map-gl@*",
+  {
+   "peerDependencies": {
+    "@vis.gl/react-fiber": "*"
+   },
+   "peerDependenciesMeta": {
+    "@vis.gl/react-fiber": {
      "optional": true
     }
    }

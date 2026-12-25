@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24",
+  "generated": "2026-12-25",
   "corpus": {
     "ranking": "npm-high-impact topDownload",
     "size": 10000,
@@ -9,8 +9,8 @@
   },
   "sources": {
     "scan": {
-      "entries": 1293,
-      "packages": 759
+      "entries": 1294,
+      "packages": 760
     },
     "yarn": {
       "package": "@yarnpkg/extensions",
@@ -33,19 +33,19 @@
     }
   },
   "totals": {
-    "packages": 899,
-    "selectors": 923,
-    "entries": 1293,
+    "packages": 900,
+    "selectors": 924,
+    "entries": 1294,
     "byClass": {
       "runtime": 203,
-      "adapter": 146,
+      "adapter": 147,
       "types": 609,
       "deep-path": 0,
       "guarded": 335
     },
     "byField": {
       "dependency": 28,
-      "peer": 1265
+      "peer": 1266
     },
     "candidatesForReview": 90,
     "droppedUnpublishedTargets": 340,
@@ -3243,7 +3243,7 @@
         "vega"
       ],
       "files": [
-        "vega-to-dataflow.js"
+        "generate-test-fixtures.js"
       ]
     },
     {
@@ -11671,6 +11671,16 @@
         }
       }
     },
+    "react-map-gl@*": {
+      "peerDependencies": {
+        "@vis.gl/react-fiber": "*"
+      },
+      "peerDependenciesMeta": {
+        "@vis.gl/react-fiber": {
+          "optional": true
+        }
+      }
+    },
     "react-native@*": {
       "peerDependencies": {
         "@react-native-community/cli": "*"
@@ -16392,7 +16402,7 @@
     },
     {
       "package": "@effect/tsgo",
-      "measuredVersion": "0.79.0",
+      "measuredVersion": "0.80.0",
       "targets": [
         {
           "target": "oxlint",
@@ -17070,7 +17080,7 @@
     },
     {
       "package": "@fastify/compress",
-      "measuredVersion": "9.4.2",
+      "measuredVersion": "9.4.3",
       "targets": [
         {
           "target": "fastify",
@@ -17874,7 +17884,7 @@
     },
     {
       "package": "@globalart/ddd",
-      "measuredVersion": "4.3.0",
+      "measuredVersion": "4.4.0",
       "targets": [
         {
           "target": "date-fns",
@@ -17919,7 +17929,7 @@
     },
     {
       "package": "@globalart/nestjs-logger",
-      "measuredVersion": "4.3.0",
+      "measuredVersion": "4.4.0",
       "targets": [
         {
           "target": "@opentelemetry/api",
@@ -18135,7 +18145,7 @@
     },
     {
       "package": "@graphql-tools/executor-common",
-      "measuredVersion": "2.1.1",
+      "measuredVersion": "2.1.2",
       "targets": [
         {
           "target": "tslib",
@@ -23384,7 +23394,7 @@
     },
     {
       "package": "@redocly/respect-core",
-      "measuredVersion": "2.98.0",
+      "measuredVersion": "2.99.0",
       "targets": [
         {
           "target": "json-schema-to-ts",
@@ -30231,7 +30241,7 @@
     },
     {
       "package": "dsh-mobile-plugin",
-      "measuredVersion": "0.5.216",
+      "measuredVersion": "0.5.222",
       "targets": [
         {
           "target": "@deepseek-ai/dsh-app-boot",
@@ -30544,7 +30554,7 @@
     },
     {
       "package": "eslint-plugin-jsdoc",
-      "measuredVersion": "65.9.3",
+      "measuredVersion": "65.10.0",
       "targets": [
         {
           "target": "@eslint/core",
@@ -31662,7 +31672,7 @@
     },
     {
       "package": "formatly",
-      "measuredVersion": "0.14.0",
+      "measuredVersion": "0.16.1",
       "targets": [
         {
           "target": "@biomejs/js-api",
@@ -31688,7 +31698,7 @@
             "prettier"
           ],
           "files": [
-            "dist/formatters/formatTextPrettier.js"
+            "dist/formatters/requirePrettier.js"
           ],
           "fileCount": 1
         }
@@ -34748,7 +34758,7 @@
     },
     {
       "package": "posthog-react-native",
-      "measuredVersion": "5.6.1",
+      "measuredVersion": "5.6.2",
       "targets": [
         {
           "target": "@expo/config",
@@ -35260,6 +35270,27 @@
       ]
     },
     {
+      "package": "react-map-gl",
+      "measuredVersion": "8.2.0",
+      "targets": [
+        {
+          "target": "@vis.gl/react-fiber",
+          "class": "adapter",
+          "field": "peer",
+          "candidate": false,
+          "reason": "adapter class — the consumer picked and installed the backend",
+          "specifiers": [
+            "@vis.gl/react-fiber/context"
+          ],
+          "files": [
+            "dist/mapbox.cjs",
+            "dist/maplibre.cjs"
+          ],
+          "fileCount": 2
+        }
+      ]
+    },
+    {
       "package": "react-native",
       "measuredVersion": "0.89.1",
       "targets": [
@@ -35746,7 +35777,7 @@
     },
     {
       "package": "recast",
-      "measuredVersion": "0.24.5",
+      "measuredVersion": "0.24.7",
       "targets": [
         {
           "target": "babylon",
@@ -36830,7 +36861,7 @@
     },
     {
       "package": "synckit",
-      "measuredVersion": "0.12.3",
+      "measuredVersion": "0.12.4",
       "targets": [
         {
           "target": "pnpapi",
@@ -36850,7 +36881,7 @@
     },
     {
       "package": "systeminformation",
-      "measuredVersion": "6.3.1",
+      "measuredVersion": "6.3.2",
       "targets": [
         {
           "target": "macos-smc",
@@ -38032,7 +38063,7 @@
     },
     {
       "package": "vue-router",
-      "measuredVersion": "5.7.6",
+      "measuredVersion": "5.7.7",
       "targets": [
         {
           "target": "@babel/types",
@@ -38252,7 +38283,7 @@
     },
     {
       "package": "workerd",
-      "measuredVersion": "1.20261217.1",
+      "measuredVersion": "1.20261223.1",
       "targets": [
         {
           "target": "pnpapi",
@@ -38908,7 +38939,7 @@
     },
     {
       "package": "dsh-mobile-plugin",
-      "measuredVersion": "0.5.216",
+      "measuredVersion": "0.5.222",
       "target": "@deepseek-ai/dsh-app-boot",
       "specifiers": [
         "@deepseek-ai/dsh-app-boot"
@@ -38916,7 +38947,7 @@
     },
     {
       "package": "dsh-mobile-plugin",
-      "measuredVersion": "0.5.216",
+      "measuredVersion": "0.5.222",
       "target": "@deepseek-ai/dsh-cmdline",
       "specifiers": [
         "@deepseek-ai/dsh-cmdline"
@@ -39058,7 +39089,7 @@
     },
     {
       "package": "formatly",
-      "measuredVersion": "0.14.0",
+      "measuredVersion": "0.16.1",
       "target": "@biomejs/js-api",
       "specifiers": [
         "@biomejs/js-api/nodejs"

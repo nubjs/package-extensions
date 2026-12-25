@@ -667,6 +667,7 @@
   "@vercel/turbopack-ecmascript-runtime": false,
   "@verdaccio/types": true,
   "@vinejs/vine": true,
+  "@vis.gl/react-fiber": true,
   "@vitejs/devtools-kit": true,
   "@vitejs/plugin-vue": true,
   "@vitejs/plugin-vue-jsx": true,

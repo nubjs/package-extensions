@@ -766,7 +766,7 @@
           "vue"
         ],
         "metaOnly": false,
-        "version": "5.7.6",
+        "version": "5.7.7",
         "why": "the package now declares every target"
       },
       {

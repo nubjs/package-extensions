@@ -8249,6 +8249,16 @@
           }
         }
       },
+      "react-map-gl@*": {
+        "peerDependencies": {
+          "@vis.gl/react-fiber": "*"
+        },
+        "peerDependenciesMeta": {
+          "@vis.gl/react-fiber": {
+            "optional": true
+          }
+        }
+      },
       "react-native@*": {
         "peerDependencies": {
           "@react-native-community/cli": "*"

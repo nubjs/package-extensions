@@ -1,5 +1,5 @@
-# Generated 2026-12-24 from the 10000 most-downloaded npm packages.
-# 899 packages, 1293 undeclared dependencies.
+# Generated 2026-12-25 from the 10000 most-downloaded npm packages.
+# 900 packages, 1294 undeclared dependencies.
 # Source, method and per-entry evidence: https://github.com/nubjs/package-extensions
 # Do not hand-edit — this block is regenerated.
 
@@ -5245,6 +5245,12 @@ packageExtensions:
       geojson: "*"
     peerDependenciesMeta:
       geojson:
+        optional: true
+  react-map-gl@*:
+    peerDependencies:
+      "@vis.gl/react-fiber": "*"
+    peerDependenciesMeta:
+      "@vis.gl/react-fiber":
         optional: true
   react-native@*:
     peerDependencies:
