@@ -726,16 +726,6 @@
           }
         }
       },
-      "@deck.gl/core@*": {
-        "peerDependencies": {
-          "@loaders.gl/loader-utils": "*"
-        },
-        "peerDependenciesMeta": {
-          "@loaders.gl/loader-utils": {
-            "optional": true
-          }
-        }
-      },
       "@develar/schema-utils@*": {
         "peerDependencies": {
           "json-schema": "*"
@@ -7214,13 +7204,9 @@
       },
       "json-schema-to-typescript@*": {
         "peerDependencies": {
-          "cli-color": "*",
           "json-schema": "*"
         },
         "peerDependenciesMeta": {
-          "cli-color": {
-            "optional": true
-          },
           "json-schema": {
             "optional": true
           }
@@ -8519,16 +8505,6 @@
           }
         }
       },
-      "reka-ui@*": {
-        "peerDependencies": {
-          "@nuxt/kit": "*"
-        },
-        "peerDependenciesMeta": {
-          "@nuxt/kit": {
-            "optional": true
-          }
-        }
-      },
       "remark-mdx@*": {
         "peerDependencies": {
           "unified": "*"
@@ -8921,16 +8897,6 @@
         },
         "peerDependenciesMeta": {
           "lapack": {
-            "optional": true
-          }
-        }
-      },
-      "synckit@*": {
-        "peerDependencies": {
-          "pnpapi": "*"
-        },
-        "peerDependenciesMeta": {
-          "pnpapi": {
             "optional": true
           }
         }

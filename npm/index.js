@@ -1,5 +1,5 @@
-// @nubjs/extensions 1.0.73 — generated 2026-12-25, do not edit.
-// 900 packages, 1294 undeclared dependencies found by scanning
+// @nubjs/extensions 1.0.74 — generated 2026-12-26, do not edit.
+// 897 packages, 1290 undeclared dependencies found by scanning
 // the 10000 most-downloaded npm packages, plus every rule from
 // @yarnpkg/extensions@2.0.7.
 // https://github.com/nubjs/package-extensions
@@ -924,19 +924,6 @@ exports.packageExtensions = [
      "optional": true
     },
     "protobufjs": {
-     "optional": true
-    }
-   }
-  }
- ],
- [
-  "@deck.gl/core@*",
-  {
-   "peerDependencies": {
-    "@loaders.gl/loader-utils": "*"
-   },
-   "peerDependenciesMeta": {
-    "@loaders.gl/loader-utils": {
      "optional": true
     }
    }
@@ -8895,13 +8882,9 @@ exports.packageExtensions = [
   "json-schema-to-typescript@*",
   {
    "peerDependencies": {
-    "cli-color": "*",
     "json-schema": "*"
    },
    "peerDependenciesMeta": {
-    "cli-color": {
-     "optional": true
-    },
     "json-schema": {
      "optional": true
     }
@@ -10511,19 +10494,6 @@ exports.packageExtensions = [
   }
  ],
  [
-  "reka-ui@*",
-  {
-   "peerDependencies": {
-    "@nuxt/kit": "*"
-   },
-   "peerDependenciesMeta": {
-    "@nuxt/kit": {
-     "optional": true
-    }
-   }
-  }
- ],
- [
   "remark-mdx@*",
   {
    "peerDependencies": {
@@ -11022,19 +10992,6 @@ exports.packageExtensions = [
    },
    "peerDependenciesMeta": {
     "lapack": {
-     "optional": true
-    }
-   }
-  }
- ],
- [
-  "synckit@*",
-  {
-   "peerDependencies": {
-    "pnpapi": "*"
-   },
-   "peerDependenciesMeta": {
-    "pnpapi": {
      "optional": true
     }
    }

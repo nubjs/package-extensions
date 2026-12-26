@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "corpus": {
     "ranking": "npm-high-impact topDownload",
     "size": 10000,
@@ -9,8 +9,8 @@
   },
   "sources": {
     "scan": {
-      "entries": 1294,
-      "packages": 760
+      "entries": 1290,
+      "packages": 757
     },
     "yarn": {
       "package": "@yarnpkg/extensions",
@@ -33,25 +33,25 @@
     }
   },
   "totals": {
-    "packages": 900,
-    "selectors": 924,
-    "entries": 1294,
+    "packages": 897,
+    "selectors": 921,
+    "entries": 1290,
     "byClass": {
       "runtime": 203,
-      "adapter": 147,
-      "types": 609,
+      "adapter": 146,
+      "types": 608,
       "deep-path": 0,
-      "guarded": 335
+      "guarded": 333
     },
     "byField": {
       "dependency": 28,
-      "peer": 1266
+      "peer": 1262
     },
     "candidatesForReview": 90,
     "droppedUnpublishedTargets": 340,
     "droppedBundlerLiterals": 0,
     "droppedUnresolvedTargets": 2,
-    "withheldDeepPath": 272
+    "withheldDeepPath": 271
   },
   "withheldDeepPath": [
     {
@@ -3237,16 +3237,6 @@
       ]
     },
     {
-      "package": "vega-typings",
-      "target": "vega",
-      "specifiers": [
-        "vega"
-      ],
-      "files": [
-        "generate-test-fixtures.js"
-      ]
-    },
-    {
       "package": "yaml-ast-parser",
       "target": "esprima",
       "specifiers": [
@@ -4144,16 +4134,6 @@
           "optional": true
         },
         "protobufjs": {
-          "optional": true
-        }
-      }
-    },
-    "@deck.gl/core@*": {
-      "peerDependencies": {
-        "@loaders.gl/loader-utils": "*"
-      },
-      "peerDependenciesMeta": {
-        "@loaders.gl/loader-utils": {
           "optional": true
         }
       }
@@ -10636,13 +10616,9 @@
     },
     "json-schema-to-typescript@*": {
       "peerDependencies": {
-        "cli-color": "*",
         "json-schema": "*"
       },
       "peerDependenciesMeta": {
-        "cli-color": {
-          "optional": true
-        },
         "json-schema": {
           "optional": true
         }
@@ -11941,16 +11917,6 @@
         }
       }
     },
-    "reka-ui@*": {
-      "peerDependencies": {
-        "@nuxt/kit": "*"
-      },
-      "peerDependenciesMeta": {
-        "@nuxt/kit": {
-          "optional": true
-        }
-      }
-    },
     "remark-mdx@*": {
       "peerDependencies": {
         "unified": "*"
@@ -12343,16 +12309,6 @@
       },
       "peerDependenciesMeta": {
         "lapack": {
-          "optional": true
-        }
-      }
-    },
-    "synckit@*": {
-      "peerDependencies": {
-        "pnpapi": "*"
-      },
-      "peerDependenciesMeta": {
-        "pnpapi": {
           "optional": true
         }
       }
@@ -16060,26 +16016,6 @@
       ]
     },
     {
-      "package": "@deck.gl/core",
-      "measuredVersion": "9.4.3",
-      "targets": [
-        {
-          "target": "@loaders.gl/loader-utils",
-          "class": "types",
-          "field": "peer",
-          "candidate": false,
-          "reason": "types class — no runtime edge, only a declaration-file reference",
-          "specifiers": [
-            "@loaders.gl/loader-utils"
-          ],
-          "files": [
-            "dist/types/layer-props.d.ts"
-          ],
-          "fileCount": 1
-        }
-      ]
-    },
-    {
       "package": "@develar/schema-utils",
       "measuredVersion": "2.6.5",
       "targets": [
@@ -17185,7 +17121,7 @@
     },
     {
       "package": "@fastify/middie",
-      "measuredVersion": "9.4.0",
+      "measuredVersion": "9.4.1",
       "targets": [
         {
           "target": "connect",
@@ -19401,7 +19337,7 @@
     },
     {
       "package": "@mdxeditor/editor",
-      "measuredVersion": "4.6.5",
+      "measuredVersion": "5.0.3",
       "targets": [
         {
           "target": "mdast",
@@ -29231,7 +29167,7 @@
     },
     {
       "package": "bullmq",
-      "measuredVersion": "6.9.1",
+      "measuredVersion": "6.9.2",
       "targets": [
         {
           "target": "@valkey/valkey-glide",
@@ -30241,7 +30177,7 @@
     },
     {
       "package": "dsh-mobile-plugin",
-      "measuredVersion": "0.5.222",
+      "measuredVersion": "0.5.223",
       "targets": [
         {
           "target": "@deepseek-ai/dsh-app-boot",
@@ -30554,7 +30490,7 @@
     },
     {
       "package": "eslint-plugin-jsdoc",
-      "measuredVersion": "65.10.0",
+      "measuredVersion": "65.10.1",
       "targets": [
         {
           "target": "@eslint/core",
@@ -31672,7 +31608,7 @@
     },
     {
       "package": "formatly",
-      "measuredVersion": "0.16.1",
+      "measuredVersion": "0.16.2",
       "targets": [
         {
           "target": "@biomejs/js-api",
@@ -32198,7 +32134,7 @@
     },
     {
       "package": "i18next-fs-backend",
-      "measuredVersion": "2.7.4",
+      "measuredVersion": "2.7.5",
       "targets": [
         {
           "target": "i18next",
@@ -32668,23 +32604,8 @@
     },
     {
       "package": "json-schema-to-typescript",
-      "measuredVersion": "16.0.0",
+      "measuredVersion": "17.0.2",
       "targets": [
-        {
-          "target": "cli-color",
-          "class": "guarded",
-          "field": "peer",
-          "candidate": false,
-          "reason": "guarded class — the package handles absence, so nothing may be installed for it",
-          "specifiers": [
-            "cli-color"
-          ],
-          "files": [
-            "dist/src/utils.js",
-            "src/utils.ts"
-          ],
-          "fileCount": 2
-        },
         {
           "target": "json-schema",
           "class": "types",
@@ -32697,14 +32618,14 @@
           "files": [
             "dist/src/index.d.ts",
             "dist/src/types/JSONSchema.d.ts",
+            "dist/src/utils.d.ts",
+            "src/generator.ts",
             "src/index.ts",
-            "src/linker.ts",
             "src/parser.ts",
             "src/types/AST.ts",
-            "src/types/JSONSchema.ts",
-            "src/utils.ts"
+            "src/types/JSONSchema.ts"
           ],
-          "fileCount": 8
+          "fileCount": 9
         }
       ]
     },
@@ -35949,27 +35870,6 @@
       ]
     },
     {
-      "package": "reka-ui",
-      "measuredVersion": "2.12.0",
-      "targets": [
-        {
-          "target": "@nuxt/kit",
-          "class": "adapter",
-          "field": "peer",
-          "candidate": false,
-          "reason": "adapter class — the consumer picked and installed the backend",
-          "specifiers": [
-            "@nuxt/kit"
-          ],
-          "files": [
-            "dist/nuxt/index.cjs",
-            "dist/nuxt/index.mjs"
-          ],
-          "fileCount": 2
-        }
-      ]
-    },
-    {
       "package": "remark-mdx",
       "measuredVersion": "3.1.1",
       "targets": [
@@ -36860,28 +36760,8 @@
       ]
     },
     {
-      "package": "synckit",
-      "measuredVersion": "0.12.4",
-      "targets": [
-        {
-          "target": "pnpapi",
-          "class": "guarded",
-          "field": "peer",
-          "candidate": false,
-          "reason": "guarded class — the package handles absence, so nothing may be installed for it",
-          "specifiers": [
-            "pnpapi"
-          ],
-          "files": [
-            "lib/helpers.js"
-          ],
-          "fileCount": 1
-        }
-      ]
-    },
-    {
       "package": "systeminformation",
-      "measuredVersion": "6.3.2",
+      "measuredVersion": "6.4.0",
       "targets": [
         {
           "target": "macos-smc",
@@ -37595,7 +37475,7 @@
     },
     {
       "package": "vega-canvas",
-      "measuredVersion": "2.0.0",
+      "measuredVersion": "2.0.1",
       "targets": [
         {
           "target": "canvas",
@@ -38043,7 +37923,7 @@
     },
     {
       "package": "vue-bundle-renderer",
-      "measuredVersion": "2.5.0",
+      "measuredVersion": "2.5.1",
       "targets": [
         {
           "target": "vite",
@@ -38939,7 +38819,7 @@
     },
     {
       "package": "dsh-mobile-plugin",
-      "measuredVersion": "0.5.222",
+      "measuredVersion": "0.5.223",
       "target": "@deepseek-ai/dsh-app-boot",
       "specifiers": [
         "@deepseek-ai/dsh-app-boot"
@@ -38947,7 +38827,7 @@
     },
     {
       "package": "dsh-mobile-plugin",
-      "measuredVersion": "0.5.222",
+      "measuredVersion": "0.5.223",
       "target": "@deepseek-ai/dsh-cmdline",
       "specifiers": [
         "@deepseek-ai/dsh-cmdline"
@@ -39089,7 +38969,7 @@
     },
     {
       "package": "formatly",
-      "measuredVersion": "0.16.1",
+      "measuredVersion": "0.16.2",
       "target": "@biomejs/js-api",
       "specifiers": [
         "@biomejs/js-api/nodejs"
@@ -39312,7 +39192,7 @@
     },
     {
       "package": "vega-canvas",
-      "measuredVersion": "2.0.0",
+      "measuredVersion": "2.0.1",
       "target": "canvas",
       "specifiers": [
         "canvas"

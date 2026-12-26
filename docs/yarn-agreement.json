@@ -675,8 +675,8 @@
           "webpack-command"
         ],
         "metaOnly": true,
-        "version": "5.114.3",
-        "why": "latest 5.114.3 is outside <4.44.1"
+        "version": "5.114.4",
+        "why": "latest 5.114.4 is outside <4.44.1"
       },
       {
         "package": "webpack",
@@ -685,8 +685,8 @@
           "webpack-cli"
         ],
         "metaOnly": true,
-        "version": "5.114.3",
-        "why": "latest 5.114.3 is outside <5.0.0-beta.23"
+        "version": "5.114.4",
+        "why": "latest 5.114.4 is outside <5.0.0-beta.23"
       },
       {
         "package": "webpack-dev-server",

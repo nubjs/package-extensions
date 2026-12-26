@@ -1,5 +1,5 @@
-# Generated 2026-12-25 from the 10000 most-downloaded npm packages.
-# 900 packages, 1294 undeclared dependencies.
+# Generated 2026-12-26 from the 10000 most-downloaded npm packages.
+# 897 packages, 1290 undeclared dependencies.
 # Source, method and per-entry evidence: https://github.com/nubjs/package-extensions
 # Do not hand-edit — this block is regenerated.
 
@@ -457,12 +457,6 @@ packageExtensions:
       long:
         optional: true
       protobufjs:
-        optional: true
-  "@deck.gl/core@*":
-    peerDependencies:
-      "@loaders.gl/loader-utils": "*"
-    peerDependenciesMeta:
-      "@loaders.gl/loader-utils":
         optional: true
   "@develar/schema-utils@*":
     peerDependencies:
@@ -4596,11 +4590,8 @@ packageExtensions:
         optional: true
   json-schema-to-typescript@*:
     peerDependencies:
-      cli-color: "*"
       json-schema: "*"
     peerDependenciesMeta:
-      cli-color:
-        optional: true
       json-schema:
         optional: true
   json-stream-stringify@*:
@@ -5419,12 +5410,6 @@ packageExtensions:
     peerDependenciesMeta:
       hast:
         optional: true
-  reka-ui@*:
-    peerDependencies:
-      "@nuxt/kit": "*"
-    peerDependenciesMeta:
-      "@nuxt/kit":
-        optional: true
   remark-mdx@*:
     peerDependencies:
       unified: "*"
@@ -5667,12 +5652,6 @@ packageExtensions:
       lapack: "*"
     peerDependenciesMeta:
       lapack:
-        optional: true
-  synckit@*:
-    peerDependencies:
-      pnpapi: "*"
-    peerDependenciesMeta:
-      pnpapi:
         optional: true
   systeminformation@*:
     peerDependencies:

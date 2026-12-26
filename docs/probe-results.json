@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25",
-  "dataset": "603fcaa8ae0b88e7",
+  "generated": "2026-12-26",
+  "dataset": "843cde9783129094",
   "instrument": {
     "yarn": "4.18.0",
     "mode": "pnp, pnpFallbackMode: none"
@@ -8,8 +8,8 @@
   "tally": {
     "confirmed": 0,
     "confirmedViaPath": 7,
-    "notOnImport": 64,
-    "installFailed": 2,
+    "notOnImport": 63,
+    "installFailed": 3,
     "inconclusive": 2
   },
   "results": [
@@ -721,13 +721,13 @@
     },
     {
       "package": "dsh-mobile-plugin",
-      "version": "0.5.222",
+      "version": "0.5.223",
       "expected": [
         "@deepseek-ai/dsh-app-boot",
         "@deepseek-ai/dsh-cmdline"
       ],
       "verdict": "installFailed",
-      "detail": "\u001b[94m➤\u001b[39m YN0000: · Yarn 4.18.0\n\u001b[94m➤\u001b[39m \u001b[90mYN0000\u001b[39m: ┌ Resolution step\n::group::Resolution step\n\u001b[91m➤\u001b[39m YN0016: │ \u001b[38;5;173mdsh-mobile-plugin\u001b[39m\u001b[38;5;37m@\u001b[39m\u001b[38;5;37mnpm:0.5.222\u001b[39m: All versions satisfying \"0.5.222\" are quarantined\n::endgroup::\n\u001b[91m➤\u001b[39m YN0016: \u001b[38;5;173m"
+      "detail": "\u001b[94m➤\u001b[39m YN0000: · Yarn 4.18.0\n\u001b[94m➤\u001b[39m \u001b[90mYN0000\u001b[39m: ┌ Resolution step\n::group::Resolution step\n\u001b[91m➤\u001b[39m YN0016: │ \u001b[38;5;173mdsh-mobile-plugin\u001b[39m\u001b[38;5;37m@\u001b[39m\u001b[38;5;37mnpm:0.5.223\u001b[39m: All versions satisfying \"0.5.223\" are quarantined\n::endgroup::\n\u001b[91m➤\u001b[39m YN0016: \u001b[38;5;173m"
     },
     {
       "package": "electron-builder",
@@ -970,13 +970,13 @@
     },
     {
       "package": "formatly",
-      "version": "0.16.1",
+      "version": "0.16.2",
       "expected": [
         "@biomejs/js-api",
         "prettier"
       ],
       "verdict": "installFailed",
-      "detail": "\u001b[94m➤\u001b[39m YN0000: · Yarn 4.18.0\n\u001b[94m➤\u001b[39m \u001b[90mYN0000\u001b[39m: ┌ Resolution step\n::group::Resolution step\n\u001b[91m➤\u001b[39m YN0016: │ \u001b[38;5;173mformatly\u001b[39m\u001b[38;5;37m@\u001b[39m\u001b[38;5;37mnpm:0.16.1\u001b[39m: All versions satisfying \"0.16.1\" are quarantined\n::endgroup::\n\u001b[91m➤\u001b[39m YN0016: \u001b[38;5;173mformatly\u001b[3"
+      "detail": "\u001b[94m➤\u001b[39m YN0000: · Yarn 4.18.0\n\u001b[94m➤\u001b[39m \u001b[90mYN0000\u001b[39m: ┌ Resolution step\n::group::Resolution step\n\u001b[91m➤\u001b[39m YN0016: │ \u001b[38;5;173mformatly\u001b[39m\u001b[38;5;37m@\u001b[39m\u001b[38;5;37mnpm:0.16.2\u001b[39m: All versions satisfying \"0.16.2\" are quarantined\n::endgroup::\n\u001b[91m➤\u001b[39m YN0016: \u001b[38;5;173mformatly\u001b[3"
     },
     {
       "package": "http-call",
@@ -1304,23 +1304,16 @@
         "yamlparser"
       ],
       "verdict": "inconclusive",
-      "detail": "(node:9736) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.\n(Use `node --trace-deprecation ...` to show where the warning was created)\n/tmp/probe-w6Y480/.pnp.cjs:5750\n      throw EROFS(`open '${p}'`);\n      ^\n\nError: EROFS: read-only file"
+      "detail": "(node:7229) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.\n(Use `node --trace-deprecation ...` to show where the warning was created)\n/tmp/probe-ts4IfK/.pnp.cjs:5750\n      throw EROFS(`open '${p}'`);\n      ^\n\nError: EROFS: read-only file"
     },
     {
       "package": "vega-canvas",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "expected": [
         "canvas"
       ],
-      "verdict": "notOnImport",
-      "confirmed": [],
-      "duplicated": [],
-      "confirmedViaPath": [],
-      "citedPathsTried": 2,
-      "accessedButNotPredicted": [],
-      "unprovidedPeers": [],
-      "byOtherIssuers": [],
-      "specifiersTried": 3
+      "verdict": "installFailed",
+      "detail": "\u001b[94m➤\u001b[39m YN0000: · Yarn 4.18.0\n\u001b[94m➤\u001b[39m \u001b[90mYN0000\u001b[39m: ┌ Resolution step\n::group::Resolution step\n\u001b[91m➤\u001b[39m YN0016: │ \u001b[38;5;173mvega-canvas\u001b[39m\u001b[38;5;37m@\u001b[39m\u001b[38;5;37mnpm:2.0.1\u001b[39m: All versions satisfying \"2.0.1\" are quarantined\n::endgroup::\n\u001b[91m➤\u001b[39m YN0016: \u001b[38;5;173mvega-canva"
     }
   ]
 }

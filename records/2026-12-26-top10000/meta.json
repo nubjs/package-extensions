@@ -1,0 +1,14 @@
+{
+  "run": "2026-12-26-top10000",
+  "date": "2026-12-26T06:36:28Z",
+  "detector": {
+    "repository": "nubjs/nub",
+    "commit": "aa0b2ab3dde818e644521e6575effcec480b21b8",
+    "path": "crates/nub-phantom"
+  },
+  "corpus": {
+    "ranking": "npm-high-impact topDownload",
+    "top": 10000
+  },
+  "workflowRun": "https://github.com/nubjs/package-extensions/actions/runs/51909843049"
+}
