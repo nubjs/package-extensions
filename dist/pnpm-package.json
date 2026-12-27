@@ -6096,6 +6096,16 @@
           }
         }
       },
+      "downshift@*": {
+        "peerDependencies": {
+          "preact": "*"
+        },
+        "peerDependenciesMeta": {
+          "preact": {
+            "optional": true
+          }
+        }
+      },
       "drizzle-kit@*": {
         "peerDependencies": {
           "@electric-sql/pglite": "*",

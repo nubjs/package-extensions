@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26",
+ "generated": "2026-12-27",
  "corpus": {
   "ranking": "npm-high-impact topDownload",
   "size": 10000,
@@ -9,8 +9,8 @@
  },
  "sources": {
   "scan": {
-   "entries": 1290,
-   "packages": 757
+   "entries": 1291,
+   "packages": 758
   },
   "yarn": {
    "package": "@yarnpkg/extensions",
@@ -33,19 +33,19 @@
   }
  },
  "totals": {
-  "packages": 897,
-  "selectors": 921,
-  "entries": 1290,
+  "packages": 898,
+  "selectors": 922,
+  "entries": 1291,
   "byClass": {
    "runtime": 203,
-   "adapter": 146,
+   "adapter": 147,
    "types": 608,
    "deep-path": 0,
    "guarded": 333
   },
   "byField": {
    "dependency": 28,
-   "peer": 1262
+   "peer": 1263
   },
   "candidatesForReview": 90,
   "droppedUnpublishedTargets": 340,
@@ -9508,6 +9508,16 @@
     }
    }
   },
+  "downshift@*": {
+   "peerDependencies": {
+    "preact": "*"
+   },
+   "peerDependenciesMeta": {
+    "preact": {
+     "optional": true
+    }
+   }
+  },
   "drizzle-kit@*": {
    "peerDependencies": {
     "@electric-sql/pglite": "*",
@@ -18540,7 +18550,7 @@
   },
   {
    "package": "@jimp/plugin-blur",
-   "measuredVersion": "2.3.1",
+   "measuredVersion": "2.4.0",
    "targets": [
     {
      "target": "@jimp/types",
@@ -18621,7 +18631,7 @@
   },
   {
    "package": "@jimp/plugin-quantize",
-   "measuredVersion": "2.3.1",
+   "measuredVersion": "2.4.0",
    "targets": [
     {
      "target": "@jimp/types",
@@ -19337,7 +19347,7 @@
   },
   {
    "package": "@mdxeditor/editor",
-   "measuredVersion": "5.0.3",
+   "measuredVersion": "5.0.4",
    "targets": [
     {
      "target": "mdast",
@@ -27854,7 +27864,7 @@
   },
   {
    "package": "@vue/language-core",
-   "measuredVersion": "3.4.4",
+   "measuredVersion": "3.4.5",
    "targets": [
     {
      "target": "@vue/compiler-sfc",
@@ -27884,14 +27894,14 @@
      "files": [
       "lib/codegen/template/index.d.ts",
       "lib/compilerOptions.d.ts",
+      "lib/language.d.ts",
       "lib/languagePlugin.d.ts",
       "lib/parsers/scriptRanges.d.ts",
       "lib/parsers/scriptSetupRanges.d.ts",
       "lib/parsers/utils.d.ts",
-      "lib/plugins/vue-tsx.d.ts",
-      "lib/types.d.ts"
+      "lib/plugins/vue-tsx.d.ts"
      ],
-     "fileCount": 11
+     "fileCount": 13
     }
    ]
   },
@@ -28683,7 +28693,7 @@
   },
   {
    "package": "appium-adb",
-   "measuredVersion": "18.0.7",
+   "measuredVersion": "18.0.8",
    "targets": [
     {
      "target": "@appium/types",
@@ -29167,7 +29177,7 @@
   },
   {
    "package": "bullmq",
-   "measuredVersion": "6.9.2",
+   "measuredVersion": "6.9.3",
    "targets": [
     {
      "target": "@valkey/valkey-glide",
@@ -29904,6 +29914,27 @@
    ]
   },
   {
+   "package": "downshift",
+   "measuredVersion": "9.7.5",
+   "targets": [
+    {
+     "target": "preact",
+     "class": "adapter",
+     "field": "peer",
+     "candidate": false,
+     "reason": "adapter class — the consumer picked and installed the backend",
+     "specifiers": [
+      "preact/compat"
+     ],
+     "files": [
+      "preact/dist/downshift.cjs.cjs",
+      "preact/dist/downshift.esm.mjs"
+     ],
+     "fileCount": 2
+    }
+   ]
+  },
+  {
    "package": "drizzle-kit",
    "measuredVersion": "0.31.11",
    "targets": [
@@ -30177,7 +30208,7 @@
   },
   {
    "package": "dsh-mobile-plugin",
-   "measuredVersion": "0.5.223",
+   "measuredVersion": "0.5.226",
    "targets": [
     {
      "target": "@deepseek-ai/dsh-app-boot",
@@ -30490,7 +30521,7 @@
   },
   {
    "package": "eslint-plugin-jsdoc",
-   "measuredVersion": "65.10.1",
+   "measuredVersion": "65.10.3",
    "targets": [
     {
      "target": "@eslint/core",
@@ -31642,7 +31673,7 @@
   },
   {
    "package": "fumadocs-mdx",
-   "measuredVersion": "16.1.6",
+   "measuredVersion": "16.1.7",
    "targets": [
     {
      "target": "pnpapi",
@@ -31654,7 +31685,7 @@
       "pnpapi"
      ],
      "files": [
-      "dist/dist-Bvx4HiiO.js"
+      "dist/dist-CHxToHyq.js"
      ],
      "fileCount": 1
     }
@@ -32404,7 +32435,7 @@
   },
   {
    "package": "jest-preset-angular",
-   "measuredVersion": "17.0.3",
+   "measuredVersion": "18.0.0",
    "targets": [
     {
      "target": "@jest/transform",
@@ -35698,7 +35729,7 @@
   },
   {
    "package": "recast",
-   "measuredVersion": "0.24.7",
+   "measuredVersion": "0.25.1",
    "targets": [
     {
      "target": "babylon",
@@ -36761,7 +36792,7 @@
   },
   {
    "package": "systeminformation",
-   "measuredVersion": "6.4.0",
+   "measuredVersion": "6.4.1",
    "targets": [
     {
      "target": "macos-smc",
@@ -38819,7 +38850,7 @@
   },
   {
    "package": "dsh-mobile-plugin",
-   "measuredVersion": "0.5.223",
+   "measuredVersion": "0.5.226",
    "target": "@deepseek-ai/dsh-app-boot",
    "specifiers": [
     "@deepseek-ai/dsh-app-boot"
@@ -38827,7 +38858,7 @@
   },
   {
    "package": "dsh-mobile-plugin",
-   "measuredVersion": "0.5.223",
+   "measuredVersion": "0.5.226",
    "target": "@deepseek-ai/dsh-cmdline",
    "specifiers": [
     "@deepseek-ai/dsh-cmdline"
@@ -38993,7 +39024,7 @@
   },
   {
    "package": "jest-preset-angular",
-   "measuredVersion": "17.0.3",
+   "measuredVersion": "18.0.0",
    "target": "tslib",
    "specifiers": [
     "tslib"

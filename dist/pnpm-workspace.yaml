@@ -1,5 +1,5 @@
-# Generated 2026-12-26 from the 10000 most-downloaded npm packages.
-# 897 packages, 1290 undeclared dependencies.
+# Generated 2026-12-27 from the 10000 most-downloaded npm packages.
+# 898 packages, 1291 undeclared dependencies.
 # Source, method and per-entry evidence: https://github.com/nubjs/package-extensions
 # Do not hand-edit — this block is regenerated.
 
@@ -3894,6 +3894,12 @@ packageExtensions:
       parserlib: "*"
     peerDependenciesMeta:
       parserlib:
+        optional: true
+  downshift@*:
+    peerDependencies:
+      preact: "*"
+    peerDependenciesMeta:
+      preact:
         optional: true
   drizzle-kit@*:
     peerDependencies:

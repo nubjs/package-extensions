@@ -1,5 +1,5 @@
-// @nubjs/extensions 1.0.74 — generated 2026-12-26, do not edit.
-// 897 packages, 1290 undeclared dependencies found by scanning
+// @nubjs/extensions 1.0.75 — generated 2026-12-27, do not edit.
+// 898 packages, 1291 undeclared dependencies found by scanning
 // the 10000 most-downloaded npm packages, plus every rule from
 // @yarnpkg/extensions@2.0.7.
 // https://github.com/nubjs/package-extensions
@@ -7482,6 +7482,19 @@ exports.packageExtensions = [
    },
    "peerDependenciesMeta": {
     "parserlib": {
+     "optional": true
+    }
+   }
+  }
+ ],
+ [
+  "downshift@*",
+  {
+   "peerDependencies": {
+    "preact": "*"
+   },
+   "peerDependenciesMeta": {
+    "preact": {
      "optional": true
     }
    }
