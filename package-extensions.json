@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27",
+  "generated": "2026-12-28",
   "corpus": {
     "ranking": "npm-high-impact topDownload",
     "size": 10000,
@@ -15556,7 +15556,7 @@
     },
     {
       "package": "@base44/vite-plugin",
-      "measuredVersion": "1.0.56",
+      "measuredVersion": "1.0.57",
       "targets": [
         {
           "target": "vite",
@@ -16546,7 +16546,7 @@
     },
     {
       "package": "@es-joy/jsdoccomment",
-      "measuredVersion": "1.2.14",
+      "measuredVersion": "1.2.15",
       "targets": [
         {
           "target": "eslint",
@@ -19347,7 +19347,7 @@
     },
     {
       "package": "@mdxeditor/editor",
-      "measuredVersion": "5.0.4",
+      "measuredVersion": "5.0.7",
       "targets": [
         {
           "target": "mdast",
@@ -25341,7 +25341,7 @@
     },
     {
       "package": "@stryker-mutator/instrumenter",
-      "measuredVersion": "10.2.0",
+      "measuredVersion": "10.3.0",
       "targets": [
         {
           "target": "svelte",
@@ -26492,7 +26492,7 @@
     },
     {
       "package": "@uiw/codemirror-themes",
-      "measuredVersion": "4.25.15",
+      "measuredVersion": "4.25.16",
       "targets": [
         {
           "target": "style-mod",
@@ -29062,7 +29062,7 @@
     },
     {
       "package": "bits-ui",
-      "measuredVersion": "2.24.3",
+      "measuredVersion": "2.24.4",
       "targets": [
         {
           "target": "csstype",
@@ -30208,7 +30208,7 @@
     },
     {
       "package": "dsh-mobile-plugin",
-      "measuredVersion": "0.5.226",
+      "measuredVersion": "0.5.228",
       "targets": [
         {
           "target": "@deepseek-ai/dsh-app-boot",
@@ -30501,7 +30501,7 @@
     },
     {
       "package": "eslint-plugin-import-x",
-      "measuredVersion": "4.20.4",
+      "measuredVersion": "4.20.5",
       "targets": [
         {
           "target": "@typescript-eslint/scope-manager",
@@ -30521,7 +30521,7 @@
     },
     {
       "package": "eslint-plugin-jsdoc",
-      "measuredVersion": "65.10.3",
+      "measuredVersion": "65.10.4",
       "targets": [
         {
           "target": "@eslint/core",
@@ -32662,7 +32662,7 @@
     },
     {
       "package": "json-stream-stringify",
-      "measuredVersion": "3.1.7",
+      "measuredVersion": "3.1.8",
       "targets": [
         {
           "target": "@babel/runtime",
@@ -32792,7 +32792,7 @@
     },
     {
       "package": "knip",
-      "measuredVersion": "6.58.0",
+      "measuredVersion": "6.59.0",
       "targets": [
         {
           "target": "vue",
@@ -34463,7 +34463,7 @@
     },
     {
       "package": "parse-url",
-      "measuredVersion": "11.2.1",
+      "measuredVersion": "11.2.2",
       "targets": [
         {
           "target": "normalize-url",
@@ -34884,7 +34884,7 @@
     },
     {
       "package": "prosemirror-changeset",
-      "measuredVersion": "2.5.0",
+      "measuredVersion": "2.5.1",
       "targets": [
         {
           "target": "prosemirror-model",
@@ -35729,7 +35729,7 @@
     },
     {
       "package": "recast",
-      "measuredVersion": "0.25.1",
+      "measuredVersion": "0.25.2",
       "targets": [
         {
           "target": "babylon",
@@ -36792,7 +36792,7 @@
     },
     {
       "package": "systeminformation",
-      "measuredVersion": "6.4.1",
+      "measuredVersion": "6.5.1",
       "targets": [
         {
           "target": "macos-smc",
@@ -37032,7 +37032,7 @@
     },
     {
       "package": "typedoc-plugin-markdown",
-      "measuredVersion": "4.14.1",
+      "measuredVersion": "4.14.2",
       "targets": [
         {
           "target": "prettier",
@@ -38850,7 +38850,7 @@
     },
     {
       "package": "dsh-mobile-plugin",
-      "measuredVersion": "0.5.226",
+      "measuredVersion": "0.5.228",
       "target": "@deepseek-ai/dsh-app-boot",
       "specifiers": [
         "@deepseek-ai/dsh-app-boot"
@@ -38858,7 +38858,7 @@
     },
     {
       "package": "dsh-mobile-plugin",
-      "measuredVersion": "0.5.226",
+      "measuredVersion": "0.5.228",
       "target": "@deepseek-ai/dsh-cmdline",
       "specifiers": [
         "@deepseek-ai/dsh-cmdline"
