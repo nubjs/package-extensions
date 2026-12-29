@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-28",
+ "generated": "2026-12-29",
  "corpus": {
   "ranking": "npm-high-impact topDownload",
   "size": 10000,
-  "scannedOk": 9976,
-  "failed": 24,
+  "scannedOk": 9975,
+  "failed": 25,
   "kept": 122
  },
  "sources": {
@@ -37,9 +37,9 @@
   "selectors": 922,
   "entries": 1291,
   "byClass": {
-   "runtime": 203,
+   "runtime": 202,
    "adapter": 147,
-   "types": 608,
+   "types": 609,
    "deep-path": 0,
    "guarded": 333
   },
@@ -15174,7 +15174,7 @@
   },
   {
    "package": "@astrojs/underscore-redirects",
-   "measuredVersion": "1.0.5",
+   "measuredVersion": "1.0.6",
    "targets": [
     {
      "target": "astro",
@@ -15194,7 +15194,7 @@
   },
   {
    "package": "@astrojs/vite-plugin-astro",
-   "measuredVersion": "0.1.8",
+   "measuredVersion": "0.1.9",
    "targets": [
     {
      "target": "astro",
@@ -15993,7 +15993,7 @@
   },
   {
    "package": "@dataform/core",
-   "measuredVersion": "3.3.0",
+   "measuredVersion": "3.4.0",
    "targets": [
     {
      "target": "long",
@@ -18372,11 +18372,11 @@
   },
   {
    "package": "@huggingface/transformers",
-   "measuredVersion": "4.3.2",
+   "measuredVersion": "4.4.0",
    "targets": [
     {
      "target": "onnxruntime-common",
-     "class": "runtime",
+     "class": "types",
      "field": "peer",
      "candidate": false,
      "reason": "override asked for a dependency, refused: onnxruntime-common is supplied by the consumer or its host, so a private copy would break rather than fix it",
@@ -18384,14 +18384,11 @@
       "onnxruntime-common"
      ],
      "files": [
-      "dist/transformers.node.cjs",
-      "dist/transformers.node.mjs",
-      "dist/transformers.web.js",
-      "types/backends/onnx.d.ts",
       "types/env.d.ts",
-      "types/utils/hub.d.ts"
+      "types/utils/hub.d.ts",
+      "types/utils/tensor.d.ts"
      ],
-     "fileCount": 6
+     "fileCount": 3
     }
    ]
   },
@@ -18712,7 +18709,7 @@
   },
   {
    "package": "@jscpd/html-reporter",
-   "measuredVersion": "4.2.5",
+   "measuredVersion": "4.2.6",
    "targets": [
     {
      "target": "@jscpd/core",
@@ -19347,7 +19344,7 @@
   },
   {
    "package": "@mdxeditor/editor",
-   "measuredVersion": "5.0.7",
+   "measuredVersion": "5.1.0",
    "targets": [
     {
      "target": "mdast",
@@ -22089,7 +22086,7 @@
   },
   {
    "package": "@oxc-parser/binding-wasm32-wasi",
-   "measuredVersion": "0.164.0",
+   "measuredVersion": "0.165.1",
    "targets": [
     {
      "target": "@oxc-project/types",
@@ -23380,7 +23377,7 @@
   },
   {
    "package": "@remotion/cli",
-   "measuredVersion": "4.0.551",
+   "measuredVersion": "4.0.552",
    "targets": [
     {
      "target": "@remotion/cloudrun",
@@ -23415,7 +23412,7 @@
   },
   {
    "package": "@remotion/licensing",
-   "measuredVersion": "4.0.551",
+   "measuredVersion": "4.0.552",
    "targets": [
     {
      "target": "remotion",
@@ -23437,7 +23434,7 @@
   },
   {
    "package": "@remotion/studio-server",
-   "measuredVersion": "4.0.551",
+   "measuredVersion": "4.0.552",
    "targets": [
     {
      "target": "@remotion/cli",
@@ -23457,7 +23454,7 @@
   },
   {
    "package": "@remotion/studio-shared",
-   "measuredVersion": "4.0.551",
+   "measuredVersion": "4.0.552",
    "targets": [
     {
      "target": "@remotion/renderer",
@@ -23481,7 +23478,7 @@
   },
   {
    "package": "@remotion/web-renderer",
-   "measuredVersion": "4.0.551",
+   "measuredVersion": "4.0.552",
    "targets": [
     {
      "target": "zod",
@@ -23504,7 +23501,7 @@
   },
   {
    "package": "@remotion/zod-types",
-   "measuredVersion": "4.0.551",
+   "measuredVersion": "4.0.552",
    "targets": [
     {
      "target": "zod",
@@ -24491,7 +24488,7 @@
   },
   {
    "package": "@shikijs/transformers",
-   "measuredVersion": "4.8.2",
+   "measuredVersion": "4.8.3",
    "targets": [
     {
      "target": "hast",
@@ -24969,7 +24966,7 @@
   },
   {
    "package": "@storybook/addon-a11y",
-   "measuredVersion": "11.1.0",
+   "measuredVersion": "11.1.2",
    "targets": [
     {
      "target": "@storybook/icons",
@@ -25071,7 +25068,7 @@
   },
   {
    "package": "@storybook/addon-onboarding",
-   "measuredVersion": "11.1.0",
+   "measuredVersion": "11.1.2",
    "targets": [
     {
      "target": "@storybook/icons",
@@ -25124,7 +25121,7 @@
   },
   {
    "package": "@storybook/addon-themes",
-   "measuredVersion": "11.1.0",
+   "measuredVersion": "11.1.2",
    "targets": [
     {
      "target": "@storybook/icons",
@@ -25159,7 +25156,7 @@
   },
   {
    "package": "@storybook/addon-vitest",
-   "measuredVersion": "11.1.0",
+   "measuredVersion": "11.1.2",
    "targets": [
     {
      "target": "react",
@@ -25259,7 +25256,7 @@
   },
   {
    "package": "@storybook/nextjs",
-   "measuredVersion": "11.1.0",
+   "measuredVersion": "11.1.2",
    "targets": [
     {
      "target": "sb-original",
@@ -25281,7 +25278,7 @@
   },
   {
    "package": "@storybook/nextjs-vite",
-   "measuredVersion": "11.1.0",
+   "measuredVersion": "11.1.2",
    "targets": [
     {
      "target": "sb-original",
@@ -26088,7 +26085,7 @@
   },
   {
    "package": "@turbo/gen",
-   "measuredVersion": "2.11.17",
+   "measuredVersion": "2.11.18",
    "targets": [
     {
      "target": "kerberos",
@@ -26451,7 +26448,7 @@
   },
   {
    "package": "@typescript-eslint/types",
-   "measuredVersion": "8.77.0",
+   "measuredVersion": "8.79.0",
    "targets": [
     {
      "target": "typescript",
@@ -26492,7 +26489,7 @@
   },
   {
    "package": "@uiw/codemirror-themes",
-   "measuredVersion": "4.25.16",
+   "measuredVersion": "4.25.18",
    "targets": [
     {
      "target": "style-mod",
@@ -28693,7 +28690,7 @@
   },
   {
    "package": "appium-adb",
-   "measuredVersion": "18.0.8",
+   "measuredVersion": "18.0.10",
    "targets": [
     {
      "target": "@appium/types",
@@ -28714,7 +28711,7 @@
   },
   {
    "package": "appium-chromedriver",
-   "measuredVersion": "11.2.13",
+   "measuredVersion": "11.2.14",
    "targets": [
     {
      "target": "@appium/types",
@@ -28829,7 +28826,7 @@
   },
   {
    "package": "astro",
-   "measuredVersion": "7.5.3",
+   "measuredVersion": "7.5.4",
    "targets": [
     {
      "target": "@astrojs/cloudflare",
@@ -29177,7 +29174,7 @@
   },
   {
    "package": "bullmq",
-   "measuredVersion": "6.9.3",
+   "measuredVersion": "6.9.4",
    "targets": [
     {
      "target": "@valkey/valkey-glide",
@@ -29915,7 +29912,7 @@
   },
   {
    "package": "downshift",
-   "measuredVersion": "9.7.5",
+   "measuredVersion": "9.7.6",
    "targets": [
     {
      "target": "preact",
@@ -30208,7 +30205,7 @@
   },
   {
    "package": "dsh-mobile-plugin",
-   "measuredVersion": "0.5.228",
+   "measuredVersion": "0.5.229",
    "targets": [
     {
      "target": "@deepseek-ai/dsh-app-boot",
@@ -30603,7 +30600,7 @@
   },
   {
    "package": "eslint-plugin-oxlint",
-   "measuredVersion": "1.99.0",
+   "measuredVersion": "1.100.0",
    "targets": [
     {
      "target": "eslint",
@@ -34152,7 +34149,7 @@
   },
   {
    "package": "oxc-minify",
-   "measuredVersion": "0.164.0",
+   "measuredVersion": "0.165.1",
    "targets": [
     {
      "target": "@oxc-minify/binding-wasm32-wasi",
@@ -34192,7 +34189,7 @@
   },
   {
    "package": "oxc-parser",
-   "measuredVersion": "0.164.0",
+   "measuredVersion": "0.165.1",
    "targets": [
     {
      "target": "@oxc-parser/binding-wasm32-wasi",
@@ -34253,7 +34250,7 @@
   },
   {
    "package": "oxc-transform",
-   "measuredVersion": "0.164.0",
+   "measuredVersion": "0.165.1",
    "targets": [
     {
      "target": "@oxc-transform/binding-wasm32-wasi",
@@ -34333,7 +34330,7 @@
   },
   {
    "package": "oxfmt",
-   "measuredVersion": "0.84.0",
+   "measuredVersion": "0.85.0",
    "targets": [
     {
      "target": "@prettier/plugin-hermes",
@@ -34345,7 +34342,7 @@
       "@prettier/plugin-hermes"
      ],
      "files": [
-      "dist/dist-ZuKCL7Va.js"
+      "dist/dist-Bk4Rj4I_.js"
      ],
      "fileCount": 1
     },
@@ -34359,7 +34356,7 @@
       "@prettier/plugin-oxc"
      ],
      "files": [
-      "dist/dist-ZuKCL7Va.js"
+      "dist/dist-Bk4Rj4I_.js"
      ],
      "fileCount": 1
     },
@@ -34373,7 +34370,7 @@
       "@prettier/plugin-pug"
      ],
      "files": [
-      "dist/dist-ZuKCL7Va.js"
+      "dist/dist-Bk4Rj4I_.js"
      ],
      "fileCount": 1
     },
@@ -34387,7 +34384,7 @@
       "@shopify/prettier-plugin-liquid"
      ],
      "files": [
-      "dist/dist-ZuKCL7Va.js"
+      "dist/dist-Bk4Rj4I_.js"
      ],
      "fileCount": 1
     },
@@ -34401,7 +34398,7 @@
       "@zackad/prettier-plugin-twig"
      ],
      "files": [
-      "dist/dist-ZuKCL7Va.js"
+      "dist/dist-Bk4Rj4I_.js"
      ],
      "fileCount": 1
     },
@@ -34415,7 +34412,7 @@
       "prettier-plugin-marko"
      ],
      "files": [
-      "dist/dist-ZuKCL7Va.js"
+      "dist/dist-Bk4Rj4I_.js"
      ],
      "fileCount": 1
     }
@@ -34423,7 +34420,7 @@
   },
   {
    "package": "oxlint-plugin-eslint",
-   "measuredVersion": "1.99.0",
+   "measuredVersion": "1.100.0",
    "targets": [
     {
      "target": "supports-color",
@@ -34710,7 +34707,7 @@
   },
   {
    "package": "posthog-react-native",
-   "measuredVersion": "5.6.2",
+   "measuredVersion": "5.6.3",
    "targets": [
     {
      "target": "@expo/config",
@@ -35729,7 +35726,7 @@
   },
   {
    "package": "recast",
-   "measuredVersion": "0.25.2",
+   "measuredVersion": "0.25.3",
    "targets": [
     {
      "target": "babylon",
@@ -35962,7 +35959,7 @@
   },
   {
    "package": "remotion",
-   "measuredVersion": "4.0.551",
+   "measuredVersion": "4.0.552",
    "targets": [
     {
      "target": "zod",
@@ -36453,7 +36450,7 @@
   },
   {
    "package": "storybook",
-   "measuredVersion": "11.1.0",
+   "measuredVersion": "11.1.2",
    "targets": [
     {
      "target": "react",
@@ -36510,7 +36507,7 @@
   },
   {
    "package": "storybook-addon-pseudo-states",
-   "measuredVersion": "11.1.0",
+   "measuredVersion": "11.1.2",
    "targets": [
     {
      "target": "@storybook/icons",
@@ -36792,7 +36789,7 @@
   },
   {
    "package": "systeminformation",
-   "measuredVersion": "6.5.1",
+   "measuredVersion": "6.6.1",
    "targets": [
     {
      "target": "macos-smc",
@@ -37506,7 +37503,7 @@
   },
   {
    "package": "vega-canvas",
-   "measuredVersion": "2.0.1",
+   "measuredVersion": "2.0.2",
    "targets": [
     {
      "target": "canvas",
@@ -37754,7 +37751,7 @@
   },
   {
    "package": "vite-plugin-storybook-nextjs",
-   "measuredVersion": "11.1.0",
+   "measuredVersion": "11.1.2",
    "targets": [
     {
      "target": "react",
@@ -38194,7 +38191,7 @@
   },
   {
    "package": "workerd",
-   "measuredVersion": "1.20261223.1",
+   "measuredVersion": "1.20261225.1",
    "targets": [
     {
      "target": "pnpapi",
@@ -38734,7 +38731,7 @@
   },
   {
    "package": "@storybook/nextjs-vite",
-   "measuredVersion": "11.1.0",
+   "measuredVersion": "11.1.2",
    "target": "sb-original",
    "specifiers": [
     "sb-original/image-context"
@@ -38750,7 +38747,7 @@
   },
   {
    "package": "astro",
-   "measuredVersion": "7.5.3",
+   "measuredVersion": "7.5.4",
    "target": "@astrojs/cloudflare",
    "specifiers": [
     "@astrojs/cloudflare/info"
@@ -38850,7 +38847,7 @@
   },
   {
    "package": "dsh-mobile-plugin",
-   "measuredVersion": "0.5.228",
+   "measuredVersion": "0.5.229",
    "target": "@deepseek-ai/dsh-app-boot",
    "specifiers": [
     "@deepseek-ai/dsh-app-boot"
@@ -38858,7 +38855,7 @@
   },
   {
    "package": "dsh-mobile-plugin",
-   "measuredVersion": "0.5.228",
+   "measuredVersion": "0.5.229",
    "target": "@deepseek-ai/dsh-cmdline",
    "specifiers": [
     "@deepseek-ai/dsh-cmdline"
@@ -39066,7 +39063,7 @@
   },
   {
    "package": "oxfmt",
-   "measuredVersion": "0.84.0",
+   "measuredVersion": "0.85.0",
    "target": "@prettier/plugin-hermes",
    "specifiers": [
     "@prettier/plugin-hermes"
@@ -39074,7 +39071,7 @@
   },
   {
    "package": "oxfmt",
-   "measuredVersion": "0.84.0",
+   "measuredVersion": "0.85.0",
    "target": "@prettier/plugin-oxc",
    "specifiers": [
     "@prettier/plugin-oxc"
@@ -39082,7 +39079,7 @@
   },
   {
    "package": "oxfmt",
-   "measuredVersion": "0.84.0",
+   "measuredVersion": "0.85.0",
    "target": "@prettier/plugin-pug",
    "specifiers": [
     "@prettier/plugin-pug"
@@ -39090,7 +39087,7 @@
   },
   {
    "package": "oxfmt",
-   "measuredVersion": "0.84.0",
+   "measuredVersion": "0.85.0",
    "target": "@shopify/prettier-plugin-liquid",
    "specifiers": [
     "@shopify/prettier-plugin-liquid"
@@ -39098,7 +39095,7 @@
   },
   {
    "package": "oxfmt",
-   "measuredVersion": "0.84.0",
+   "measuredVersion": "0.85.0",
    "target": "@zackad/prettier-plugin-twig",
    "specifiers": [
     "@zackad/prettier-plugin-twig"
@@ -39106,7 +39103,7 @@
   },
   {
    "package": "oxfmt",
-   "measuredVersion": "0.84.0",
+   "measuredVersion": "0.85.0",
    "target": "prettier-plugin-marko",
    "specifiers": [
     "prettier-plugin-marko"
@@ -39223,7 +39220,7 @@
   },
   {
    "package": "vega-canvas",
-   "measuredVersion": "2.0.1",
+   "measuredVersion": "2.0.2",
    "target": "canvas",
    "specifiers": [
     "canvas"

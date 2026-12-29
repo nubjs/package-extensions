@@ -5,7 +5,7 @@
     "entries": 159
   },
   "corpus": {
-    "scannedOk": 10098,
+    "scannedOk": 10097,
     "corpusKnown": true
   },
   "buckets": {
@@ -675,8 +675,8 @@
           "webpack-command"
         ],
         "metaOnly": true,
-        "version": "5.114.4",
-        "why": "latest 5.114.4 is outside <4.44.1"
+        "version": "5.114.5",
+        "why": "latest 5.114.5 is outside <4.44.1"
       },
       {
         "package": "webpack",
@@ -685,8 +685,8 @@
           "webpack-cli"
         ],
         "metaOnly": true,
-        "version": "5.114.4",
-        "why": "latest 5.114.4 is outside <5.0.0-beta.23"
+        "version": "5.114.5",
+        "why": "latest 5.114.5 is outside <5.0.0-beta.23"
       },
       {
         "package": "webpack-dev-server",
@@ -756,7 +756,7 @@
           "vue"
         ],
         "metaOnly": false,
-        "version": "11.7.1",
+        "version": "11.7.2",
         "why": "the package now declares every target"
       },
       {
