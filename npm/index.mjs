@@ -1,5 +1,5 @@
-// @nubjs/extensions 1.0.76 — generated 2026-12-29, do not edit.
-// 898 packages, 1291 undeclared dependencies found by scanning
+// @nubjs/extensions 1.0.76 — generated 2026-12-30, do not edit.
+// 897 packages, 1290 undeclared dependencies found by scanning
 // the 10000 most-downloaded npm packages, plus every rule from
 // @yarnpkg/extensions@2.0.7.
 // https://github.com/nubjs/package-extensions
@@ -8884,19 +8884,6 @@ export const packageExtensions = [
    },
    "peerDependenciesMeta": {
     "jotai-family": {
-     "optional": true
-    }
-   }
-  }
- ],
- [
-  "json-schema-to-typescript@*",
-  {
-   "peerDependencies": {
-    "json-schema": "*"
-   },
-   "peerDependenciesMeta": {
-    "json-schema": {
      "optional": true
     }
    }

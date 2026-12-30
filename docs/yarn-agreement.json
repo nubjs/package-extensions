@@ -5,7 +5,7 @@
     "entries": 159
   },
   "corpus": {
-    "scannedOk": 10097,
+    "scannedOk": 10098,
     "corpusKnown": true
   },
   "buckets": {
@@ -756,7 +756,7 @@
           "vue"
         ],
         "metaOnly": false,
-        "version": "11.7.2",
+        "version": "11.7.3",
         "why": "the package now declares every target"
       },
       {

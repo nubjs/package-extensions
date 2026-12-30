@@ -1,5 +1,5 @@
-# Generated 2026-12-29 from the 10000 most-downloaded npm packages.
-# 898 packages, 1291 undeclared dependencies.
+# Generated 2026-12-30 from the 10000 most-downloaded npm packages.
+# 897 packages, 1290 undeclared dependencies.
 # Source, method and per-entry evidence: https://github.com/nubjs/package-extensions
 # Do not hand-edit — this block is regenerated.
 
@@ -4593,12 +4593,6 @@ packageExtensions:
       jotai-family: "*"
     peerDependenciesMeta:
       jotai-family:
-        optional: true
-  json-schema-to-typescript@*:
-    peerDependencies:
-      json-schema: "*"
-    peerDependenciesMeta:
-      json-schema:
         optional: true
   json-stream-stringify@*:
     peerDependencies:
