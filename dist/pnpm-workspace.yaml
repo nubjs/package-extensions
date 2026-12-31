@@ -1,5 +1,5 @@
-# Generated 2026-12-30 from the 10000 most-downloaded npm packages.
-# 897 packages, 1290 undeclared dependencies.
+# Generated 2026-12-31 from the 10000 most-downloaded npm packages.
+# 894 packages, 1287 undeclared dependencies.
 # Source, method and per-entry evidence: https://github.com/nubjs/package-extensions
 # Do not hand-edit — this block is regenerated.
 
@@ -1302,18 +1302,6 @@ packageExtensions:
       "@material-ui/types": "*"
     peerDependenciesMeta:
       "@material-ui/types":
-        optional: true
-  "@mdx-js/loader@*":
-    peerDependencies:
-      vfile: "*"
-    peerDependenciesMeta:
-      vfile:
-        optional: true
-  "@mdx-js/mdx@*":
-    peerDependencies:
-      mdast: "*"
-    peerDependenciesMeta:
-      mdast:
         optional: true
   "@mdxeditor/editor@*":
     peerDependencies:
@@ -4058,12 +4046,6 @@ packageExtensions:
       eslint: "*"
     peerDependenciesMeta:
       eslint:
-        optional: true
-  eslint-plugin-perfectionist@*:
-    peerDependencies:
-      typescript: "*"
-    peerDependenciesMeta:
-      typescript:
         optional: true
   eslint-plugin-regexp@*:
     peerDependencies:

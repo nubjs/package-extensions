@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30",
+ "generated": "2026-12-31",
  "corpus": {
   "ranking": "npm-high-impact topDownload",
   "size": 10000,
@@ -9,8 +9,8 @@
  },
  "sources": {
   "scan": {
-   "entries": 1290,
-   "packages": 757
+   "entries": 1287,
+   "packages": 754
   },
   "yarn": {
    "package": "@yarnpkg/extensions",
@@ -33,19 +33,19 @@
   }
  },
  "totals": {
-  "packages": 897,
-  "selectors": 921,
-  "entries": 1290,
+  "packages": 894,
+  "selectors": 918,
+  "entries": 1287,
   "byClass": {
    "runtime": 202,
    "adapter": 147,
-   "types": 608,
+   "types": 606,
    "deep-path": 0,
-   "guarded": 333
+   "guarded": 332
   },
   "byField": {
    "dependency": 28,
-   "peer": 1262
+   "peer": 1259
   },
   "candidatesForReview": 90,
   "droppedUnpublishedTargets": 340,
@@ -5497,26 +5497,6 @@
     }
    }
   },
-  "@mdx-js/loader@*": {
-   "peerDependencies": {
-    "vfile": "*"
-   },
-   "peerDependenciesMeta": {
-    "vfile": {
-     "optional": true
-    }
-   }
-  },
-  "@mdx-js/mdx@*": {
-   "peerDependencies": {
-    "mdast": "*"
-   },
-   "peerDependenciesMeta": {
-    "mdast": {
-     "optional": true
-    }
-   }
-  },
   "@mdxeditor/editor@*": {
    "peerDependencies": {
     "mdast": "*",
@@ -9760,16 +9740,6 @@
    },
    "peerDependenciesMeta": {
     "eslint": {
-     "optional": true
-    }
-   }
-  },
-  "eslint-plugin-perfectionist@*": {
-   "peerDependencies": {
-    "typescript": "*"
-   },
-   "peerDependenciesMeta": {
-    "typescript": {
      "optional": true
     }
    }
@@ -14546,7 +14516,7 @@
   },
   {
    "package": "@angular/cdk",
-   "measuredVersion": "22.3.5",
+   "measuredVersion": "22.3.6",
    "targets": [
     {
      "target": "@angular-devkit/core",
@@ -15377,7 +15347,7 @@
   },
   {
    "package": "@aws-lambda-powertools/commons",
-   "measuredVersion": "2.38.0",
+   "measuredVersion": "2.39.0",
    "targets": [
     {
      "target": "aws-lambda",
@@ -15398,7 +15368,7 @@
   },
   {
    "package": "@aws-lambda-powertools/logger",
-   "measuredVersion": "2.38.0",
+   "measuredVersion": "2.39.0",
    "targets": [
     {
      "target": "aws-lambda",
@@ -19287,46 +19257,6 @@
      ],
      "files": [
       "TabList/TabList.d.ts"
-     ],
-     "fileCount": 1
-    }
-   ]
-  },
-  {
-   "package": "@mdx-js/loader",
-   "measuredVersion": "3.1.1",
-   "targets": [
-    {
-     "target": "vfile",
-     "class": "types",
-     "field": "peer",
-     "candidate": false,
-     "reason": "types class — no runtime edge, only a declaration-file reference",
-     "specifiers": [
-      "vfile"
-     ],
-     "files": [
-      "lib/index.d.ts"
-     ],
-     "fileCount": 1
-    }
-   ]
-  },
-  {
-   "package": "@mdx-js/mdx",
-   "measuredVersion": "3.1.1",
-   "targets": [
-    {
-     "target": "mdast",
-     "class": "types",
-     "field": "peer",
-     "candidate": false,
-     "reason": "types class — no runtime edge, only a declaration-file reference",
-     "specifiers": [
-      "mdast"
-     ],
-     "files": [
-      "lib/core.d.ts"
      ],
      "fileCount": 1
     }
@@ -23367,7 +23297,7 @@
   },
   {
    "package": "@remotion/cli",
-   "measuredVersion": "4.0.552",
+   "measuredVersion": "4.0.553",
    "targets": [
     {
      "target": "@remotion/cloudrun",
@@ -23402,7 +23332,7 @@
   },
   {
    "package": "@remotion/licensing",
-   "measuredVersion": "4.0.552",
+   "measuredVersion": "4.0.553",
    "targets": [
     {
      "target": "remotion",
@@ -23424,7 +23354,7 @@
   },
   {
    "package": "@remotion/studio-server",
-   "measuredVersion": "4.0.552",
+   "measuredVersion": "4.0.553",
    "targets": [
     {
      "target": "@remotion/cli",
@@ -23444,7 +23374,7 @@
   },
   {
    "package": "@remotion/studio-shared",
-   "measuredVersion": "4.0.552",
+   "measuredVersion": "4.0.553",
    "targets": [
     {
      "target": "@remotion/renderer",
@@ -23468,7 +23398,7 @@
   },
   {
    "package": "@remotion/web-renderer",
-   "measuredVersion": "4.0.552",
+   "measuredVersion": "4.0.553",
    "targets": [
     {
      "target": "zod",
@@ -23491,7 +23421,7 @@
   },
   {
    "package": "@remotion/zod-types",
-   "measuredVersion": "4.0.552",
+   "measuredVersion": "4.0.553",
    "targets": [
     {
      "target": "zod",
@@ -23863,7 +23793,7 @@
   },
   {
    "package": "@rsbuild/core",
-   "measuredVersion": "2.3.10",
+   "measuredVersion": "2.4.0",
    "targets": [
     {
      "target": "tsx",
@@ -28680,7 +28610,7 @@
   },
   {
    "package": "appium-adb",
-   "measuredVersion": "18.0.10",
+   "measuredVersion": "18.0.11",
    "targets": [
     {
      "target": "@appium/types",
@@ -29049,7 +28979,7 @@
   },
   {
    "package": "bits-ui",
-   "measuredVersion": "2.24.4",
+   "measuredVersion": "2.24.5",
    "targets": [
     {
      "target": "csstype",
@@ -29164,7 +29094,7 @@
   },
   {
    "package": "bullmq",
-   "measuredVersion": "6.9.8",
+   "measuredVersion": "6.9.11",
    "targets": [
     {
      "target": "@valkey/valkey-glide",
@@ -30195,7 +30125,7 @@
   },
   {
    "package": "dsh-mobile-plugin",
-   "measuredVersion": "0.5.233",
+   "measuredVersion": "0.5.235",
    "targets": [
     {
      "target": "@deepseek-ai/dsh-app-boot",
@@ -30508,7 +30438,7 @@
   },
   {
    "package": "eslint-plugin-jsdoc",
-   "measuredVersion": "65.11.0",
+   "measuredVersion": "65.12.0",
    "targets": [
     {
      "target": "@eslint/core",
@@ -30609,26 +30539,6 @@
    ]
   },
   {
-   "package": "eslint-plugin-perfectionist",
-   "measuredVersion": "5.14.0",
-   "targets": [
-    {
-     "target": "typescript",
-     "class": "guarded",
-     "field": "peer",
-     "candidate": false,
-     "reason": "guarded class — the package handles absence, so nothing may be installed for it",
-     "specifiers": [
-      "typescript"
-     ],
-     "files": [
-      "dist/utils/tsconfig/get-typescript-import.js"
-     ],
-     "fileCount": 1
-    }
-   ]
-  },
-  {
    "package": "eslint-plugin-regexp",
    "measuredVersion": "3.3.3",
    "targets": [
@@ -30684,7 +30594,7 @@
   },
   {
    "package": "eslint-plugin-svelte",
-   "measuredVersion": "3.24.1",
+   "measuredVersion": "3.25.0",
    "targets": [
     {
      "target": "typescript",
@@ -33212,7 +33122,7 @@
   },
   {
    "package": "motion",
-   "measuredVersion": "15.0.3",
+   "measuredVersion": "15.0.4",
    "targets": [
     {
      "target": "motion-dom",
@@ -33679,7 +33589,7 @@
   },
   {
    "package": "nitro",
-   "measuredVersion": "3.0.26122300",
+   "measuredVersion": "3.0.26123000",
    "targets": [
     {
      "target": "db0",
@@ -34670,7 +34580,7 @@
   },
   {
    "package": "posthog-react-native",
-   "measuredVersion": "5.6.5",
+   "measuredVersion": "5.7.0",
    "targets": [
     {
      "target": "@expo/config",
@@ -35689,7 +35599,7 @@
   },
   {
    "package": "recast",
-   "measuredVersion": "0.25.4",
+   "measuredVersion": "0.25.5",
    "targets": [
     {
      "target": "babylon",
@@ -35862,7 +35772,7 @@
   },
   {
    "package": "remark-mdx",
-   "measuredVersion": "3.1.1",
+   "measuredVersion": "3.2.0",
    "targets": [
     {
      "target": "unified",
@@ -35922,7 +35832,7 @@
   },
   {
    "package": "remotion",
-   "measuredVersion": "4.0.552",
+   "measuredVersion": "4.0.553",
    "targets": [
     {
      "target": "zod",
@@ -35943,7 +35853,7 @@
   },
   {
    "package": "resend",
-   "measuredVersion": "6.51.2",
+   "measuredVersion": "6.51.3",
    "targets": [
     {
      "target": "react",
@@ -36696,7 +36606,7 @@
   },
   {
    "package": "swiper",
-   "measuredVersion": "14.5.0",
+   "measuredVersion": "14.6.0",
    "targets": [
     {
      "target": "react",
@@ -36752,7 +36662,7 @@
   },
   {
    "package": "systeminformation",
-   "measuredVersion": "6.6.2",
+   "measuredVersion": "6.7.1",
    "targets": [
     {
      "target": "macos-smc",
@@ -37466,7 +37376,7 @@
   },
   {
    "package": "vega-canvas",
-   "measuredVersion": "2.0.2",
+   "measuredVersion": "2.0.3",
    "targets": [
     {
      "target": "canvas",
@@ -38045,7 +37955,7 @@
   },
   {
    "package": "vuetify",
-   "measuredVersion": "4.4.2",
+   "measuredVersion": "4.4.3",
    "targets": [
     {
      "target": "vue-router",
@@ -38154,7 +38064,7 @@
   },
   {
    "package": "workerd",
-   "measuredVersion": "1.20261227.1",
+   "measuredVersion": "1.20261229.1",
    "targets": [
     {
      "target": "pnpapi",
@@ -38810,7 +38720,7 @@
   },
   {
    "package": "dsh-mobile-plugin",
-   "measuredVersion": "0.5.233",
+   "measuredVersion": "0.5.235",
    "target": "@deepseek-ai/dsh-app-boot",
    "specifiers": [
     "@deepseek-ai/dsh-app-boot"
@@ -38818,7 +38728,7 @@
   },
   {
    "package": "dsh-mobile-plugin",
-   "measuredVersion": "0.5.233",
+   "measuredVersion": "0.5.235",
    "target": "@deepseek-ai/dsh-cmdline",
    "specifiers": [
     "@deepseek-ai/dsh-cmdline"
@@ -39183,7 +39093,7 @@
   },
   {
    "package": "vega-canvas",
-   "measuredVersion": "2.0.2",
+   "measuredVersion": "2.0.3",
    "target": "canvas",
    "specifiers": [
     "canvas"

@@ -1,5 +1,5 @@
-// @nubjs/extensions 1.0.76 — generated 2026-12-30, do not edit.
-// 897 packages, 1290 undeclared dependencies found by scanning
+// @nubjs/extensions 1.0.77 — generated 2026-12-31, do not edit.
+// 894 packages, 1287 undeclared dependencies found by scanning
 // the 10000 most-downloaded npm packages, plus every rule from
 // @yarnpkg/extensions@2.0.7.
 // https://github.com/nubjs/package-extensions
@@ -2631,32 +2631,6 @@ exports.packageExtensions = [
    },
    "peerDependenciesMeta": {
     "@material-ui/types": {
-     "optional": true
-    }
-   }
-  }
- ],
- [
-  "@mdx-js/loader@*",
-  {
-   "peerDependencies": {
-    "vfile": "*"
-   },
-   "peerDependenciesMeta": {
-    "vfile": {
-     "optional": true
-    }
-   }
-  }
- ],
- [
-  "@mdx-js/mdx@*",
-  {
-   "peerDependencies": {
-    "mdast": "*"
-   },
-   "peerDependenciesMeta": {
-    "mdast": {
      "optional": true
     }
    }
@@ -7798,19 +7772,6 @@ exports.packageExtensions = [
    },
    "peerDependenciesMeta": {
     "eslint": {
-     "optional": true
-    }
-   }
-  }
- ],
- [
-  "eslint-plugin-perfectionist@*",
-  {
-   "peerDependencies": {
-    "typescript": "*"
-   },
-   "peerDependenciesMeta": {
-    "typescript": {
      "optional": true
     }
    }

@@ -2085,26 +2085,6 @@
           }
         }
       },
-      "@mdx-js/loader@*": {
-        "peerDependencies": {
-          "vfile": "*"
-        },
-        "peerDependenciesMeta": {
-          "vfile": {
-            "optional": true
-          }
-        }
-      },
-      "@mdx-js/mdx@*": {
-        "peerDependencies": {
-          "mdast": "*"
-        },
-        "peerDependenciesMeta": {
-          "mdast": {
-            "optional": true
-          }
-        }
-      },
       "@mdxeditor/editor@*": {
         "peerDependencies": {
           "mdast": "*",
@@ -6348,16 +6328,6 @@
         },
         "peerDependenciesMeta": {
           "eslint": {
-            "optional": true
-          }
-        }
-      },
-      "eslint-plugin-perfectionist@*": {
-        "peerDependencies": {
-          "typescript": "*"
-        },
-        "peerDependenciesMeta": {
-          "typescript": {
             "optional": true
           }
         }
