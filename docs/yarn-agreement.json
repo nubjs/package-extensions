@@ -695,8 +695,8 @@
           "webpack-cli"
         ],
         "metaOnly": true,
-        "version": "6.4.1",
-        "why": "latest 6.4.1 is outside <3.10.2"
+        "version": "6.5.0",
+        "why": "latest 6.5.0 is outside <3.10.2"
       },
       {
         "package": "terser",

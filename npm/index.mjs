@@ -1,5 +1,5 @@
-// @nubjs/extensions 1.0.77 — generated 2026-12-31, do not edit.
-// 894 packages, 1287 undeclared dependencies found by scanning
+// @nubjs/extensions 1.0.78 — generated 2027-01-01, do not edit.
+// 894 packages, 1286 undeclared dependencies found by scanning
 // the 10000 most-downloaded npm packages, plus every rule from
 // @yarnpkg/extensions@2.0.7.
 // https://github.com/nubjs/package-extensions
@@ -6214,7 +6214,6 @@ export const packageExtensions = [
     "toffee": "*",
     "twig": "*",
     "twing": "*",
-    "typescript": "*",
     "underscore": "*",
     "vash": "*",
     "velocityjs": "*",
@@ -6367,9 +6366,6 @@ export const packageExtensions = [
      "optional": true
     },
     "twing": {
-     "optional": true
-    },
-    "typescript": {
      "optional": true
     },
     "underscore": {

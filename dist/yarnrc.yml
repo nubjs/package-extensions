@@ -1,5 +1,5 @@
-# Generated 2026-12-31 from the 10000 most-downloaded npm packages.
-# 894 packages, 1287 undeclared dependencies.
+# Generated 2027-01-01 from the 10000 most-downloaded npm packages.
+# 894 packages, 1286 undeclared dependencies.
 # Source, method and per-entry evidence: https://github.com/nubjs/package-extensions
 # Do not hand-edit — this block is regenerated.
 
@@ -3215,7 +3215,6 @@ packageExtensions:
       toffee: "*"
       twig: "*"
       twing: "*"
-      typescript: "*"
       underscore: "*"
       vash: "*"
       velocityjs: "*"
@@ -3319,8 +3318,6 @@ packageExtensions:
       twig:
         optional: true
       twing:
-        optional: true
-      typescript:
         optional: true
       underscore:
         optional: true

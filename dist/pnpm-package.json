@@ -5030,7 +5030,6 @@
           "toffee": "*",
           "twig": "*",
           "twing": "*",
-          "typescript": "*",
           "underscore": "*",
           "vash": "*",
           "velocityjs": "*",
@@ -5183,9 +5182,6 @@
             "optional": true
           },
           "twing": {
-            "optional": true
-          },
-          "typescript": {
             "optional": true
           },
           "underscore": {
