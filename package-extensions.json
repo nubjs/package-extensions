@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01",
+  "generated": "2027-01-02",
   "corpus": {
     "ranking": "npm-high-impact topDownload",
     "size": 10000,
@@ -14458,7 +14458,7 @@
     },
     {
       "package": "@angular-eslint/bundled-angular-compiler",
-      "measuredVersion": "22.9.0",
+      "measuredVersion": "22.9.1",
       "targets": [
         {
           "target": "@angular/compiler",
@@ -14478,7 +14478,7 @@
     },
     {
       "package": "@angular-eslint/template-parser",
-      "measuredVersion": "22.9.0",
+      "measuredVersion": "22.9.1",
       "targets": [
         {
           "target": "@typescript-eslint/types",
@@ -18067,7 +18067,7 @@
     },
     {
       "package": "@graphql-tools/graphql-tag-pluck",
-      "measuredVersion": "9.0.12",
+      "measuredVersion": "9.0.13",
       "targets": [
         {
           "target": "@astrojs/compiler",
@@ -19260,7 +19260,7 @@
     },
     {
       "package": "@mdxeditor/editor",
-      "measuredVersion": "5.1.1",
+      "measuredVersion": "5.1.3",
       "targets": [
         {
           "target": "mdast",
@@ -21708,7 +21708,7 @@
     },
     {
       "package": "@oclif/core",
-      "measuredVersion": "5.1.22",
+      "measuredVersion": "5.1.23",
       "targets": [
         {
           "target": "pnpapi",
@@ -28258,7 +28258,7 @@
     },
     {
       "package": "angular-eslint",
-      "measuredVersion": "22.9.0",
+      "measuredVersion": "22.9.1",
       "targets": [
         {
           "target": "@eslint/core",
@@ -28592,7 +28592,7 @@
     },
     {
       "package": "appium-adb",
-      "measuredVersion": "18.0.11",
+      "measuredVersion": "18.0.12",
       "targets": [
         {
           "target": "@appium/types",
@@ -29616,7 +29616,7 @@
     },
     {
       "package": "danger",
-      "measuredVersion": "14.2.2",
+      "measuredVersion": "14.3.0",
       "targets": [
         {
           "target": "prettier",
@@ -30107,7 +30107,7 @@
     },
     {
       "package": "dsh-mobile-plugin",
-      "measuredVersion": "0.5.237",
+      "measuredVersion": "0.5.238",
       "targets": [
         {
           "target": "@deepseek-ai/dsh-app-boot",
@@ -30420,7 +30420,7 @@
     },
     {
       "package": "eslint-plugin-jsdoc",
-      "measuredVersion": "65.12.1",
+      "measuredVersion": "65.12.2",
       "targets": [
         {
           "target": "@eslint/core",
@@ -31553,7 +31553,7 @@
     },
     {
       "package": "fumadocs-mdx",
-      "measuredVersion": "16.1.7",
+      "measuredVersion": "16.2.0",
       "targets": [
         {
           "target": "pnpapi",
@@ -31991,7 +31991,7 @@
     },
     {
       "package": "http-proxy-middleware",
-      "measuredVersion": "4.2.2",
+      "measuredVersion": "4.2.3",
       "targets": [
         {
           "target": "@hono/node-server",
@@ -32067,7 +32067,7 @@
     },
     {
       "package": "i18next-http-backend",
-      "measuredVersion": "4.1.3",
+      "measuredVersion": "4.1.4",
       "targets": [
         {
           "target": "i18next",
@@ -35582,7 +35582,7 @@
     },
     {
       "package": "recast",
-      "measuredVersion": "0.25.5",
+      "measuredVersion": "0.25.6",
       "targets": [
         {
           "target": "babylon",
@@ -36645,7 +36645,7 @@
     },
     {
       "package": "systeminformation",
-      "measuredVersion": "6.8.0",
+      "measuredVersion": "6.8.1",
       "targets": [
         {
           "target": "macos-smc",
@@ -38703,7 +38703,7 @@
     },
     {
       "package": "dsh-mobile-plugin",
-      "measuredVersion": "0.5.237",
+      "measuredVersion": "0.5.238",
       "target": "@deepseek-ai/dsh-app-boot",
       "specifiers": [
         "@deepseek-ai/dsh-app-boot"
@@ -38711,7 +38711,7 @@
     },
     {
       "package": "dsh-mobile-plugin",
-      "measuredVersion": "0.5.237",
+      "measuredVersion": "0.5.238",
       "target": "@deepseek-ai/dsh-cmdline",
       "specifiers": [
         "@deepseek-ai/dsh-cmdline"
